@@ -1,6 +1,8 @@
 = GRETA: Embodied Conversational Agent =
 
-[[http://greta.isir.upmc.fr/images/2/22/Greta_hello.png|right|200px]] '''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
+[[http://greta.isir.upmc.fr/images/2/22/Greta_hello.png|right|200px]] 
+
+'''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
 
 Two standard XML languages [http://originalwiki.mindmakers.org/projects:fml:main FML] and [http://www.mindmakers.org/projects/bml-1-0/wiki BML] allows the user to define her communicative intentions and behaviours based on standard [http://www.mindmakers.org/projects/saiba/wiki SAIBA] architecture.
 
