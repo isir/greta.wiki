@@ -1,6 +1,7 @@
 Welcome to the greta wiki!
 
 # GRETA: Embodied Conversational Agent
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 ![alt text](http://greta.isir.upmc.fr/Fichier:Greta_hello.png "Greta_hello")
 '''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
 
