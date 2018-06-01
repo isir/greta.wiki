@@ -15,7 +15,7 @@ Netbeans configuration :
 # Open Netbeans and right click on project space (left of netbeans window)
 # Select Project Group/New Group and choose the name that you want to give to your project
 # Select Folder of Projects and browse in the directory (previously get from svn) \trunk\VIB
-[[File:http://greta.isir.upmc.fr/images/2/29/GretaNetbeans.JPG]]
+[[http://greta.isir.upmc.fr/images/2/29/GretaNetbeans.JPG]]
 # Compile the project All_Javadoc by clicking right on it
 # Do the same for compiling Modular
 
