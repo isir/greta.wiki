@@ -1,0 +1,98 @@
+= SSI-Greta Integration =
+[https://www.informatik.uni-augsburg.de/lehrstuehle/hcm/projects/tools/ssi/ SSI] is integrated in Greta via the ''SSITranslator'' module in [[GretaModular|modular]].
+
+The ''SSITranslator'' module listens the ActiveMQ topic named '''"SSI"''' and receives ''SSI-XML'' inputs every 100ms (this can be changed in the SSI configuration) when SSI is running and sending the output in the same ActiveMQ's topic.
+
+The SSI-XML input is parsed and transformed by this module into an [[SSIFrame]] that can be used within Greta.
+
+In the [[SSIFrame]] class there are methods to access the provided SSI features (in the SSIFrame) depending on the feature type (i.e. integer, double or string).
+
+The complete list of available features, their types, value ranges and access modes are documented in [[SSITypes]].
+
+In this document you can find information about:
+* [[#Setup Modular]]: how to setup modular for using SSITranslator (i.e. receive inputs from SSI and translate those XML files into SSIFrames)
+* [[#SSITranslator Documentation]]: the documentaion of the SSITranslator module and associated classes/types in order to use the produced SSIFrames in your own project.
+* [[#SSISender Documentation]]: SSISender is an helper module that can be used to test an SSI-XML input without running SSI by using the SSISender module in modular.
+
+== Setup Modular == 
+=== Using the pre-existing modular configuration ===
+There is a modular configuration that already includes the SSITranslator for testing purposes.
+You can open this configuration from modular, it is located in: <code><VIB Folder>/bin/SSITest.xml</code>
+
+=== Using your own modular configuration ===
+If you want to setup SSI in your own modular configuration you can add the SSITranslator module by selecting:
+
+''Add->NetworkConnections->ActiveMQ->Receivers->SSI XML-to-Frame Translator''
+
+You do not need to connect this module with any other component in modular.
+
+In the options (click on the module in modular) you can set the ''Host'', ''Port'' and ''Destination Topic'' to connect and listen to the correct ActiveMQ SSI topic (i.e. where SSI is sending the XML input files).
+
+An ''SSISender'' module is also included in this configuration. See [[#SSISender Documentation|below]] for further details.
+
+'''OPTIONAL''': you can add an ''SSIFilter'' to selectively parse the SSI-XML file received via ActiveMQ.
+
+In order to add this module select: 
+
+''Add->NetwrokConnections->ActiveMQ->Receivers->SSI XML Filter''
+
+Then connect it to the SSITranslator component in modular. In the options you can choose which part of the XML file you want to get parsed among the following options: All | Prosody Only | Head Only | Body Only
+
+== SSITranslator Documentation == 
+
+In order to use the output of the ''SSITranslator'' module, your module must implement the interface ''SSIFramePerfomer''. In this way your module can receive the [wiki:SSIFrame SSIFrame]s emitted by the ''SSITranslator'' module.
+
+Once your module is ready, you need to connect (in modular) the ''SSITranslator'' module to yours. Once connected, your module will start to receive SSIFrames as long as they are produced (either when SSI is running or when you send a test SSI-XML file via the SSISender module)
+
+The following snippet shows an example of implementation of the interface SSIFramePerfomer.
+
+There is also an example of access to an SSI feature. 
+
+The '''complete list''' of available features, their types, value ranges and access modes are documented in [[SSITypes]].
+
+In the [[SSIFrame]] class the methods to access the provided SSI features (in the SSIFrame) depending on the feature type (i.e. integer, double or string) are described.
+
+
+<source>
+    public void performSSIFrames(List<SSIFrame> ssi_frames_list, ID requestId) {
+        for (SSIFrame ssf : ssi_frames_list) {
+            performSSIFrame(ssf, requestId);
+        }
+    }
+    
+    // In this method a single SSIFrame is performed (i.e. accessed and used)
+    public void performSSIFrame(SSIFrame ssi_frame, ID requestId) {
+        
+         // Example of access to an integer feature
+         int pulsesNumber = ssi_frame.getIntValue(SSITypes.SSIFeatureNames.prosody_praat_pulses_number);
+
+         // Example of access to a double feature
+         double bodyPostureLean= ssi_frame.getDoubleValue(SSITypes.SSIFeatureNames.body_posture_lean);
+
+        // Example of access to a string feature
+        String keyword = ssi_frame.getStringValue(SSITypes.SSIFeatureNames.prosody_msspeech_keyword);
+
+    }
+</source>
+
+== SSISender Documentation == 
+
+This module emulates an instance of SSI running and allows the developer to run tests without lunching SSI.
+
+It can be used for testing purposers to send SSI-XML input files into the ActiveMQ dashboard where the SSITranslator is listening so that the XML file is parsed.
+
+If not already loaded in your modular configuration, an SSISender module can be added by selecting:
+
+''Add->NetworkConnections->ActiveMQ->Senders->SSISender''
+
+There is no need to connect this component in modular with any other component. 
+However, you need to have an SSITranslator module loaded, and you need to make sure in the options that the same host, port and destination topic as in SSITranslator are set.
+
+In order to test SSI-XML files you need to add another module named TextEditor and connect it to the SSISender module.
+
+This module can be added by selecting:
+
+''Add->NetworkConnections->ActiveMQ->Text Editor''
+
+You can find an example SSI-XML file that you can open (click on the TextEditor->File->Open) and then Send (using the button on the right) to the SSITranslator.
+The sample file can be found in: <code><VIB Folder>/bin/Examples/SSI/SSI-Sample-Input.xml</code>
