@@ -1,0 +1,1 @@
+This module is a SignalEmitter that reads a BML file and translate it into Signals. 
