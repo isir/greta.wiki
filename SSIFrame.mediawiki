@@ -1,0 +1,30 @@
+= SSIFrame =
+
+This class represents an SSIFrame emitted by the [[SSITranslator]].
+
+The important methods to use are the getters. The SSI features described in [[SSITypes]] are typed differently, and according to the type
+the appropriate method need to be used to retrieve the respective value from the ''SSIFrame''.
+
+In [[SSITypes]], the ''SSIFeatureNames'' that need to be given in input to the following methods are defined.
+
+There are currently 3 types supported that can be retrieved by using the following '''getters''':
+* '''int''': <code>public int getIntValue(SSIFeatureNames which)</code>
+* '''double''': <code>public double getDoubleValue(SSIFeatureNames which)</code>
+* '''String''': <code>public String getStringValue(SSIFeatureNames which)</code>
+
+In case a value needs to be set (or updated) in a frame, these are the respective '''setters''':
+* '''int''': <code>public void applyValue(SSIFeatureNames which, int value)</code>
+* '''double''': <code>public void applyValue(SSIFeatureNames which, double value)</code>
+* '''String''': <code>public void applyValue(SSIFeatureNames which, String value)</code>
+
+This is an example usage of a getter:
+<source>
+int headNod = ssi_frame.getIntValue(SSITypes.SSIFeatureNames.head_nod_cat);
+</source>
+
+This is an example usage of a setter:
+<source>
+SSIFrame frame = new SSIFrame();
+double confidence = 0.5d;
+frame.applyValue(SSIFeatureNames.prosody_msspeech_confidence, confidence);
+</source>
