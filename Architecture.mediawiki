@@ -1,0 +1,6 @@
+Here is an overview of the GRETA architecture. In this architecture, three main modules of the system, Intent Planner, Behavior Planner and Behavior Realizer are used as common modules for agents. Only the module of Animation Generator is specific c to an agent.
+
+
+
+
+[[http://greta.isir.upmc.fr/Fichier:Overview.png]]
