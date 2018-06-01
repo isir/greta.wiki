@@ -1,0 +1,37 @@
+= Greta on Android =
+== What is Android ? ==
+Android is an operating system developed by Google for their mobile devices. It's one of the main competitors of iPhone OS on the smartphone market. Contrary to it, Android is an open-source project, where application development is not controlled or limited. 
+
+== Setup Ogre on an Android device ==
+
+=== Requirements ===
+To easily get and compile .so libraries, it is recommended to work on a linux distribution (for example [http://www.ubuntu.com/desktop/get-ubuntu/download Ubuntu] or [http://fedoraproject.org/get-fedora Fedora]).
+For our project, we choose to work with the following tools :
+
+*Ubuntu Linux 10.4 / Windows 7 professional
+
+*Eclipse IDE for Java Developers
+
+*The Android Standard Development Kit
+
+*ADT plugin for Eclipse
+
+*Android NDK
+
+*Ogre4J and the selected dll from Ogre3D : libOgreMain.so
+
+The Android NDK is a toolset that lets you embed components that make use of native code in your Android applications. 
+
+=== Step by step ===
+
+1. First, you need to install the latest version of Eclipse(3.2 or higher). You can find it on linux repositories or [http://www.eclipse.org/downloads/ here]. You can choose anyone, but "Eclipse IDE for Java Developers" appears to be pre-configured for our type of projects.
+
+2. Download the android SDK [http://developer.android.com/sdk/index.html here]. Select the appropriate platform. At the end of the download, unpack it wherever you want on your computer, and memorize the folder you unpack it into. We are going to call this folder $SDK.
+
+3. As for the SDK, you need now to download the android NDK. It is a set of tools that allows Android application developersto embed native machine code compiled from C and/or C++ source files into their application packages. You can get it [http://developer.android.com/sdk/ndk/index.html here]. Unpack it wherever you want, the folder you choose is going to be called $NDK.
+
+4. Open Eclipse, and select your workspace. We're gonna call it $WORKSPACE.
+
+5. Select Help -> Install new software... -> Add -> ADT Plugin/https://dl-ssl.google.com/android/eclipse/
+
+6. Select the ADT plugin for Eclipse, and accept the licence requirements. OK, allright : now you've got all the needed tools to implement native libraries on Android.
