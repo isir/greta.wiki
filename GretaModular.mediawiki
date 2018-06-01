@@ -1,0 +1,203 @@
+GretaModular is a program which implements an agent without coding, but graphically.
+==Usage==
+''(Coming soon)''
+==Configuration==
+All menus, modules, connectors and styles are defined in an XML file named gretaModular.xml (defined by this [[GretaModular/XSD|XSD]]).<br>
+The base content of this file is (in any order) :
+<pre><greta_modular>
+    <!-- menu gives access to modules from the GUI -->
+    <menus/>
+
+    <!-- list of all modules that can be used -->
+    <modules/>
+
+    <!-- list of libraries and their dependencies -->
+    <libs/>
+
+    <!-- list of how to connect and disconnect modules -->
+    <connectors/>
+
+    <!-- list of styles -->
+    <styles/>
+</greta_modular>
+</pre>
+
+===Add a library===
+Simply add a new markup <code><lib></code> in <code><libs></code>.<br>
+This markup needs 2 attributes :
+* '''''id''''' : an unique identifier inside <code><libs></code>
+* '''''path''''' : the relative path of the library from gretaModular
+''exemple :''
+<source lang="xml">
+<lib id="greta_util" path="./Common/Lib/Internal/GretaUtil.jar" />
+</source>
+In case your library has one or more dependency on another library, you must add one or more <code><depends></code> markup in <code><lib></code>.<br>
+Only one attribut :
+* '''''lib_id''''' : the identifier of the library that it depends
+''exemple :''
+<source lang="xml">
+<lib id="greta_intentions" path="./Common/Lib/Internal/GretaIntentions.jar" >
+    <depends lib_id="greta_util" />
+</lib>
+</source>
+
+A library and its dependencies are loaded only if a module or a connector needs it.
+
+===Add a module===
+First, if your module use a library that is not defined in <code><libs></code> you need to [[#addlib|add it]].
+A module is defined inside <code><modules></code> by a markup <code><module></code> :<br>
+3 attributs :
+* '''''name''''' : an unique identifier inside <code><modules></code>.
+* '''''style''''' : ''optional''. the graphical style of the module. Default value is the style <code>default</code>.
+* '''''restrict''''' : ''optional''. the maximum occurence of this module, <code>0</code> means unbounded. Default value is <code>0</code>.
+<code><module></code> may contains one markup <code><description></code> that contains a brief description of this module.<br>
+<code><module></code> must contains one markup <code><object></code><br>
+<code><object></code> :
+* '''''class''''' : the full class name of the object.
+* '''''lib_id''''' : the identifier of the library where the class is defined.
+<code><module></code> may contains one markup <code><frame></code> that define a <code>JFrame</code> associated to the module.<br>
+<code><frame></code> :
+* '''''type''''' : the type of the frame. Values are <code>noFrame</code> (permitted but <code><frame></code> is useless in this case), <code>object</code> (the object is also the <code>JFrame</code>) or <code>frame</code> (in this only case, the folowing attributs '''''class''''' and '''''lib_id''''' must be specified).
+* '''''class''''' : the full class name of the frame. Required and used only when <code>type="frame"</code>.
+* '''''lib_id''''' : the identifier of the library where the class is defined. Required and used only when <code>type="frame"</code>.
+* '''''windowed_only''''' : ''optional''. says if the frame must be always in an external window. Default value is <code>false</code>. Should be set to <code>true</code> in case of extreme necessity, otherwise don't use it.
+<code><frame></code> may contains a <code><link></code> markup when <code>type="frame"</code>. <br>
+<code><link></code>
+* '''''method''''' : the name of the method that links object and frame.
+* '''''on''''' : Defined the object on which the method is called. Values are <code>object</code> or <code>frame</code>. The other will be used as an implicit argument of the method.<br>
+<code><module></code> may contains an undefined number of markup <code><parameter></code>. They are used to save some usefull values.<br>
+<code><parameter></code> :
+* '''''name''''' : the name of the parameter.
+* '''''type''''' : the type of the parameter. Values are <code>boolean</code>, <code>byte</code>, <code>short</code>, <code>integer</code>, <code>long</code>, <code>float</code>, <code>double</code> or <code>string</code>.
+* '''''default''''' : the default value. It must be consistent with the type.
+* '''''set_method''''' : the name of the method by which the parameter is set.
+* '''''set_on''''' : the object on which the <code>set</code> method is called. Values are <code>object</code> or <code>frame</code>.
+* '''''get_method''''' : the name of the method by which the parameter is get.
+* '''''get_on''''' : the object on which the <code>get</code> method is called. Values are <code>object</code> or <code>frame</code>.
+''exemple 1 :''
+<source lang="xml">
+<module name="LogPrinter" style="GretaDefault" restrict="1" >
+    <object class="greta.core.util.log.LogPrinter" lib_id="greta_modular" />
+</module>
+</source>
+This module, named <code>LogPrinter</code> can be instanciated only once (<code>restrict="1"</code>). When it is instancated, two objects are created :
+* an instance of the class <code>greta.core.util.log.LogPrinter</code> defined in the library called <code>greta_modular</code>.
+* a cell in the graph with the style called <code>GretaDefault</code>.
+No frame and no parameter are used with this module.
+
+''exemple 2 :''
+<source lang="xml">
+<module name="LogFrame" style="GretaDefault" >
+    <description>Displays the logs in a window.</description>
+    <object class="greta.application.modular.controls.DocOutput" lib_id="greta_modular" />
+    <frame type="frame" class="greta.application.modular.controls.DocOutputFrame" lib_id="greta_modular">
+        <link method="setDocOutput" on="frame" />
+    </frame>
+    <parameter type="boolean" name="blackBackground" default="false"
+        set_on="frame" set_method="setBlack"
+        get_on="frame" get_method="isBlack" />
+</module>
+</source>
+This module, named <code>LogFrame</code> can be instanciated as many times as it is desired (implicit <code>restrict="0"</code>). When it is instancated, three objects are created :
+* an instance of the class <code>greta.application.modular.controls.DocOutput</code> defined in the library called <code>greta_modular</code>. Used as the main object.
+* an instance of the class <code>greta.application.modular.controls.DocOutputFrame</code> defined in the library called <code>greta_modular</code>. Used as a frame.
+* a cell in the graph with the style called <code>GretaDefault</code>.
+After instanciations, the program will execute the equivalent of this code:
+<source lang="java">
+frame.setDocOutput(object);
+boolean blackBackground = false;
+
+// blackBackground is modified by a saved value, if there is
+
+frame.setBlack(blackBackground);
+</source>
+And when you save, the value of <code>blackBackground</code> is get like that:
+<source lang="java">
+boolean blackBackground = frame.isBlack();
+</source>
+
+'''Limitations :'''
+* The object and the frame must have a constructor without argue.
+* The frame must extends the <code>javax.swing.JFrame</code> class.
+* <code>link</code> and <code>set</code> methods, must have only one argue, no more no less.
+* <code>get</code> methods must have no argue.
+
+===Add a connector===
+Connectors describe how to connect two modules.<br>
+They must be added in <code><connectors></code> by the markup <code><connector></code> that contains two attributes :
+* '''''id''''' : an unique identifier inside <code><connectors></code>
+* '''''unique''''' : ''Optional.'' says if this connector can be used only once with a specific input module. Values are <code>true</code> or <code>false</code>. Default value is <code>false</code>.
+<code><connector></code> contains four markups:<br>
+<code><input></code> :
+* '''''class''''' : the full class name of the input object (inheritance is supported).
+* '''''lib_id''''' : the identifier of the library where the class is defined.
+<code><output></code> :
+* '''''class''''' : the full class name of the output object (inheritance is supported).
+* '''''lib_id''''' : the identifier of the library where the class is defined.
+<code><connect></code> :
+* '''''method''''' : the name of the method of the obect specified by '''''from''''' that connects '''''from''''' and '''''to'''''.
+* '''''from''''' : the object where the method is called. Permitted values are <code>input</code>, <code>output</code> and <code>null</code> (the method will not be called in this case).
+* '''''to''''' : the object passed in method parameter. Permitted values are <code>input</code>, <code>output</code> and <code>null</code>.
+<code><disconnect></code> :
+* '''''method''''' : the name of the method of the obect specified by '''''from''''' that disconnects '''''from''''' and '''''to'''''.
+* '''''from''''' : the object where the method is called. Permitted values are <code>input</code>, <code>output</code> and <code>null</code> (the method will not be called in this case).
+* '''''to''''' : the object passed in method parameter. Permitted values are <code>input</code>, <code>output</code> and <code>null</code>.
+''exemple :''
+<source lang="xml">
+<connector id="addLogOutput" >
+    <input class="greta.application.modular.controls.LogsController" lib_id="greta_modular" />
+    <output class="greta.core.util.log.LogOutput" lib_id="greta_util" />
+    <connect from="input" method="addLogOutput" to="output" />
+    <disconnect from="input" method="removeLogOutput" to="output" />
+</connector>
+</source>
+In this exemple, if you try to connect a module <code>module1</code> that extends <code>greta.application.modular.controls.LogsController</code> with an other module <code>module2</code> that extends <code>greta.core.util.log.LogOutput</code> the program will call :
+<source lang="java">
+module1.addLogOutput(module2);
+</source>
+
+'''Limitation''' : the two methods must have one parameter, no more no less.
+
+===Add an item in the menu===
+The "file" menu is not editable and contains base functionalities (new, open, save, save as).<br>
+Other menus are defined in <code><menus></code>.
+A menu is represented by the markup <code><menu></code>
+One attribut :
+* '''''name''''' : the visible name of this menu.<br>
+This markup '''must''' contains at least one other markup <code><menu></code> or <code><item></code>. It makes no sense to have an empty menu.
+
+The markup <code><item></code> has 2 attributs :
+* '''''name''''' : the visible name of this menu item.
+* '''''module''''' : the identifier of a module.
+Click on this item in !GretaModular will create an instance of the module.<br>
+If the identifier is wrong or if the module is not loaded (missing library, error in module definition etc.) this item will be disable.
+
+''exemple of menu :''
+<source lang="xml">
+<menu name="Add">
+    <menu name="Logs">
+        <item module="Logs" name="Controller" />
+        <item module="LogPrinter" name="Log Printer" />
+        <item module="LogFile" name="Log File" />
+    </menu>
+    <item module="BehaviorPlanner" name="Behavior Planner" />
+</menu>
+</source>
+
+===Add a style===
+Styles are the color of the cell represening a module. They are all stored in <code><styles></code>.<br>
+The default style is define in the markup <code><default></code>.
+* '''''color''''' : ''Optional''. the color in hexadecimal. the default value is <code>0xFDFDFD</code>.
+''exemple :''
+<source lang="xml">
+<default color="0xFFFFFF" />
+</source>
+
+You can add an other style adding a markup <code><style></code> in <code><styles></code>.
+2 attributs :
+* '''''name''''' : an unique identifier inside <code><styles></code>. The value <code>default</code> is not permited (used by the style <code><default></code>).
+* '''''color''''' : ''Optional''. the color in hexadecimal. the default value is <code>0xFDFDFD</code>.
+''exemple :''
+<source lang="xml">
+<style name="GretaDefault" color="0xCCCCFF" />
+</source>
