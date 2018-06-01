@@ -1,0 +1,21 @@
+To keep the gesture description in abstraction level, the possible values of gesture attributes are symbolically setup. For instance the symbolical values for wrist locations (vertical, horizontal, frontal) are adopted from the concentric gestural space of McNeill (2002).  The abbreviations are used like C as Center, CC as Center-Center, P as Periphery, EP as Extreme Periphery,and Opp as Opposite Side.
+
+Abstract arm positions (thus called since they operate on the angles of the arm, although they specify the location of the wrist in space) are specified using the following enumeration types for their relative X,Y, and Z coordinates: 
+
+
+* <code>enum ArmX {XEP=0, XP, XC, XCC, XOppC, XDefault}; </code>
+* <code>enum ArmY {YUpperEP=0, YUpperP, YUpperC, YCC, YLowerC, YLowerP, YlowerEP, YDefault}; </code>
+* <code>enum ArmZ {ZNear=0, ZMiddle, ZFar, ZDefault}; </code>
+
+
+Thus, a valid hand shape definition within a gesture definition file is of the following forms: 
+
+ <code>ARM <ArmX> <ArmY> <ArmZ></code>
+
+No axis type may be omitted - the definition always needs a complete (x,y,z) value triple. The terms are derived from McNeill's definition of the human gesture space (McNeill, 1992). Following abbreviations are used:
+
+* C = Center
+* CC = Center-Center
+* P = Periphery
+* EP = Extreme Periphery
+* Opp = Opposite Side
