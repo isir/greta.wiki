@@ -1,0 +1,34 @@
+= List of Projects Involving Greta =
+
+== European Projects == 
+* [http://aria-agent.eu ARIA-VALUSPA]
+* [http://www.ilhaire.eu/ ILHAIRE]
+* [http://www.verveconsortium.eu/ VERVE]
+* [http://www.reveriefp7.eu/ REVERIE]
+* [http://tardis.lip6.fr/ TARDIS]
+* [http://sspnet.eu/ SSPNet]
+* [http://www.callas-newmedia.eu/ CALLAS]
+* [http://www.semaine-project.eu/ SEMAINE]
+* [http://emotion-research.net/ HUMAINE]
+* [http://www.ltg.ed.ac.uk/magicster/ MagiCster] (where Greta was first used)
+
+
+== French Projects ==
+
+=== ANR === 
+* [http://www.rennes.supelec.fr/immemo/ IMMEMO]
+* [http://www.irit.fr/CECIL/ CECIL]
+* [http://www.gvlex.com/ GV-LEx]
+* [https://picoforge.int-evry.fr/cgi-bin/twiki/view/Myblog3d/Web/ MyBlog3D]
+
+=== Feder ===
+* Anipev
+
+=== CNRS ISCC === 
+* [http://www.apogeste.cafewiki.org/ APOGESTE]
+
+=== DGCIS Web2.0 === 
+* [[ProjectMyPresentingAvatar|MyPresentingAvatar]]
+
+== Internal Projects ==
+* [[GretaUnity|GretaUnity]]
