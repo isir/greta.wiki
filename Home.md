@@ -8,7 +8,7 @@ Two standard XML languages [http://originalwiki.mindmakers.org/projects:fml:main
 
 Greta can be used with different external TTS softwares. Currently she can speak various languages: English, Italian, French, German, Swedish and Polish.
 
-Greta is used in various European projects: [http://aria-agent.eu ARIA-VALUSPA], [http://www.ilhaire.eu/ ILHAIRE], [http://www.verveconsortium.eu/ VERVE], [http://www.reveriefp7.eu/ REVERIE], [http://tardis.lip6.fr/ TARDIS], [http://sspnet.eu/ SSPNet] and national French projects: Feder Anipev, [http://www.rennes.supelec.fr/immemo/ ANR IMMEMO], [http://www.irit.fr/CECIL/ ANR CECIL], [http://www.gvlex.com/ GV-LEx].
+Greta is used in various European projects: [http://http://council-of-coaches.eu/ COUNCIL OF COACHES], [http://aria-agent.eu ARIA-VALUSPA], [http://www.ilhaire.eu/ ILHAIRE], [http://www.verveconsortium.eu/ VERVE], [http://www.reveriefp7.eu/ REVERIE], [http://tardis.lip6.fr/ TARDIS], [http://sspnet.eu/ SSPNet] and national French projects: Feder Anipev, [http://www.rennes.supelec.fr/immemo/ ANR IMMEMO], [http://www.irit.fr/CECIL/ ANR CECIL], [http://www.gvlex.com/ GV-LEx].
 
 [[TitleIndex]] / [[Projects|All projects]]
 
