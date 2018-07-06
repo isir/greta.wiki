@@ -1,7 +1,10 @@
 # Gestures
-- Category: the name of the category is always in LOWER letters
 
-- Name of gesture: nameofgesture_Pos_Hand_Adjective
+## Category
+The name of the category is always in *LOWER* letters
+
+## Name of gesture
+**nameofgesture_Pos_Hand_Adjective**
 
 So for example, the gesture ‘*You*’ made with the right hand has 2 phases (ie it is a *gesture* not a position), and a rather strong movement quality; it is named:
 
