@@ -1,7 +1,0 @@
-In Greta's system, this interface describes an object that can generate [[Signal|Signals]].
-
-The real utilities of this interface are:
-* to know which specifics objects can generate [[Signal|Signals]]
-* to force the object to add or remove [[SignalPerformer|SignalPerformers]]
-
-The SignalEmitter must send to the added [[SignalPerformer|SignalPerformers]] its generated [[Signal|Signals]].
