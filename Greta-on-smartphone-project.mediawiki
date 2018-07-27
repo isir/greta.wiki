@@ -2,13 +2,14 @@
 
 Welcome on the wiki of the Greta On Smart Phone project. It is a part of the Greta project, which consists on a portage of Greta on smartphone operating systems(iPhone OS, Android). For this, we have to organize ourselves around this working themes :
 
-[[greta-smartphone-gretajava|GretaJava]] : how to translate the Ogreplayer(C++) into Java language ?
+Greta on Android : how to adapt the Javaplayer for Android ?
 
-[[greta-smartphone-gretaweb|GretaWeb]] : how to create a webpage with Greta embedded ?
+Greta Java : how to translate the Ogreplayer(C++) into Java language ?
 
-[[greta-smartphone-iphone|Greta on iPhone]] : how to adapt the Javaplayer for iPhone ?
+Greta Web : how to create a webpage with Greta embedded ?
 
-[[greta-smartphone-android|Greta on Android]] : how to adapt the Javaplayer for Android ?
+Greta on iPhone : how to adapt the Javaplayer for iPhone ?
+
 
 == About smartphones ==
 Into the great panel of Smartphone OS, we decided to focus our attention on two of them : iPhone OS, the mobile operating system designed by Apple for their eponymous Smartphone, and Android, the open-source system built by Google. We choose to work on a Java Applet for our project because it allows us to separate from several problems : first, we don't have to ask ourselves if there's an adaptation of Ogre on the target mobile. In fact, the informations which passes by the phone are only pictures and video flow. In fact, we don't have to built an entire player on Objective C for iPhone OS.
