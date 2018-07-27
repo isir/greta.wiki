@@ -2,13 +2,13 @@
 
 Welcome on the wiki of the Greta On Smart Phone project. It is a part of the Greta project, which consists on a portage of Greta on smartphone operating systems(iPhone OS, Android). For this, we have to organize ourselves around this working themes :
 
-Greta on Android : how to adapt the Javaplayer for Android ?
+'''''Greta on Android''''' : how to adapt the Javaplayer for Android ?
 
-Greta Java : how to translate the Ogreplayer(C++) into Java language ?
+'''''Greta Java''''' : how to translate the Ogreplayer(C++) into Java language ?
 
-Greta Web : how to create a webpage with Greta embedded ?
+'''''Greta Web''''' : how to create a webpage with Greta embedded ?
 
-Greta on iPhone : how to adapt the Javaplayer for iPhone ?
+'''''Greta on iPhone''''' : how to adapt the Javaplayer for iPhone ?
 
 
 == About smartphones ==
