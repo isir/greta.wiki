@@ -237,7 +237,7 @@ Examples of complete gestures :
 </gesture>
 </source>
 
-= TouchPosition =
+== TouchPosition ==
 
 When describing gestures, the wrist position can be specified using a SymbolicPosition or a TouchPosition.
 
