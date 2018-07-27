@@ -24,7 +24,7 @@
 
 [[GretaUnity]]
 
-# Running a test
+# Signals, Gestures & Movements
 [[Signal]]
 
 [[Gesture & GestureEditor]]
@@ -40,7 +40,7 @@
 [[Torso]]
 
 
-# Other
+# Others
 [[SSI Greta Integration]]
 
 [[TopicPlanner]]
