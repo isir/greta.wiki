@@ -1,5 +1,0 @@
-This interface describes an object that can receive a list of [[Signal|Signals]].
-
-Typicaly, the Signals are provided by [[SignalEmitter|SignalEmitters]].
-
-The SignalPerformer can use the transmitted [[Signal|Signals]] as it wants. But it must consider that other SignalPerformers can use the same Signals.
