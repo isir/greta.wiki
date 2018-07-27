@@ -11,4 +11,12 @@ The real utilities of this interface are:
 * to know which specifics objects can generate '''Signals'''
 * to force the object to add or remove '''SignalPerformers'''
 
-The SignalEmitter must send to the added '''SignalPerformers''' its generated '''Signal|Signals'''.
+The SignalEmitter must send to the added '''SignalPerformers''' its generated '''Signals'''.
+
+= Signal Performer =
+This interface describes an object that can receive a list of '''Signals'''.
+
+Typicaly, the Signals are provided by '''SignalEmitters'''.
+
+The SignalPerformer can use the transmitted '''Signals''' as it wants. But it must consider that other SignalPerformers can use the same Signals.
+
