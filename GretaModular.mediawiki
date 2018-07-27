@@ -17,9 +17,9 @@ The base content of this file is (in any order) :
 
     <!-- list of how to connect and disconnect modules -->
     <connectors/>
-
+    
     <!-- list of styles -->
-
+    <styles/>
 </greta_modular>
 </source>
 
