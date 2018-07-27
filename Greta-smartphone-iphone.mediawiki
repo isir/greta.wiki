@@ -1,5 +1,0 @@
-= Greta on iPhone =
-
-== Installation ==
-=== Requirements ===
-=== Step by step ===
