@@ -1,7 +1,7 @@
 GretaModular is a program which implements an agent without coding, but graphically.
-===Usage===
+=Usage=
 ''(Coming soon)''
-===Configuration===
+=Configuration=
 All menus, modules, connectors and styles are defined in an XML file named gretaModular.xml (defined by this [[GretaModular/XSD|XSD]]).<br>
 The base content of this file is (in any order) :
 <source lang="xml">
@@ -23,7 +23,7 @@ The base content of this file is (in any order) :
 </greta_modular>
 </source>
 
-===Add a library===
+==Add a library==
 Simply add a new markup <code><lib></code> in <code><libs></code>.<br>
 This markup needs 2 attributes :
 * '''''id''''' : an unique identifier inside <code><libs></code>
@@ -44,7 +44,7 @@ Only one attribut :
 
 A library and its dependencies are loaded only if a module or a connector needs it.
 
-===Add a module===
+==Add a module==
 First, if your module use a library that is not defined in <code><libs></code> you need to [[#addlib|add it]].
 A module is defined inside <code><modules></code> by a markup <code><module></code> :<br>
 3 attributs :
@@ -123,7 +123,7 @@ boolean blackBackground = frame.isBlack();
 * <code>link</code> and <code>set</code> methods, must have only one argue, no more no less.
 * <code>get</code> methods must have no argue.
 
-===Add a connector===
+==Add a connector==
 Connectors describe how to connect two modules.<br>
 They must be added in <code><connectors></code> by the markup <code><connector></code> that contains two attributes :
 * '''''id''''' : an unique identifier inside <code><connectors></code>
@@ -159,7 +159,7 @@ module1.addLogOutput(module2);
 
 '''Limitation''' : the two methods must have one parameter, no more no less.
 
-===Add an item in the menu===
+==Add an item in the menu==
 The "file" menu is not editable and contains base functionalities (new, open, save, save as).<br>
 Other menus are defined in <code><menus></code>.
 A menu is represented by the markup <code><menu></code>
@@ -185,7 +185,7 @@ If the identifier is wrong or if the module is not loaded (missing library, erro
 </menu>
 </source>
 
-===Add a style===
+==Add a style==
 Styles are the color of the cell represening a module. They are all stored in <code><styles></code>.<br>
 The default style is define in the markup <code><default></code>.
 * '''''color''''' : ''Optional''. the color in hexadecimal. the default value is <code>0xFDFDFD</code>.
