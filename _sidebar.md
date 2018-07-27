@@ -9,6 +9,8 @@
 
 [[BML]]
 
+[[GretaModular]]
+
 [[BehaviorRealizer]]
 
 [[Environment]]
@@ -23,8 +25,6 @@
 [[ARIA VALUSPA]]
 
 [[Greta on smartphone project]]
-
-[[GretaModular]]
 
 [[GretaUnity]]
 
