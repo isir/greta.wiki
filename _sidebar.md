@@ -9,6 +9,10 @@
 
 [[BML]]
 
+[[BehaviorRealizer]]
+
+[[Environment]]
+
 # Projects
 [[Projects]]
 
@@ -41,6 +45,12 @@
 
 
 # Others
+[[Add Boundaries Automatically]]
+
+[[Appreciation Generator]]
+
+[[AutodeskCharacters]]
+
 [[SSI Greta Integration]]
 
 [[TopicPlanner]]
