@@ -55,6 +55,7 @@ Examples:
 </gesture>
 </source>
 
+=Naming Rules=
 ### Category
 The name of the category is always in *LOWER* letters
 
