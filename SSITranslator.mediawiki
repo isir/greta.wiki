@@ -3,11 +3,11 @@
 
 The ''SSITranslator'' module listens the ActiveMQ topic named '''"SSI"''' and receives ''SSI-XML'' inputs every 100ms (this can be changed in the SSI configuration) when SSI is running and sending the output in the same ActiveMQ's topic.
 
-The SSI-XML input is parsed and transformed by this module into an [[SSIFrame]] that can be used within Greta.
+The SSI-XML input is parsed and transformed by this module into an '''SSIFrame''' that can be used within Greta.
 
-In the [[SSIFrame]] class there are methods to access the provided SSI features (in the SSIFrame) depending on the feature type (i.e. integer, double or string).
+In the '''SSIFrame''' class there are methods to access the provided SSI features (in the SSIFrame) depending on the feature type (i.e. integer, double or string).
 
-The complete list of available features, their types, value ranges and access modes are documented in [[SSITypes]].
+The complete list of available features, their types, value ranges and access modes are documented in '''SSITypes'''.
 
 In this document you can find information about:
 * [[#Setup Modular]]: how to setup modular for using SSITranslator (i.e. receive inputs from SSI and translate those XML files into SSIFrames)
