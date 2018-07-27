@@ -35,3 +35,12 @@ The Android NDK is a toolset that lets you embed components that make use of nat
 5. Select Help -> Install new software... -> Add -> ADT Plugin/https://dl-ssl.google.com/android/eclipse/
 
 6. Select the ADT plugin for Eclipse, and accept the licence requirements. OK, allright : now you've got all the needed tools to implement native libraries on Android.
+
+= Greta on Java =
+The first objective of the project was to build a secondary Greta player, in Java in spite of C++. It allowed to prepare the definitive migration of Greta to Java, and also to make a program which could run on an Applet(used for Smart phones). So we choose Java, and then studied the structure of Greta player to translate it.
+
+== Greta C++ player : structure ==
+
+[Fichier:greta/smartphone/gretajava:gos2.png]
+
+== Step by step ==
