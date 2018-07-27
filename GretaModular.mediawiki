@@ -4,7 +4,8 @@ GretaModular is a program which implements an agent without coding, but graphica
 ==Configuration==
 All menus, modules, connectors and styles are defined in an XML file named gretaModular.xml (defined by this [[GretaModular/XSD|XSD]]).<br>
 The base content of this file is (in any order) :
-<pre><greta_modular>
+<source lang="xml">
+<greta_modular>
     <!-- menu gives access to modules from the GUI -->
     <menus/>
 
@@ -20,7 +21,7 @@ The base content of this file is (in any order) :
     <!-- list of styles -->
     <styles/>
 </greta_modular>
-</pre>
+</source>
 
 ===Add a library===
 Simply add a new markup <code><lib></code> in <code><libs></code>.<br>
