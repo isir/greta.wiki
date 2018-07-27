@@ -63,3 +63,44 @@ The first objective of the project was to build a secondary Greta player, in Jav
 
 == Step by step ==
 
+= Greta Web =
+The objective is to display Greta's animation on a web browser. The source is based on the Java Player, developed for the smartphone project, but the Greta Web project can be used for other applications. 
+ 
+== Greta web : structure ==
+The project is articulated around a specific structure, which is described on the present schema.
+
+[[Image(greta/smartphone/gretaweb:gos.png, 300, border=1)]]
+
+Green parts : C++
+
+Orange parts : Java
+
+The Java Ogre Player is built around two blocks : 
+
+The Coreplayer, which receives FAP/BAP and analyses .mesh files to construct the animation and renders the frames. It is placed beetween the 3D machine(Ogre) and the Applet. In the case of Ogre, because it's written natively in C++, we need to adapt it with using the Java specification for Ogre. Some libraries had been developed for this.
+
+The second part of the Java Ogre Player is the Activeplayer : his role is to connect itself to the whiteboards(controlled by a activemq-apache system) and to assure the connexion beetween the Applet and Semaine. It takes user commmands like "make Greta laugh" as input, and gets FAP/BAP datas from Greta as outputs. The player's structure is the same as the local C++ player until the output of the Coreplayer. Indeed, the animation is transferred to a Java Applet, which could be launched by a web browser. Contrary to the C++ player, Ogre and the video output are not on the same machine. 
+
+== Requirements ==
+
+* Ogre dll libraries
+* Ogre Java .jars
+* Java jdk 1.6
+
+== Step by Step ==
+First, create your applet, using your IDE(Netbeans, Eclipse, ...). Then, crate a .jar with all the .class. <code>jar.exe cf ogre.jar <my_class_folder></code> For the applet source, you can go [wiki:greta:smartphone:source:main here].
+
+Then, you need to sign all the .jar you are going to use. It includes :
+The external libraries, like swt.jar
+
+The .jar which contains all the dll, native.jar
+
+The archive of the project, ogre.jar
+
+To sign it, create a keystore.
+<code>keytool -genkey -keystore myKeystore -alias myself</code>(keytool.exe is on the jdk setup folder, as the jarsigner).
+
+<code>keytool -selfcert -alias myself -keystore myKeystore</code>
+
+Then, for each jar : <code>jarsigner.exe -keystore myKeystore -storepass password <jarfile.jar> myself</code>
+
