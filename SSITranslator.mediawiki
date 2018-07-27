@@ -48,9 +48,9 @@ The following snippet shows an example of implementation of the interface SSIFra
 
 There is also an example of access to an SSI feature. 
 
-The '''complete list''' of available features, their types, value ranges and access modes are documented in [[SSITypes]].
+The '''complete list''' of available features, their types, value ranges and access modes are documented in '''SSITypes'''.
 
-In the [[SSIFrame]] class the methods to access the provided SSI features (in the SSIFrame) depending on the feature type (i.e. integer, double or string) are described.
+In the '''SSIFrame''' class the methods to access the provided SSI features (in the SSIFrame) depending on the feature type (i.e. integer, double or string) are described.
 
 
 <source>
@@ -99,12 +99,12 @@ The sample file can be found in: <code><VIB Folder>/bin/Examples/SSI/SSI-Sample-
 
 = SSIFrame =
 
-This class represents an SSIFrame emitted by the [[SSITranslator]].
+This class represents an SSIFrame emitted by the '''SSITranslator'''.
 
-The important methods to use are the getters. The SSI features described in [[SSITypes]] are typed differently, and according to the type
+The important methods to use are the getters. The SSI features described in '''SSITypes''' are typed differently, and according to the type
 the appropriate method need to be used to retrieve the respective value from the ''SSIFrame''.
 
-In [[SSITypes]], the ''SSIFeatureNames'' that need to be given in input to the following methods are defined.
+In '''SSITypes''', the ''SSIFeatureNames'' that need to be given in input to the following methods are defined.
 
 There are currently 3 types supported that can be retrieved by using the following '''getters''':
 * '''int''': <code>public int getIntValue(SSIFeatureNames which)</code>
@@ -129,7 +129,7 @@ frame.applyValue(SSIFeatureNames.prosody_msspeech_confidence, confidence);
 </source>
 
 = SSITypes =
-This interface defines all the features that are contained in an [[SSIFrame]].
+This interface defines all the features that are contained in an '''SSIFrame'''.
 The list of features is defined in the enum ''SSIFeatureNames'' in the ''SSITypes'' class.
 
 See [#Complete List of Feature Names|below] for a copy of this list (note that this copy might be not updated).
