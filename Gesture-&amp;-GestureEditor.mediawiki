@@ -225,7 +225,7 @@ Examples of complete gestures :
 (Original Author: Dr. Jing HUANG)<br>
 This page shows the module about GestureEditorModule in Greta System.<br>
 It is used to build your proper Gestures (then defining in XML file).<br>
-[[http://greta.isir.upmc.fr/images/6/60/GestureEditor.png.png]]
+[[http://greta.isir.upmc.fr/images/6/60/GestureEditor.png]]
 ==Structure==
 *'''Arm position''' defines the gesture arm position by Symbolic value in gesture space.
 *'''Hand Shape''' defines the hand shape key frame which is already defined in library.
