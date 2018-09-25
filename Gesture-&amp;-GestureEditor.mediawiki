@@ -225,7 +225,7 @@ Examples of complete gestures :
 (Original Author: Dr. Jing HUANG)<br>
 This page shows the module about GestureEditorModule in Greta System.<br>
 It is used to build your proper Gestures (then defining in XML file).<br>
-[[File:gestureEditor.png]]
+[[http://greta.isir.upmc.fr/images/6/60/GestureEditor.png.png]]
 ==Structure==
 *'''Arm position''' defines the gesture arm position by Symbolic value in gesture space.
 *'''Hand Shape''' defines the hand shape key frame which is already defined in library.
@@ -249,7 +249,7 @@ We group these parameters into 3 sets:
 
 *'''Sequential Variation''' controls the time based variation;
 **'''Power''' uses various easing in-out functions
-[[File:easeinout.PNG]]
+[[http://greta.isir.upmc.fr/images/b/b1/Easeinout.PNG]
 *'''Power Variation allows''' us to further control the dynamism of these movements.
 **'''Power''' also changes the postures.  It means that a larger value of power influences more body parts.
-[[File:gestureVariation.PNG]]
+[[http://greta.isir.upmc.fr/images/3/32/GestureVariation.PNG]]
