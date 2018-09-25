@@ -1,0 +1,255 @@
+= Gestures =
+<source>
+#!access
+#allow(WIKI_CREATE)
+</source>
+
+[[Fichier:arm_hand.jpg|100%]]
+
+
+In GretaModular, gestures are the movements executed with the arms. 
+
+These gestures follow Kendon description of gestures when describing their phases. When executing a gesture, we have a preparation phase, a stroke and a retraction phase.
+
+<source>
+#!access
+#allow(WIKI_CREATE)
+</source>
+
+[[Fichier:gestureskendon.jpg|100%]]
+
+
+The gestures are defined in the file ''gestuary.xml''.
+
+New gestures can be defined in this file using an xml description of the gestures.
+
+The content of this file can also be edited using the GestureEditor tool, a graphical interface for gesture edition, provided with GretaModular.
+
+
+== Naming Convention ==
+
+In GretaModular, a naming convention is followed when creating gestures. A gesture is referenced by its category and its name/id.
+
+The category is a single word, like ''performative'' or ''iconic'' for instance. The name contains several informations : 
+* The actual name of the gesture
+* The type if it uses one (a position) or several (a complete gesture) phases
+* If it uses one or both hands
+* An (optional) adjective to differentiate similar gestures
+
+<source>
+#!xml
+<gesture category="<categoryName>" id="<actualName>_<Ges/Pos>_<B/R/L>%_<adjective>%">
+</gesture>
+</source>
+
+Examples: 
+
+<source>
+#!xml
+<gesture category="performative" id="accept_Ges_L">
+</gesture>
+</source>
+<source>
+#!xml
+<gesture category="deictic" id="you_Ges_R_High">
+</gesture>
+</source>
+
+
+== Phases ==
+
+A gesture is composed of one or many phases. These phases describe the stroke of the gesture.
+If a gesture is composed of only one phase, it is considered as a position.
+A phase is referenced with a type : 
+* STROKE-START if it is the first or the only phase of the gesture
+* STROKE-END if it is the last phase of the gesture
+* STROKE for every phase between STROKE_START and STROKE-END
+
+Examples : 
+<source>
+#!xml
+<gesture category="deictic" id="you_Ges_R_High">
+   <phase type="STROKE-START">
+   </phase>
+   <phase type="STROKE-END">
+   </phase>
+</gesture>
+</source>
+<source>
+#!xml
+<gesture category="iconic" id="count_Ges_R">
+   <phase type="STROKE-START">
+   </phase>
+   <phase type="STROKE">
+   </phase>
+   <phase type="STROKE">
+   </phase>
+   <phase type="STROKE">
+   </phase>
+   <phase type="STROKE-END">
+   </phase>
+</gesture>
+</source>
+
+
+== Hand configurations ==
+
+In each phase, a hand configuration has to be described. Both hands (left and right) can be described or only one. Hand configurations are composed of the actual position of the wrist in the space and the orientation of the hand.
+For now the wrist positions can be described using two different kinds of position:
+* The SymbolicPosition
+* The TouchPosition
+The hand orientation is described by defining the orientation of the palm and the fingers.
+
+Examples : 
+
+<source>
+#!xml
+<phase type="STROKE">
+            <hand distanceFixed="true" fingersOrientationRatio="1.0"
+                handShapeFixed="true" horizontalFixed="true"
+                palmOrientationRatio="0.0" side="Right" verticalFixed="true">
+                <verticalLocation>YUpperC</verticalLocation>
+                <horizontalLocation>XC</horizontalLocation>
+                <locationDistance>ZNear</locationDistance>
+                <handShape>form_fist</handShape>
+                <palmOrientation>INWARD</palmOrientation>
+                <fingersOrientation>AWAY</fingersOrientation>
+                <palmOrientationSupplementary>DOWN</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>AWAY</fingersOrientationSupplementary>
+            </hand>
+</phase>
+
+<phase type="STROKE-START">
+            <hand distanceFixed="true" fingersOrientationRatio="0.1"
+                handShapeFixed="true" horizontalFixed="true"
+                palmOrientationRatio="0.0" side="LEFT" verticalFixed="true">
+                <verticalLocation>YUpperP</verticalLocation>
+                <horizontalLocation>XC</horizontalLocation>
+                <locationDistance>ZNear</locationDistance>
+                <handShape>form_fist</handShape>
+                <palmOrientation>INWARD</palmOrientation>
+                <fingersOrientation>UP</fingersOrientation>
+                <palmOrientationSupplementary>DOWN</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>AWAY</fingersOrientationSupplementary>
+            </hand>
+            <hand distanceFixed="true" fingersOrientationRatio="0.0"
+                handShapeFixed="true" horizontalFixed="true"
+                palmOrientationRatio="0.0" side="Right" verticalFixed="true">
+                <verticalLocation>YUpperP</verticalLocation>
+                <horizontalLocation>XC</horizontalLocation>
+                <locationDistance>ZNear</locationDistance>
+                <handShape>form_fist</handShape>
+                <palmOrientation>INWARD</palmOrientation>
+                <fingersOrientation>UP</fingersOrientation>
+                <palmOrientationSupplementary>DOWN</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>AWAY</fingersOrientationSupplementary>
+            </hand>
+</phase>
+
+<phase type="STROKE-START">
+            <hand fingersOrientationRatio="0.5" handShapeFixed="true"
+                palmOrientationRatio="0.5" side="Left">
+                <touchPosition>belly</touchPosition>
+                <handShape>symbol_3_open</handShape>
+                <palmOrientation>TOWARD</palmOrientation>
+                <fingersOrientation>INWARD</fingersOrientation>
+                <palmOrientationSupplementary>TOWARD</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>INWARD</fingersOrientationSupplementary>
+            </hand>
+</phase>
+</source>
+
+New gestures can be added or edited directly by changing the ''gestuary.xml'' file, or by using the GestureEditor tool.
+The GestureEditor actually edit the same ''gestuary.xml'' file.
+
+Examples of complete gestures :
+<source>
+#!xml
+<gesture category="adjectival" id="large_Ges_B">
+        <phase type="STROKE-START">
+            <hand distanceFixed="true" fingersOrientationRatio="0.5"
+                handShapeFixed="true" horizontalFixed="true"
+                palmOrientationRatio="0.34" side="LEFT" verticalFixed="true">
+                <verticalLocation>YUpperC</verticalLocation>
+                <horizontalLocation>XRF</horizontalLocation>
+                <locationDistance>ZMiddle</locationDistance>
+                <handShape>form_open</handShape>
+                <palmOrientation>INWARD</palmOrientation>
+                <fingersOrientation>AWAY</fingersOrientation>
+                <palmOrientationSupplementary>TOWARD</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>UP</fingersOrientationSupplementary>
+            </hand>
+            <hand distanceFixed="true" fingersOrientationRatio="0.53"
+                handShapeFixed="true" horizontalFixed="true"
+                palmOrientationRatio="0.34" side="Right" verticalFixed="true">
+                <verticalLocation>YUpperC</verticalLocation>
+                <horizontalLocation>XRF</horizontalLocation>
+                <locationDistance>ZMiddle</locationDistance>
+                <handShape>form_open</handShape>
+                <palmOrientation>INWARD</palmOrientation>
+                <fingersOrientation>AWAY</fingersOrientation>
+                <palmOrientationSupplementary>TOWARD</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>UP</fingersOrientationSupplementary>
+            </hand>
+        </phase>
+        <phase type="STROKE-END">
+            <hand distanceFixed="true" fingersOrientationRatio="0.52"
+                handShapeFixed="true" horizontalFixed="true"
+                palmOrientationRatio="0.28" side="LEFT" verticalFixed="true">
+                <verticalLocation>YUpperC</verticalLocation>
+                <horizontalLocation>XP</horizontalLocation>
+                <locationDistance>ZMiddle</locationDistance>
+                <handShape>form_open</handShape>
+                <palmOrientation>INWARD</palmOrientation>
+                <fingersOrientation>UP</fingersOrientation>
+                <palmOrientationSupplementary>AWAY</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>AWAY</fingersOrientationSupplementary>
+            </hand>
+            <hand distanceFixed="true" fingersOrientationRatio="0.57"
+                handShapeFixed="true" horizontalFixed="true"
+                palmOrientationRatio="0.33" side="Right" verticalFixed="true">
+                <verticalLocation>YUpperC</verticalLocation>
+                <horizontalLocation>XP</horizontalLocation>
+                <locationDistance>ZMiddle</locationDistance>
+                <handShape>form_open</handShape>
+                <palmOrientation>INWARD</palmOrientation>
+                <fingersOrientation>UP</fingersOrientation>
+                <palmOrientationSupplementary>AWAY</palmOrientationSupplementary>
+                <fingersOrientationSupplementary>AWAY</fingersOrientationSupplementary>
+            </hand>
+        </phase>
+</gesture>
+</source>
+
+=Gesture Editor=
+(Original Author: Dr. Jing HUANG)<br>
+This page shows the module about GestureEditorModule in Greta System.<br>
+It is used to build your proper Gestures (then defining in XML file).<br>
+[[File:gestureEditor.png]]
+==Structure==
+*'''Arm position''' defines the gesture arm position by Symbolic value in gesture space.
+*'''Hand Shape''' defines the hand shape key frame which is already defined in library.
+*'''Hand Orientation''' defines the hand orientation by using different combination of directions. 
+*'''Curve Trajectory''' defines the trajectory for arm gesture by adding new key frames on the path.
+*'''Expressive parameter''' defines the expressivity that can influence the variation of a whole gesture.
+
+==Arm position==
+the gesture space using symbolic representations in 3 dimensions by McNeill sectors
+*'''X''': XEP, XP, XC, XCC, XOppC
+*'''Y''': YUpperEP, YUpperP, YUpperC, YCC, YLowerC, YLowerP, YLowerEP
+*'''Z''': ZNear, ZMiddle, ZFar
+
+==Expressive parameter==
+We define the expressivity as the manner of executing the gestures<br>
+We have modulated the quality of body movements by a set of expressivity parameters<br>
+We group these parameters into 3 sets:
+*'''Gesture Volume''' controls the spatial variation of gestures;[[BR]]
+*'''spatial parameter''' controls the variation of McNeill's sectors
+*'''openness parameter''' changes the gesture form (elbow space) in IK
+
+*'''Sequential Variation''' controls the time based variation;
+**'''Power''' uses various easing in-out functions
+[[File:easeinout.PNG]]
+*'''Power Variation allows''' us to further control the dynamism of these movements.
+**'''Power''' also changes the postures.  It means that a larger value of power influences more body parts.
+[[File:gestureVariation.PNG]]
