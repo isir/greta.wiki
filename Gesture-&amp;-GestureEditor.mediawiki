@@ -4,7 +4,7 @@
 #allow(WIKI_CREATE)
 </source>
 
-[[Fichier:arm_hand.jpg|100%]]
+[[http://greta.isir.upmc.fr/images/a/a2/Arm_hand.jpg|100%]]
 
 
 In GretaModular, gestures are the movements executed with the arms. 
@@ -16,7 +16,7 @@ These gestures follow Kendon description of gestures when describing their phase
 #allow(WIKI_CREATE)
 </source>
 
-[[Fichier:gestureskendon.jpg|100%]]
+[[http://greta.isir.upmc.fr/images/5/51/Gestureskendon.jpg|100%]]
 
 
 The gestures are defined in the file ''gestuary.xml''.
