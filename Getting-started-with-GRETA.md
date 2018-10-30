@@ -122,7 +122,7 @@ category=&quot;iconic&quot; id=&quot;count\_Ges\_R&quot;\&gt;
 - Curve Trajectory defines the trajectory for arm gesture by adding new key frames on the path.
 - Expressive parameter defines the expressivity that can influence the variation of a whole gesture.
 
-# Hand configurations
+# Generating new hand configurations
 
 In each phase, a hand configuration has to be described. Both hands (left and right) can be described or only one. Hand configurations are composed of the actual position of the wrist in the space and the orientation of the hand. For now the wrist positions can be described using two different kinds of position:
 
