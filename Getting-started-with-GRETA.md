@@ -410,11 +410,10 @@ Now let&#39;s move on to the FML part that specifies the gestures and expression
 
 We will use the following gestures and facial expressions for creating the interaction.
 
-1. **[**Greet\_Ges\_R**]** [joyStrong] **Hello**
-2. **[**Suggest\_Ges\_B**] Let&#39;s count together from one to three.**
-3. **[**Ask\_Ges\_R**] Okay?. Let&#39;s start.**
-4. **[**Count\_Ges\_R**] One. Two. Three**
-5. **[**Great\_Ges\_B**][**surprise-happy] **Great!**
+1. **[**Greet\_Ges\_R**]** [joyStrong] **Hello, Let&#39;s count together from one to three.****
+2. **[**Ask\_Ges\_R**] Okay. Let&#39;s start.**
+3. **[**Count\_Ges\_R**] One. Two. Three**
+4. **[**Great\_Ges\_B**][**surprise-happy] **Great**
 
 Now, let&#39;s write the fml for the same.
 ```xml
@@ -467,8 +466,6 @@ Here&#39;s the sample of how the final result: [https://www.youtube.com/watch?v=
 - To record a video: Go to capture controller: press &#39;video&#39;. It starts recording right away. You then need to run the FML file from FML File reader. Once the FML file is over, press Stop on the Capture Controller. An AVI file is saved in the main directory of the software.
 - Do version the code. There is no undo function and most of the settings are saved in the project as text files. The easiest way to restore your project after you do something bad is by having it versioned in the first place, and then wiping out your destructive changes.
 - Sample videos of GRETA
-
-[https://www.youtube.com/watch?v=nLjXgHLidsM](https://www.youtube.com/watch?v=nLjXgHLidsM)
 
 [https://www.youtube.com/watch?v=QFLlEhoD600](https://www.youtube.com/watch?v=QFLlEhoD600)
 
