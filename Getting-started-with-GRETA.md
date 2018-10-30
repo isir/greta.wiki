@@ -87,11 +87,6 @@ The category is a single word, like performative or iconic for instance. The nam
 <gesture category="<categoryName>" id="<actualName>_<Ges/Pos>_<B/R/L>%_<adjective>%">
 </gesture>
 ```
-#!xml
-
-\&lt;gesturecategory=&quot;\&lt;categoryName\&gt;&quot;id=&quot;\&lt;actualName\&gt;\_\&lt;Ges/Pos\&gt;\_\&lt;B/R/L\&gt;%\_\&lt;adjective\&gt;%&quot;\&gt;
-
-\&lt;/gesture\&gt;
 
 **Phases**
 
@@ -111,21 +106,6 @@ Examples :
    <phase type="STROKE-END"></phase>
 </gesture>
 ```
-
-\&lt;gesture
-
-category=&quot;iconic&quot; id=&quot;count\_Ges\_R&quot;\&gt;
-   \&lt;phase type=&quot;STROKE-START&quot;\&gt;
-   \&lt;/phase\&gt;
-   \&lt;phase type=&quot;STROKE&quot;\&gt;
-   \&lt;/phase\&gt;
-   \&lt;phase type=&quot;STROKE&quot;\&gt;
-   \&lt;/phase\&gt;
-   \&lt;phase type=&quot;STROKE&quot;\&gt;
-   \&lt;/phase\&gt;
-   \&lt;phase type=&quot;STROKE-END&quot;\&gt;
-   \&lt;/phase\&gt;
-\&lt;/gesture\&gt;
 
 - To add strokes for various phases during the gesture from the GestureEditor window, go to Gesture \&gt; Add Keyframe. This will add a new stroke between the STROKE START and STROKE END.
 - You can also specify the arms which are active during the gesture by selecting the checkboxes provided.
