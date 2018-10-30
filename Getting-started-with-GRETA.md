@@ -93,7 +93,9 @@ The category is a single word, like performative or iconic for instance. The nam
 A gesture is composed of one or many phases. These phases describe the stroke of the gesture. If a gesture is composed of only one phase, it is considered as a position. A phase is referenced with a type :
 
 STROKE-START if it is the first or the only phase of the gesture
+
 STROKE-END if it is the last phase of the gesture
+
 STROKE for every phase between STROKE\_START and STROKE-END
 
 Examples :
@@ -203,7 +205,7 @@ Here is an example,
 </fml>
 ```
 ![image](https://user-images.githubusercontent.com/39828754/47734592-ddc32d00-dc6a-11e8-976b-d5e278a82c9d.png)
-**Designing a new multimodal interaction episode**
+# Designing a new multimodal interaction episode
 
 Let&#39;s try to build a more complex instance for multimodal interaction that involves hand gestures, hand shapes, speech and facial expressions together. For a reference, go and watch the video on &#39;Common french gestures&#39; and try to make GRETA character do one of the gestures while speaking in French.
 
@@ -217,27 +219,24 @@ We will create an instance where GRETA asks the user to count from one to three 
 
 Here&#39;s the dialogue for the speech:
 
-**Hello,**
+**Hello,Let&#39;s count together from one to three.**
 
-**Let&#39;s count together from one to three.**
+**Okay. Let&#39;s start.**
 
-**Okay?**
-
-**One , two, Three**
+**One. Two. Three**
 
 **Great**
 
 To design the interaction, it is better to break down the script into blocks that convey specific intents, gestures and emotions.
 
-1. **[**Greeting**] Hello**
-2. **[**Instruction**] We will count together from one to three.**
-3. **[**Question**] Okay?. Let&#39;s start.**
-4. **[**Performance**] One . Two. Three**
-5. **[**Response**] Great!**
+1. **[**Greeting**] Hello, Let&#39;s count together from one to three.****
+2. **[**Question**] Okay. Let&#39;s start.**
+3. **[**Performance**] One . Two. Three**
+4. **[**Response**] Great**
 
 **Making GRETA count**
 
-For the instances from 1 - 3 you can find predefined gestures in the GRETA platform.So let&#39;s try to create few new gestures in GRETA that involves both gesture and handshape manipulations with multiple strokes.
+For the instances from 1 - 2 you can find predefined gestures in the GRETA platform.So let&#39;s try to create few new gestures in GRETA that involves both gesture and handshape manipulations with multiple strokes.
 
 To make GRETA do the counting gesture, we will have to make use of strokes in the GestureEditor. For this, first define the handshapes with one, two and three fingers respectively using the handshape editor.
 
