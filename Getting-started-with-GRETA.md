@@ -7,6 +7,7 @@ Greta depends on external software for Speech Synthesis, Cereproc or OpenMary, a
 # Quick start
 
 - Navigate to [https://github.com/gretaproject/greta](https://github.com/gretaproject/greta) and clone the repository to retrieve all files from the GRETA project.
+![image](https://user-images.githubusercontent.com/39828754/47734241-465dda00-dc6a-11e8-8eae-f3b08fcc3a41.png)
 
 Greta is composed of several Java projects, you need to open them in your favorite Java IDE and to build them.
 - Open the downloaded file and go to the folder &quot;\bin\Player\Lib\External\{your platform}.
@@ -16,11 +17,13 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
 
 - Run the modular.exe from the greta-master/bin to launch GRETA virtual agent.
 - This action would launch the player window, configuration window, FML reader and BML reader windows.
+![image](https://user-images.githubusercontent.com/39828754/47734359-7a38ff80-dc6a-11e8-93e6-14f0a33688f4.png)
 # Installing the speech synthesizer
 
 - Two speech synthesizers are compatible with Greta so far, OpenMary and Cereproc. If you plan on using Cereproc, you need to acquire a license and place the voices and their respective license files in the &quot;bin\Common\Data\Cereproc&quot; folder. If you plan on using OpenMary, you need to have an OpenMary server running. For this tutorial we will focus on using Openmary for speech.
 - Go to [http://mary.dfki.de/download/index.html](http://mary.dfki.de/download/index.html) and install MARY TTS.
 - After the installation, navigate to the foldermarytts-5.2\marytts-5.2\bin and run the marytts-server.bat file to start the MaryTTS server. Once the server is up and running, you will be able to see the port number.
+![image](https://user-images.githubusercontent.com/39828754/47734454-a48abd00-dc6a-11e8-9ce9-5aaaca5a9d83.png)
 
 - You can change and verify the address and the port number of your server in the file &quot;\greta-master\greta-master\bin\vib.ini&quot;. You can also check the character files in &quot;bin\Common\Data\characters&quot; to verify which voices are needed and used.
 - Now we have to add the OpenMary Client module to the agent in the configuration window. Add the module from &#39;TTS&#39; category under &#39;ADD&#39; tab and connect it to the TTS module.
@@ -28,6 +31,7 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
 # Quick demo
 
 - Short and simple interaction episodes of GRETA can be played by launching the examples in \greta-master\bin\Examples\DemoEN folder.
+![image](https://user-images.githubusercontent.com/39828754/47734473-ab193480-dc6a-11e8-9ba2-25d6b2fb2ee6.png)
 - Open \greta-master\bin\Examples\DemoEN\1-Welcome.xml using the FML file reader window and click on send to see the interaction.
 - Open the 1-Welcome.xml file in text editor and try to understand how the fml and bml components are defined. You can also try changing the speech dialogue and fml/bml parameters to understand the interaction-flow.
 
@@ -39,8 +43,10 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
 - ❖❖Lower Face - Up / Down / Horizontal (Mouth openness or stretch...)
 - ❖❖Lower Face - Oblique / Orbital (Smile and other mouth configuration...)
 - ❖❖Misc (nose and cheek...)
+![image](https://user-images.githubusercontent.com/39828754/47734494-b2404280-dc6a-11e8-8a39-134dfe322a68.png)
 
 - By varying the values for different combinations of Action Units, we can create new facial expressions in the virtual agent. For example, to create the expression for &#39;surprise&#39;, the action units involved are 1,2,5 and 26. Refer to the following table to create any of these emotions in the virtual character&#39;s face.
+![image](https://user-images.githubusercontent.com/39828754/47734502-b8362380-dc6a-11e8-9e6b-a8ecb66451c6.png)
 
 - To compose a new facial expression, add the FaceLibrary Viewer module to the agent configuration window. You can find it in the configuration window under the &#39;ADD&#39; tab inside &#39;Tools&#39; category.
 - Connect it to the &quot;Simple AU Performer&quot; (Add / AU Performers / Simple AU Performer). In the off-the-shelf module, it is already available with as the &quot;AU to FAP&quot; node
@@ -61,6 +67,7 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
     \&lt;/expression\&gt;
 
 - Whenever you do a change in a Library, you need to reload the GRETA-Platform to be able to manipulate it. Libraries are loaded into the system only when it is first run.
+![image](https://user-images.githubusercontent.com/39828754/47734518-be2c0480-dc6a-11e8-9e4b-b524eda76aac.png)
 
 # Generating New Gestures
 
@@ -68,6 +75,7 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
 - To create a new gesture, use the Gesture editor module in the &#39;Tools&#39; category.
 - Connect it to the Behavior Realizer (Add / Behavior Realizer). The node is already available in the off-the-shelf module
 - You can start editing the existing gesture. You can also create new ones.
+![image](https://user-images.githubusercontent.com/39828754/47734538-c5531280-dc6a-11e8-932a-9d7896b2b0ca.png)
 
 - The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can be defined in this file using an xml description of the gestures.
 
@@ -113,6 +121,7 @@ category=&quot;iconic&quot; id=&quot;count\_Ges\_R&quot;\&gt;
 
 - To add strokes for various phases during the gesture from the GestureEditor window, go to Gesture \&gt; Add Keyframe. This will add a new stroke between the STROKE START and STROKE END.
 - You can also specify the arms which are active during the gesture by selecting the checkboxes provided.
+![image](https://user-images.githubusercontent.com/39828754/47734550-cc7a2080-dc6a-11e8-9109-827cc4164e07.png)
 
 **Structure**
 
@@ -193,7 +202,7 @@ Here is an example,
 
 |         \&lt;fml\&gt;                \&lt;performative id=&quot;p1&quot; type=&quot;new\_gesture1&quot; start=&quot;s1:tm1&quot; end=&quot;s1:tm2&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;deictic id=&quot;d1&quot; type=&quot;selftouch&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;emotion id=&quot;e1&quot; type=&quot;new\_expression1&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;performative id=&quot;p2&quot; type=&quot;propose&quot; start=&quot;s1:tm3&quot; end=&quot;s1:tm5&quot; importance=&quot;1.0&quot;/\&gt;        \&lt;/fml\&gt;  |
 | --- |
-
+![image](https://user-images.githubusercontent.com/39828754/47734592-ddc32d00-dc6a-11e8-976b-d5e278a82c9d.png)
 **Designing a new multimodal interaction episode**
 
 Let&#39;s try to build a more complex instance for multimodal interaction that involves hand gestures, hand shapes, speech and facial expressions together. For a reference, go and watch the video on &#39;Common french gestures&#39; and try to make GRETA character do one of the gestures while speaking in French.
@@ -237,6 +246,7 @@ To make GRETA do the counting gesture, we will have to make use of strokes in th
 - Open bin/BehaviorRealizer/AnimationLexicon/HandShape.xml
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
+![image](https://user-images.githubusercontent.com/39828754/47734571-d56af200-dc6a-11e8-94d2-5eb3c0f86d1d.png)
 
 After creating the handshapes, make sure you reload GRETA to make the changes effective.
 
