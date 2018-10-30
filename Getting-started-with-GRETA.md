@@ -10,30 +10,30 @@ Greta depends on external software for Speech Synthesis, Cereproc or OpenMary, a
 ![image](https://user-images.githubusercontent.com/39828754/47734241-465dda00-dc6a-11e8-8eae-f3b08fcc3a41.png)
 
 Greta is composed of several Java projects, you need to open them in your favorite Java IDE and to build them.
-- Open the downloaded file and go to the folder &quot;\bin\Player\Lib\External\{your platform}.
-- You need to edit the plugins configuration files Plugins\_DX9.cfg and Plugins\_OpenGL.cfg. Change the PluginFolder variable so it uses the absolute path (starting from &quot;C:/...&quot;) instead of the relative path as follows.
+- Open the downloaded file and go to the folder ``\bin\Player\Lib\External\{your platform}``.
+- You need to edit the plugins configuration files Plugins\_DX9.cfg and Plugins\_OpenGL.cfg. Change the PluginFolder variable so it uses the absolute path (starting from ``C:/...``) instead of the relative path as follows.
 
-PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
+``PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL``
 
-- Run the modular.exe from the greta-master/bin to launch GRETA virtual agent.
+- Run the modular.exe from the ``greta-master/bin`` to launch GRETA virtual agent.
 - This action would launch the player window, configuration window, FML reader and BML reader windows.
 ![image](https://user-images.githubusercontent.com/39828754/47734359-7a38ff80-dc6a-11e8-93e6-14f0a33688f4.png)
 # Installing the speech synthesizer
 
-- Two speech synthesizers are compatible with Greta so far, OpenMary and Cereproc. If you plan on using Cereproc, you need to acquire a license and place the voices and their respective license files in the &quot;bin\Common\Data\Cereproc&quot; folder. If you plan on using OpenMary, you need to have an OpenMary server running. For this tutorial we will focus on using Openmary for speech.
+- Two speech synthesizers are compatible with Greta so far, OpenMary and Cereproc. If you plan on using Cereproc, you need to acquire a license and place the voices and their respective license files in the ``bin\Common\Data\Cereproc`` folder. If you plan on using OpenMary, you need to have an OpenMary server running. For this tutorial we will focus on using Openmary for speech.
 - Go to [http://mary.dfki.de/download/index.html](http://mary.dfki.de/download/index.html) and install MARY TTS.
-- After the installation, navigate to the foldermarytts-5.2\marytts-5.2\bin and run the marytts-server.bat file to start the MaryTTS server. Once the server is up and running, you will be able to see the port number.
+- After the installation, navigate to the folder ``marytts-5.2\marytts-5.2\bin`` and run the ``marytts-server.bat`` file to start the MaryTTS server. Once the server is up and running, you will be able to see the port number.
 ![image](https://user-images.githubusercontent.com/39828754/47734454-a48abd00-dc6a-11e8-9ce9-5aaaca5a9d83.png)
 
-- You can change and verify the address and the port number of your server in the file &quot;\greta-master\greta-master\bin\vib.ini&quot;. You can also check the character files in &quot;bin\Common\Data\characters&quot; to verify which voices are needed and used.
-- Now we have to add the OpenMary Client module to the agent in the configuration window. Add the module from &#39;TTS&#39; category under &#39;ADD&#39; tab and connect it to the TTS module.
+- You can change and verify the address and the port number of your server in the file ``\greta-master\greta-master\bin\vib.ini``. You can also check the character files in ``bin\Common\Data\characters`` to verify which voices are needed and used.
+- Now we have to add the OpenMary Client module to the agent in the configuration window. Add the module from 'TTS' category under 'ADD' tab and connect it to the TTS module.
 
 # Quick demo
 
-- Short and simple interaction episodes of GRETA can be played by launching the examples in \greta-master\bin\Examples\DemoEN folder.
+- Short and simple interaction episodes of GRETA can be played by launching the examples in ``\greta-master\bin\Examples\DemoEN`` folder.
 ![image](https://user-images.githubusercontent.com/39828754/47734473-ab193480-dc6a-11e8-9ba2-25d6b2fb2ee6.png)
-- Open \greta-master\bin\Examples\DemoEN\1-Welcome.xml using the FML file reader window and click on send to see the interaction.
-- Open the 1-Welcome.xml file in text editor and try to understand how the fml and bml components are defined. You can also try changing the speech dialogue and fml/bml parameters to understand the interaction-flow.
+- Open ``\greta-master\bin\Examples\DemoEN\1-Welcome.xml`` using the FML file reader window and click on send to see the interaction.
+- Open the ``1-Welcome.xml`` file in text editor and try to understand how the fml and bml components are defined. You can also try changing the speech dialogue and fml/bml parameters to understand the interaction-flow.
 
 # Generating New Facial expressions
 
@@ -45,13 +45,13 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
 - ❖❖Misc (nose and cheek...)
 ![image](https://user-images.githubusercontent.com/39828754/47734494-b2404280-dc6a-11e8-8a39-134dfe322a68.png)
 
-- By varying the values for different combinations of Action Units, we can create new facial expressions in the virtual agent. For example, to create the expression for &#39;surprise&#39;, the action units involved are 1,2,5 and 26. Refer to the following table to create any of these emotions in the virtual character&#39;s face.
+- By varying the values for different combinations of Action Units, we can create new facial expressions in the virtual agent. For example, to create the expression for 'surprise', the action units involved are 1,2,5 and 26. Refer to the following table to create any of these emotions in the virtual character's face.
 ![image](https://user-images.githubusercontent.com/39828754/47734502-b8362380-dc6a-11e8-9e6b-a8ecb66451c6.png)
 
-- To compose a new facial expression, add the FaceLibrary Viewer module to the agent configuration window. You can find it in the configuration window under the &#39;ADD&#39; tab inside &#39;Tools&#39; category.
-- Connect it to the &quot;Simple AU Performer&quot; (Add / AU Performers / Simple AU Performer). In the off-the-shelf module, it is already available with as the &quot;AU to FAP&quot; node
-- You can start editing the FaceLibraryViewer by changing the AU values. Don&#39;t forget to save your modification. You can also create new ones.
-- The new facial expression will be saved in BehaviorRealizer/facelibrary.xml.
+- To compose a new facial expression, add the FaceLibrary Viewer module to the agent configuration window. You can find it in the configuration window under the 'ADD'; tab inside 'Tools' category.
+- Connect it to the "Simple AU Performer" (Add / AU Performers / Simple AU Performer). In the off-the-shelf module, it is already available with as the "AU to FAP" node
+- You can start editing the FaceLibraryViewer by changing the AU values. Don't forget to save your modification. You can also create new ones.
+- The new facial expression will be saved in ``BehaviorRealizer/facelibrary.xml``.
 - You can also specify the intensity for each AU manually by modifying the file.
 ```xml
 <expression class="faceexp" instance="new_expression1">
@@ -68,12 +68,12 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
 # Generating New Gestures
 
 - In GRETA, gestures are the movements executed with the arms.
-- To create a new gesture, use the Gesture editor module in the &#39;Tools&#39; category.
+- To create a new gesture, use the Gesture editor module in the 'Tools' category.
 - Connect it to the Behavior Realizer (Add / Behavior Realizer). The node is already available in the off-the-shelf module
 - You can start editing the existing gesture. You can also create new ones.
 ![image](https://user-images.githubusercontent.com/39828754/47734538-c5531280-dc6a-11e8-932a-9d7896b2b0ca.png)
 
-- The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can be defined in this file using an xml description of the gestures.
+- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can be defined in this file using an xml description of the gestures.
 
 In GretaModular, a naming convention is followed when creating gestures. A gesture is referenced by its category and its name/id.
 
@@ -109,7 +109,7 @@ Examples :
 </gesture>
 ```
 
-- To add strokes for various phases during the gesture from the GestureEditor window, go to Gesture \&gt; Add Keyframe. This will add a new stroke between the STROKE START and STROKE END.
+- To add strokes for various phases during the gesture from the GestureEditor window, go to Gesture &gt; Add Keyframe. This will add a new stroke between the STROKE START and STROKE END.
 - You can also specify the arms which are active during the gesture by selecting the checkboxes provided.
 ![image](https://user-images.githubusercontent.com/39828754/47734550-cc7a2080-dc6a-11e8-9109-827cc4164e07.png)
 
@@ -148,16 +148,16 @@ Example:
 </phase>
 ```
 
-- To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
+- To edit the handshape graphically, add the HandShape Editor module from the 'Tools' category and connect it to the  MPEG4 Animatable block .
 - The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
-- Open bin/BehaviorRealizer/AnimationLexicon/HandShape.xml
+- Open ``bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 
 # Creating a new instance for interaction
 
-- Now we can use the newly created expression and gesture to create a new sample interaction. To use the newly added gestures and expressions, we have to define the lexicon pair (Communicative act, multimodal behavior) in BehaviorPlanner/IntentionLexicon/lexicon\_Camille.xml.
-- Open bin/BehaviorPlanner/IntentionLexicon/lexicon{\_\&lt;character\&gt;}.xml, manually add the gesture as follows:
+- Now we can use the newly created expression and gesture to create a new sample interaction. To use the newly added gestures and expressions, we have to define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
+- Open ``bin/BehaviorPlanner/IntentionLexicon/lexicon{_<character>}.xml``, manually add the gesture as follows:
 
 -
   - 
@@ -242,7 +242,7 @@ To make GRETA do the counting gesture, we will have to make use of strokes in th
 
 - To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
 - The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
-- Open bin/BehaviorRealizer/AnimationLexicon/HandShape.xml
+- Open ``bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 ![image](https://user-images.githubusercontent.com/39828754/47734571-d56af200-dc6a-11e8-94d2-5eb3c0f86d1d.png)
@@ -255,11 +255,11 @@ Now, open the GestureEditor window and start editing the gesture. To make the ch
 2. Mid-stroke : Counting two
 3. Stroke END : Counting three
 
-To add the mid-stroke, go to Gesture\&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
+To add the mid-stroke, go to Gesture&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
 
-- The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can also be defined in this file using an xml description of the gestures.
+- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
 
-Here&#39;s the XML equivalent for the gesture :
+Here's the XML equivalent for the gesture :
 ```xml
 <gesture category="performative" id="Count_Ges_R">
 	<phase>
@@ -307,17 +307,17 @@ Here&#39;s the XML equivalent for the gesture :
 </gesture>
 ```
 
-**Creating the &#39;Great&#39; gesture**
+**Creating the 'Great' gesture**
 
-Let&#39;s start with the Handshape editor first and try to create the &#39;thumbs up&#39; shape needed for the gesture.
+Let's start with the Handshape editor first and try to create the 'thumbs up' shape needed for the gesture.
 
-- To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
+- To edit the handshape graphically, add the HandShape Editor module from the 'Tools' category and connect it to the  MPEG4 Animatable block .
 - The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
-- Open bin/BehaviorRealizer/AnimationLexicon/HandShape.xml
+- Open ``bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 
-Here&#39;s the XML equivalent of the handshape;
+Here's the XML equivalent of the handshape;
 ```xml
 <HandShape id="thumbs_up">
 	<r_index0 x="0.000" y="0.000" z="1.000"/>
@@ -345,7 +345,7 @@ Here&#39;s the XML equivalent of the handshape;
 Once you have created the handshape, now start creating the gesture using the arms.
 
 - Open the GestureEditor and create new gesture by adjusting the position and orientation parameters for both arms.
-- The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can also be defined in this file using an xml description of the gestures.
+- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
 
 Example:
 ```xml
@@ -380,7 +380,7 @@ Example:
 
 **Creating the XML file**
 
-Go on and create a new blank xml file for the new interaction. The XML file contains of both the BML and FML descriptions. Let&#39;s start with the BML part that deals with the speech content and parameters.
+Go on and create a new blank xml file for the new interaction. The XML file contains of both the BML and FML descriptions. Let's start with the BML part that deals with the speech content and parameters.
 
 ```xml
 <bml>
@@ -415,7 +415,7 @@ We will use the following gestures and facial expressions for creating the inter
 3. **[**Count\_Ges\_R**] One. Two. Three**
 4. **[**Great\_Ges\_B**][**surprise-happy] **Great**
 
-Now, let&#39;s write the fml for the same.
+Now, let's write the fml for the same.
 ```xml
 <fml>
 	<performative id="p1" type="Greet_Ges_R" start="s1:tm1" end="s1:tm2" importance="1.0"/>	
@@ -428,7 +428,7 @@ Now, let&#39;s write the fml for the same.
 
 **Defining the lexicon pair**
 
-Now let us define the lexicon pair (Communicative act, multimodal behavior) in BehaviorPlanner/IntentionLexicon/lexicon\_Camille.xml.
+Now let us define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
 ```xml
 <behaviorset name="performative-Greet_Ges_R">
 		<signals>
