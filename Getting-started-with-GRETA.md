@@ -193,3 +193,402 @@ Here is an example,
 
 |         \&lt;fml\&gt;                \&lt;performative id=&quot;p1&quot; type=&quot;new\_gesture1&quot; start=&quot;s1:tm1&quot; end=&quot;s1:tm2&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;deictic id=&quot;d1&quot; type=&quot;selftouch&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;emotion id=&quot;e1&quot; type=&quot;new\_expression1&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;performative id=&quot;p2&quot; type=&quot;propose&quot; start=&quot;s1:tm3&quot; end=&quot;s1:tm5&quot; importance=&quot;1.0&quot;/\&gt;        \&lt;/fml\&gt;  |
 | --- |
+
+**Designing a new multimodal interaction episode**
+
+Let&#39;s try to build a more complex instance for multimodal interaction that involves hand gestures, hand shapes, speech and facial expressions together. For a reference, go and watch the video on &#39;Common french gestures&#39; and try to make GRETA character do one of the gestures while speaking in French.
+
+Here&#39;s the link to the video : [https://youtu.be/tn2kew1FiWw](https://youtu.be/tn2kew1FiWw)
+
+**GRETA feeling GREAT !!**
+
+Let&#39;s go with the &#39;feeling great&#39; gesture and try to build a better interaction involving this gesture.
+
+We will create an instance where GRETA asks the user to count from one to three together and ends the interaction with the &#39;great&#39; gesture.
+
+Here&#39;s the dialogue for the speech:
+
+**Hello,**
+
+**Let&#39;s count together from one to three.**
+
+**Okay?**
+
+**One , two, Three**
+
+**Great**
+
+To design the interaction, it is better to break down the script into blocks that convey specific intents, gestures and emotions.
+
+1. **[**Greeting**] Hello**
+2. **[**Instruction**] We will count together from one to three.**
+3. **[**Question**] Okay?. Let&#39;s start.**
+4. **[**Performance**] One . Two. Three**
+5. **[**Response**] Great!**
+
+**Making GRETA count**
+
+For the instances from 1 - 3 you can find predefined gestures in the GRETA platform.So let&#39;s try to create few new gestures in GRETA that involves both gesture and handshape manipulations with multiple strokes.
+
+To make GRETA do the counting gesture, we will have to make use of strokes in the GestureEditor. For this, first define the handshapes with one, two and three fingers respectively using the handshape editor.
+
+- To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
+- The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
+- Open bin/BehaviorRealizer/AnimationLexicon/HandShape.xml
+- Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
+- Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
+
+After creating the handshapes, make sure you reload GRETA to make the changes effective.
+
+Now, open the GestureEditor window and start editing the gesture. To make the character count using fingers, the gesture should be broken down into three strokes:
+
+1. Stroke START : Counting one
+2. Mid-stroke : Counting two
+3. Stroke END : Counting three
+
+To add the mid-stroke, go to Gesture\&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
+
+- The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can also be defined in this file using an xml description of the gestures.
+
+Here&#39;s the XML equivalent for the gesture :
+
+  \&lt;gesture category=&quot;performative&quot; id=&quot;Count\_Ges\_R&quot;\&gt;
+
+        \&lt;phase\&gt;
+
+            \&lt;hand side=&quot;RIGHT&quot;\&gt;
+
+                \&lt;uniformPosition\&gt;
+
+                    \&lt;horizontalLocation fixed=&quot;false&quot;
+
+                        overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                \&lt;/uniformPosition\&gt;
+
+                \&lt;handShape overridable=&quot;false&quot; value=&quot;COUNT\_ONE&quot;/\&gt;
+
+                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
+
+                    w=&quot;0.7325260639190674&quot; x=&quot;0.10509379208087921&quot;
+
+                    y=&quot;0.6643162965774536&quot; z=&quot;0.10509379208087921&quot;/\&gt;
+
+            \&lt;/hand\&gt;
+
+        \&lt;/phase\&gt;
+
+        \&lt;phase\&gt;
+
+            \&lt;hand side=&quot;RIGHT&quot;\&gt;
+
+                \&lt;uniformPosition\&gt;
+
+                    \&lt;horizontalLocation fixed=&quot;false&quot;
+
+                        overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                \&lt;/uniformPosition\&gt;
+
+                \&lt;handShape overridable=&quot;false&quot; value=&quot;COUNT\_TWO&quot;/\&gt;
+
+                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
+
+                    w=&quot;0.7325260639190674&quot; x=&quot;0.10509379208087921&quot;
+
+                    y=&quot;0.6643162965774536&quot; z=&quot;0.10509379208087921&quot;/\&gt;
+
+            \&lt;/hand\&gt;
+
+        \&lt;/phase\&gt;
+
+        \&lt;phase\&gt;
+
+            \&lt;hand side=&quot;RIGHT&quot;\&gt;
+
+                \&lt;uniformPosition\&gt;
+
+                    \&lt;horizontalLocation fixed=&quot;false&quot;
+
+                        overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
+
+                \&lt;/uniformPosition\&gt;
+
+                \&lt;handShape overridable=&quot;false&quot; value=&quot;COUNT\_THREE&quot;/\&gt;
+
+                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
+
+                    w=&quot;0.7325260639190674&quot; x=&quot;0.10509379208087921&quot;
+
+                    y=&quot;0.6643162965774536&quot; z=&quot;0.10509379208087921&quot;/\&gt;
+
+            \&lt;/hand\&gt;
+
+        \&lt;/phase\&gt;
+
+    \&lt;/gesture\&gt;
+
+**Creating the &#39;Great&#39; gesture**
+
+Let&#39;s start with the Handshape editor first and try to create the &#39;thumbs up&#39; shape needed for the gesture.
+
+- To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
+- The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
+- Open bin/BehaviorRealizer/AnimationLexicon/HandShape.xml
+- Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
+- Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
+
+Here&#39;s the XML equivalent of the handshape;
+
+\&lt;HandShape id=&quot;thumbs\_up&quot;\&gt;
+
+        \&lt;r\_index0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;1.000&quot;/\&gt;
+
+        \&lt;r\_index2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;100.000&quot;/\&gt;
+
+        \&lt;r\_index1 x=&quot;12.000&quot; y=&quot;10.000&quot; z=&quot;76.000&quot;/\&gt;
+
+        \&lt;r\_middle1 x=&quot;6.000&quot; y=&quot;0.000&quot; z=&quot;86.000&quot;/\&gt;
+
+        \&lt;r\_index3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
+
+        \&lt;r\_middle0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;2.000&quot;/\&gt;
+
+        \&lt;r\_thumb3 x=&quot;17.000&quot; y=&quot;0.000&quot; z=&quot;0.000&quot;/\&gt;
+
+        \&lt;r\_pinky3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
+
+        \&lt;r\_thumb2 x=&quot;8.000&quot; y=&quot;0.000&quot; z=&quot;0.000&quot;/\&gt;
+
+        \&lt;r\_pinky2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;110.000&quot;/\&gt;
+
+        \&lt;r\_thumb1 x=&quot;8.000&quot; y=&quot;0.000&quot; z=&quot;0.000&quot;/\&gt;
+
+        \&lt;r\_pinky1 x=&quot;-8.999&quot; y=&quot;-15.999&quot; z=&quot;87.000&quot;/\&gt;
+
+        \&lt;r\_pinky0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;5.000&quot;/\&gt;
+
+        \&lt;r\_middle2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;110.000&quot;/\&gt;
+
+        \&lt;r\_ring3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
+
+        \&lt;r\_middle3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
+
+        \&lt;r\_ring2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;110.000&quot;/\&gt;
+
+        \&lt;r\_ring1 x=&quot;-2.000&quot; y=&quot;0.000&quot; z=&quot;89.000&quot;/\&gt;
+
+        \&lt;r\_ring0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;4.000&quot;/\&gt;
+
+    \&lt;/HandShape\&gt;
+
+Once you have created the handshape, now start creating the gesture using the arms.
+
+- Open the GestureEditor and create new gesture by adjusting the position and orientation parameters for both arms.
+- The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can also be defined in this file using an xml description of the gestures.
+
+Example:
+
+\&lt;gesture category=&quot;performative&quot; id=&quot;Great&quot;\&gt;
+
+        \&lt;phase\&gt;
+
+            \&lt;hand openness=&quot;1.9399999999999995&quot; side=&quot;LEFT&quot;\&gt;
+
+                \&lt;uniformPosition\&gt;
+
+                    \&lt;horizontalLocation fixed=&quot;true&quot; overridable=&quot;false&quot; value=&quot;0.4&quot;/\&gt;
+
+                    \&lt;verticalLocation fixed=&quot;true&quot; overridable=&quot;false&quot; value=&quot;0.2&quot;/\&gt;
+
+                    \&lt;frontalLocation fixed=&quot;true&quot; overridable=&quot;false&quot; value=&quot;0.8&quot;/\&gt;
+
+                \&lt;/uniformPosition\&gt;
+
+                \&lt;handShape overridable=&quot;false&quot; value=&quot;THUMBS\_UP&quot;/\&gt;
+
+                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
+
+                    w=&quot;0.77570920759845&quot; x=&quot;0.229371150580855&quot;
+
+                    y=&quot;0.5638008304865397&quot; z=&quot;-0.16671149951604317&quot;/\&gt;
+
+            \&lt;/hand\&gt;
+
+            \&lt;hand openness=&quot;2.0&quot; side=&quot;RIGHT&quot;\&gt;
+
+                \&lt;uniformPosition\&gt;
+
+                    \&lt;horizontalLocation fixed=&quot;false&quot;
+
+                        overridable=&quot;false&quot; value=&quot;0.4&quot;/\&gt;
+
+                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.2&quot;/\&gt;
+
+                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.8&quot;/\&gt;
+
+                \&lt;/uniformPosition\&gt;
+
+                \&lt;handShape overridable=&quot;false&quot; value=&quot;THUMBS\_UP&quot;/\&gt;
+
+                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
+
+                    w=&quot;0.7693592285450751&quot; x=&quot;0.24984450549157042&quot;
+
+                    y=&quot;-0.5591855398224663&quot; z=&quot;0.1815919397485926&quot;/\&gt;
+
+            \&lt;/hand\&gt;
+
+        \&lt;/phase\&gt;
+
+    \&lt;/gesture\&gt;
+
+**Creating the XML file**
+
+Go on and create a new blank xml file for the new interaction. The XML file contains of both the BML and FML descriptions. Let&#39;s start with the BML part that deals with the speech content and parameters.
+
+\&lt;?xml version=&quot;1.0&quot; encoding=&quot;ISO-8859-1&quot; ?\&gt;
+
+\&lt;fml-apml\&gt;
+
+        \&lt;bml\&gt;
+
+                \&lt;speech id=&quot;s1&quot; start=&quot;0.0&quot; language=&quot;english&quot; voice=&quot;openmary&quot; type=&quot;SAPI4&quot; text=&quot;&quot;\&gt;
+
+                        \&lt;description level=&quot;1&quot; type=&quot;gretabml&quot;\&gt;
+
+                                \&lt;reference\&gt;tmp/from-fml-apml.pho\&lt;/reference\&gt;
+
+                        \&lt;/description\&gt;
+
+                        \&lt;tm id=&quot;tm1&quot;/\&gt;
+
+                                Hello. Lets count together from one to three.
+
+                        \&lt;tm id=&quot;tm2&quot;/\&gt;
+
+                                Okay. Lets start.
+
+                        \&lt;tm id=&quot;tm3&quot;/\&gt;
+
+                                One Two Three.
+
+                        \&lt;tm id=&quot;tm4&quot;/\&gt;
+
+                                Great.
+
+                        \&lt;tm id=&quot;tm5&quot;/\&gt;
+
+
+
+                        \&lt;pitchaccent id=&quot;pa1&quot; type=&quot;HStar&quot; level=&quot;medium&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1&quot;/\&gt;
+
+                        \&lt;boundary type=&quot;LL&quot; id=&quot;b1&quot; start=&quot;s1:tm5&quot; end=&quot;s1:tm5+0.5&quot;/\&gt;
+
+                \&lt;/speech\&gt;
+
+        \&lt;/bml\&gt;
+
+Now let&#39;s move on to the FML part that specifies the gestures and expressions for each time instances.
+
+We will use the following gestures and facial expressions for creating the interaction.
+
+1. **[**Greet\_Ges\_R**]** [joyStrong] **Hello**
+2. **[**Suggest\_Ges\_B**] Let&#39;s count together from one to three.**
+3. **[**Ask\_Ges\_R**] Okay?. Let&#39;s start.**
+4. **[**Count\_Ges\_R**] One. Two. Three**
+5. **[**Great\_Ges\_B**][**surprise-happy] **Great!**
+
+Now, let&#39;s write the fml for the same.
+
+        \&lt;fml\&gt;
+
+                \&lt;performative id=&quot;p1&quot; type=&quot;Greet\_Ges\_R&quot; start=&quot;s1:tm1&quot; end=&quot;s1:tm2&quot; importance=&quot;1.0&quot;/\&gt;
+
+                \&lt;performative id=&quot;p2&quot; type=&quot;Ask\_Ges\_R&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;
+
+                \&lt;performative id=&quot;p3&quot; type=&quot;Counting\_Ges\_R&quot; start=&quot;s1:tm3&quot; end=&quot;s1:tm4&quot; importance=&quot;1.0&quot;/\&gt;
+
+                \&lt;performative id=&quot;p4&quot; type=&quot;Great&quot; start=&quot;s1:tm4&quot; end=&quot;s1:tm5&quot; importance=&quot;1.0&quot;/\&gt;
+
+                \&lt;emotion id=&quot;e1&quot; type=&quot;surprise-happy&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm5&quot; importance=&quot;1.0&quot;/\&gt;
+
+        \&lt;/fml\&gt;
+
+\&lt;/fml-apml\&gt;
+
+**Defining the lexicon pair**
+
+Now let us define the lexicon pair (Communicative act, multimodal behavior) in BehaviorPlanner/IntentionLexicon/lexicon\_Camille.xml.
+
+        \&lt;behaviorset name=&quot;performative-Greet\_Ges\_R&quot;\&gt;
+
+                \&lt;signals\&gt;
+
+                        \&lt;signal id=&quot;1&quot; name=&quot;faceexp=joyStrong&quot; modality=&quot;face&quot; repetitivity=&quot;0&quot; min=&quot;1&quot; max=&quot;2&quot;  probability\_start=&quot;1.0&quot; probability\_end=&quot;0.0&quot;/\&gt;
+
+                        \&lt;signal id=&quot;2&quot; name=&quot;performative=Greet\_Ges\_R&quot; modality=&quot;gesture&quot;/\&gt;
+
+                \&lt;/signals\&gt;
+
+        \&lt;/behaviorset\&gt;
+
+        \&lt;behaviorset name=&quot;performative-Ask\_Ges\_R&quot;\&gt;
+
+                \&lt;signals\&gt;
+
+                        \&lt;signal id=&quot;1&quot; name=&quot;performative=Ask\_Ges\_R&quot; modality=&quot;gesture&quot;/\&gt;
+
+                \&lt;/signals\&gt;
+
+        \&lt;/behaviorset\&gt;
+
+        \&lt;behaviorset name=&quot;performative-Counting\_Ges\_R&quot;\&gt;
+
+                \&lt;signals\&gt;
+
+                        \&lt;signal id=&quot;1&quot; name=&quot;performative=Counting\_Ges\_R&quot; modality=&quot;gesture&quot;/\&gt;
+
+                \&lt;/signals\&gt;
+
+        \&lt;/behaviorset\&gt;
+
+        \&lt;behaviorset name=&quot;performative-Great&quot;\&gt;
+
+                \&lt;signals\&gt;
+
+                        \&lt;signal id=&quot;1&quot; name=&quot;faceexp=surprise-happy&quot; modality=&quot;face&quot; repetitivity=&quot;0&quot; min=&quot;1&quot; max=&quot;2&quot;  probability\_start=&quot;1.0&quot; probability\_end=&quot;0.0&quot;/\&gt;
+
+                        \&lt;signal id=&quot;2&quot; name=&quot;performative=Great&quot; modality=&quot;gesture&quot;/\&gt;
+
+                \&lt;/signals\&gt;
+
+        \&lt;/behaviorset\&gt;
+
+Now that everything is defined, you can go send the newly created XML to GRETA and see the output.
+
+Here&#39;s the sample of how the final result: [https://www.youtube.com/watch?v=nLjXgHLidsM](https://www.youtube.com/watch?v=nLjXgHLidsM)
+
+**Misc**
+
+- To record a video: Go to capture controller: press &#39;video&#39;. It starts recording right away. You then need to run the FML file from FML File reader. Once the FML file is over, press Stop on the Capture Controller. An AVI file is saved in the main directory of the software.
+- Do version the code. There is no undo function and most of the settings are saved in the project as text files. The easiest way to restore your project after you do something bad is by having it versioned in the first place, and then wiping out your destructive changes.
+- Sample videos of GRETA
+
+[https://www.youtube.com/watch?v=nLjXgHLidsM](https://www.youtube.com/watch?v=nLjXgHLidsM)
+
+[https://www.youtube.com/watch?v=QFLlEhoD600](https://www.youtube.com/watch?v=QFLlEhoD600)
+
+[https://www.youtube.com/watch?v=svzUD1aHVf4](https://www.youtube.com/watch?v=svzUD1aHVf4)
