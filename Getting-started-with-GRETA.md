@@ -53,18 +53,14 @@ PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL
 - You can start editing the FaceLibraryViewer by changing the AU values. Don&#39;t forget to save your modification. You can also create new ones.
 - The new facial expression will be saved in BehaviorRealizer/facelibrary.xml.
 - You can also specify the intensity for each AU manually by modifying the file.
-
-\&lt;expression class=&quot;faceexp&quot; instance=&quot;new\_expression1&quot;\&gt;
-
-        \&lt;action name=&quot;AU1&quot;/\&gt;
-
-        \&lt;action name=&quot;AU2&quot;/\&gt;
-
-        \&lt;action name=&quot;AU5&quot;/\&gt;
-
-        \&lt;action intensity=&quot;0.5&quot; name=&quot;AU25&quot;/\&gt;
-
-    \&lt;/expression\&gt;
+```xml
+<expression class="faceexp" instance="new_expression1">
+    <action name="AU1"/>
+    <action name="AU2"/>
+    <action name="AU5"/>
+    <action intensity="0.5" name="AU25"/>
+</expression>
+```
 
 - Whenever you do a change in a Library, you need to reload the GRETA-Platform to be able to manipulate it. Libraries are loaded into the system only when it is first run.
 ![image](https://user-images.githubusercontent.com/39828754/47734518-be2c0480-dc6a-11e8-9e4b-b524eda76aac.png)
@@ -87,7 +83,10 @@ The category is a single word, like performative or iconic for instance. The nam
 - The type if it uses one (a position) or several (a complete gesture) phases
 - If it uses one or both hands
 - An (optional) adjective to differentiate similar gestures
-
+```xml
+<gesture category="<categoryName>" id="<actualName>_<Ges/Pos>_<B/R/L>%_<adjective>%">
+</gesture>
+```
 #!xml
 
 \&lt;gesturecategory=&quot;\&lt;categoryName\&gt;&quot;id=&quot;\&lt;actualName\&gt;\_\&lt;Ges/Pos\&gt;\_\&lt;B/R/L\&gt;%\_\&lt;adjective\&gt;%&quot;\&gt;
@@ -103,6 +102,15 @@ STROKE-END if it is the last phase of the gesture
 STROKE for every phase between STROKE\_START and STROKE-END
 
 Examples :
+```xml
+<gesture category="iconic" id="count_Ges_R">
+   <phase type="STROKE-START"></phase>
+   <phase type="STROKE"></phase>
+   <phase type="STROKE"></phase>
+   <phase type="STROKE"></phase>
+   <phase type="STROKE-END"></phase>
+</gesture>
+```
 
 \&lt;gesture
 
@@ -141,34 +149,22 @@ In each phase, a hand configuration has to be described. Both hands (left and ri
 The hand orientation is described by defining the orientation of the palm and the fingers.
 
 Example:
-
-\&lt;phase type=&quot;STROKE&quot;\&gt;
-
-            \&lt;hand distanceFixed=&quot;true&quot; fingersOrientationRatio=&quot;1.0&quot;
-
-                handShapeFixed=&quot;true&quot; horizontalFixed=&quot;true&quot;
-
-                palmOrientationRatio=&quot;0.0&quot; side=&quot;Right&quot; verticalFixed=&quot;true&quot;\&gt;
-
-                \&lt;verticalLocation\&gt;YUpperC\&lt;/verticallocation\&gt;
-
-                \&lt;horizontalLocation\&gt;XC\&lt;/horizontallocation\&gt;
-
-                \&lt;locationDistance\&gt;ZNear\&lt;/locationdistance\&gt;
-
-                \&lt;handShape\&gt;form\_fist\&lt;/handshape\&gt;
-
-                \&lt;palmOrientation\&gt;INWARD\&lt;/palmorientation\&gt;
-
-                \&lt;fingersOrientation\&gt;AWAY\&lt;/fingersorientation\&gt;
-
-                \&lt;palmOrientationSupplementary\&gt;DOWN\&lt;/palmorientationsupplementary\&gt;
-
-                \&lt;fingersOrientationSupplementary\&gt;AWAY\&lt;/fingersorientationsupplementary\&gt;
-
-            \&lt;/hand\&gt;
-
-\&lt;/phase\&gt;
+```xml
+<phase type="STROKE">
+    <hand distanceFixed="true" fingersOrientationRatio="1.0"
+      handShapeFixed="true" horizontalFixed="true"
+      palmOrientationRatio="0.0" side="Right" verticalFixed="true">
+        <verticalLocation>YUpperC</verticallocation>
+        <horizontalLocation>XC</horizontallocation>
+        <locationDistance>ZNear</locationdistance>
+        <handShape>form_fist</handshape>
+        <palmOrientation>INWARD</palmorientation>
+        <fingersOrientation>AWAY</fingersorientation>
+        <palmOrientationSupplementary>DOWN</palmorientationsupplementary>
+        <fingersOrientationSupplementary>AWAY</fingersorientationsupplementary>
+    </hand>
+</phase>
+```
 
 - To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
 - The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
@@ -182,26 +178,50 @@ Example:
 - Open bin/BehaviorPlanner/IntentionLexicon/lexicon{\_\&lt;character\&gt;}.xml, manually add the gesture as follows:
 
 -
-  -
-
-|         \&lt;behaviorset name=&quot;{type}-{name}&quot;\&gt;                \&lt;signals\&gt;                        \&lt;signal id=&quot;1&quot; name=&quot;{type}={name}&quot; modality=&quot;gesture&quot;\&gt;                        \&lt;/signal\&gt;                \&lt;/signals\&gt;                \&lt;constraints\&gt;                        \&lt;core\&gt;                                \&lt;item id=&quot;1&quot;/\&gt;                        \&lt;/core\&gt;                \&lt;/constraints\&gt;        \&lt;/behaviorset\&gt; |
-| --- |
+  - 
+```xml
+<behaviorset name="{type}-{name}">
+    <signals>
+        <signal id="1" name="{type}={name}" modality="gesture">
+        </signal>
+    </signals>
+    <constraints>
+        <core>
+            <item id="1"/>
+        </core>
+    </constraints>
+</behaviorset>
+```
 
 -
   - Here is an example:
   -
-
-|         \&lt;behaviorset name=&quot;deictic-new\_gesture1&quot;\&gt;                \&lt;signals\&gt;                        \&lt;signal id=&quot;1&quot; name=&quot;deictic=new\_gesture1&quot; modality=&quot;gesture&quot;\&gt;                        \&lt;/signal\&gt;                \&lt;/signals\&gt;                \&lt;constraints\&gt;                        \&lt;core\&gt;                                \&lt;item id=&quot;1&quot;/\&gt;                        \&lt;/core\&gt;                \&lt;/constraints\&gt;        \&lt;/behaviorset\&gt; |
-| --- |
+```xml
+<behaviorset name="deictic-new_gesture1">
+    <signals>
+        <signal id="1" name="deictic=new_gesture1" modality="gesture"></signal>
+    </signals>
+    <constraints>
+        <core>
+            <item id="1"/>
+        </core>
+    </constraints>
+</behaviorset>
+```
 
 - Whenever you do a change in a Library, you need to reload the GRETA-Platform to be able to manipulate it. Libraries are loaded into the system only when it is first run.
 - Reload the GRETA platform to access the newly added gesture and expression.
 - Now, to create a new interaction, create a copy of the 1-Welcome.xml file and try changing the existing gesture and emotion to the newly created ones.
 
 Here is an example,
-
-|         \&lt;fml\&gt;                \&lt;performative id=&quot;p1&quot; type=&quot;new\_gesture1&quot; start=&quot;s1:tm1&quot; end=&quot;s1:tm2&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;deictic id=&quot;d1&quot; type=&quot;selftouch&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;emotion id=&quot;e1&quot; type=&quot;new\_expression1&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;                \&lt;performative id=&quot;p2&quot; type=&quot;propose&quot; start=&quot;s1:tm3&quot; end=&quot;s1:tm5&quot; importance=&quot;1.0&quot;/\&gt;        \&lt;/fml\&gt;  |
-| --- |
+```xml
+<fml>
+    <performative id="p1" type="new_gesture1" start="s1:tm1" end="s1:tm2" importance="1.0"/>
+    <deictic id="d1" type="selftouch" start="s1:tm2" end="s1:tm3" importance="1.0"/>
+    <emotion id="e1" type="new_expression1" start="s1:tm2" end="s1:tm3" importance="1.0"/>
+    <performative id="p2" type="propose" start="s1:tm3" end="s1:tm5" importance="1.0"/>
+</fml>
+```
 ![image](https://user-images.githubusercontent.com/39828754/47734592-ddc32d00-dc6a-11e8-976b-d5e278a82c9d.png)
 **Designing a new multimodal interaction episode**
 
@@ -261,94 +281,52 @@ To add the mid-stroke, go to Gesture\&gt; Add Keyframe. Select the appropriate h
 - The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can also be defined in this file using an xml description of the gestures.
 
 Here&#39;s the XML equivalent for the gesture :
-
-  \&lt;gesture category=&quot;performative&quot; id=&quot;Count\_Ges\_R&quot;\&gt;
-
-        \&lt;phase\&gt;
-
-            \&lt;hand side=&quot;RIGHT&quot;\&gt;
-
-                \&lt;uniformPosition\&gt;
-
-                    \&lt;horizontalLocation fixed=&quot;false&quot;
-
-                        overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                \&lt;/uniformPosition\&gt;
-
-                \&lt;handShape overridable=&quot;false&quot; value=&quot;COUNT\_ONE&quot;/\&gt;
-
-                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
-
-                    w=&quot;0.7325260639190674&quot; x=&quot;0.10509379208087921&quot;
-
-                    y=&quot;0.6643162965774536&quot; z=&quot;0.10509379208087921&quot;/\&gt;
-
-            \&lt;/hand\&gt;
-
-        \&lt;/phase\&gt;
-
-        \&lt;phase\&gt;
-
-            \&lt;hand side=&quot;RIGHT&quot;\&gt;
-
-                \&lt;uniformPosition\&gt;
-
-                    \&lt;horizontalLocation fixed=&quot;false&quot;
-
-                        overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                \&lt;/uniformPosition\&gt;
-
-                \&lt;handShape overridable=&quot;false&quot; value=&quot;COUNT\_TWO&quot;/\&gt;
-
-                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
-
-                    w=&quot;0.7325260639190674&quot; x=&quot;0.10509379208087921&quot;
-
-                    y=&quot;0.6643162965774536&quot; z=&quot;0.10509379208087921&quot;/\&gt;
-
-            \&lt;/hand\&gt;
-
-        \&lt;/phase\&gt;
-
-        \&lt;phase\&gt;
-
-            \&lt;hand side=&quot;RIGHT&quot;\&gt;
-
-                \&lt;uniformPosition\&gt;
-
-                    \&lt;horizontalLocation fixed=&quot;false&quot;
-
-                        overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.6&quot;/\&gt;
-
-                \&lt;/uniformPosition\&gt;
-
-                \&lt;handShape overridable=&quot;false&quot; value=&quot;COUNT\_THREE&quot;/\&gt;
-
-                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
-
-                    w=&quot;0.7325260639190674&quot; x=&quot;0.10509379208087921&quot;
-
-                    y=&quot;0.6643162965774536&quot; z=&quot;0.10509379208087921&quot;/\&gt;
-
-            \&lt;/hand\&gt;
-
-        \&lt;/phase\&gt;
-
-    \&lt;/gesture\&gt;
+```xml
+<gesture category="performative" id="Count_Ges_R">
+	<phase>
+		<hand side="RIGHT">
+			<uniformPosition>
+				<horizontalLocation fixed="false"
+					overridable="false" value="0.6"/>
+				<verticalLocation fixed="false" overridable="false" value="0.6"/>
+				<frontalLocation fixed="false" overridable="false" value="0.6"/>
+			</uniformPosition>
+			<handShape overridable="false" value="COUNT_ONE"/>
+			<wristOrientation global="false" overridable="false"
+				w="0.7325260639190674" x="0.10509379208087921"
+				y="0.6643162965774536" z="0.10509379208087921"/>
+		</hand>
+	</phase>
+	<phase>
+		<hand side="RIGHT">
+			<uniformPosition>
+				<horizontalLocation fixed="false"
+					overridable="false" value="0.6"/>
+				<verticalLocation fixed="false" overridable="false" value="0.6"/>
+				<frontalLocation fixed="false" overridable="false" value="0.6"/>
+			</uniformPosition>
+			<handShape overridable="false" value="COUNT_TWO"/>
+			<wristOrientation global="false" overridable="false"
+				w="0.7325260639190674" x="0.10509379208087921"
+				y="0.6643162965774536" z="0.10509379208087921"/>
+		</hand>
+	</phase>
+	<phase>
+		<hand side="RIGHT">
+			<uniformPosition>
+				<horizontalLocation fixed="false"
+					overridable="false" value="0.6"/>
+				<verticalLocation fixed="false" overridable="false" value="0.6"/>
+				<frontalLocation fixed="false" overridable="false" value="0.6"/>
+			</uniformPosition>
+			<handShape overridable="false" value="COUNT_THREE"/>
+			<wristOrientation global="false" overridable="false"
+				w="0.7325260639190674" x="0.10509379208087921"
+				y="0.6643162965774536" z="0.10509379208087921"/>
+		</hand>
+	</phase>
+</gesture>
+```
 
 **Creating the &#39;Great&#39; gesture**
 
@@ -361,48 +339,29 @@ Let&#39;s start with the Handshape editor first and try to create the &#39;thumb
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 
 Here&#39;s the XML equivalent of the handshape;
-
-\&lt;HandShape id=&quot;thumbs\_up&quot;\&gt;
-
-        \&lt;r\_index0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;1.000&quot;/\&gt;
-
-        \&lt;r\_index2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;100.000&quot;/\&gt;
-
-        \&lt;r\_index1 x=&quot;12.000&quot; y=&quot;10.000&quot; z=&quot;76.000&quot;/\&gt;
-
-        \&lt;r\_middle1 x=&quot;6.000&quot; y=&quot;0.000&quot; z=&quot;86.000&quot;/\&gt;
-
-        \&lt;r\_index3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
-
-        \&lt;r\_middle0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;2.000&quot;/\&gt;
-
-        \&lt;r\_thumb3 x=&quot;17.000&quot; y=&quot;0.000&quot; z=&quot;0.000&quot;/\&gt;
-
-        \&lt;r\_pinky3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
-
-        \&lt;r\_thumb2 x=&quot;8.000&quot; y=&quot;0.000&quot; z=&quot;0.000&quot;/\&gt;
-
-        \&lt;r\_pinky2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;110.000&quot;/\&gt;
-
-        \&lt;r\_thumb1 x=&quot;8.000&quot; y=&quot;0.000&quot; z=&quot;0.000&quot;/\&gt;
-
-        \&lt;r\_pinky1 x=&quot;-8.999&quot; y=&quot;-15.999&quot; z=&quot;87.000&quot;/\&gt;
-
-        \&lt;r\_pinky0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;5.000&quot;/\&gt;
-
-        \&lt;r\_middle2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;110.000&quot;/\&gt;
-
-        \&lt;r\_ring3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
-
-        \&lt;r\_middle3 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;90.000&quot;/\&gt;
-
-        \&lt;r\_ring2 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;110.000&quot;/\&gt;
-
-        \&lt;r\_ring1 x=&quot;-2.000&quot; y=&quot;0.000&quot; z=&quot;89.000&quot;/\&gt;
-
-        \&lt;r\_ring0 x=&quot;0.000&quot; y=&quot;0.000&quot; z=&quot;4.000&quot;/\&gt;
-
-    \&lt;/HandShape\&gt;
+```xml
+<HandShape id="thumbs_up">
+	<r_index0 x="0.000" y="0.000" z="1.000"/>
+	<r_index2 x="0.000" y="0.000" z="100.000"/>
+	<r_index1 x="12.000" y="10.000" z="76.000"/>
+	<r_middle1 x="6.000" y="0.000" z="86.000"/>
+	<r_index3 x="0.000" y="0.000" z="90.000"/>
+	<r_middle0 x="0.000" y="0.000" z="2.000"/>
+	<r_thumb3 x="17.000" y="0.000" z="0.000"/>
+	<r_pinky3 x="0.000" y="0.000" z="90.000"/>
+	<r_thumb2 x="8.000" y="0.000" z="0.000"/>
+	<r_pinky2 x="0.000" y="0.000" z="110.000"/>
+	<r_thumb1 x="8.000" y="0.000" z="0.000"/>
+	<r_pinky1 x="-8.999" y="-15.999" z="87.000"/>
+	<r_pinky0 x="0.000" y="0.000" z="5.000"/>
+	<r_middle2 x="0.000" y="0.000" z="110.000"/>
+	<r_ring3 x="0.000" y="0.000" z="90.000"/>
+	<r_middle3 x="0.000" y="0.000" z="90.000"/>
+	<r_ring2 x="0.000" y="0.000" z="110.000"/>
+	<r_ring1 x="-2.000" y="0.000" z="89.000"/>
+	<r_ring0 x="0.000" y="0.000" z="4.000"/>
+</HandShape>
+```
 
 Once you have created the handshape, now start creating the gesture using the arms.
 
@@ -410,106 +369,63 @@ Once you have created the handshape, now start creating the gesture using the ar
 - The newly created gesture will be save in BehaviorRealizer/gestuary.xml file. New gestures can also be defined in this file using an xml description of the gestures.
 
 Example:
-
-\&lt;gesture category=&quot;performative&quot; id=&quot;Great&quot;\&gt;
-
-        \&lt;phase\&gt;
-
-            \&lt;hand openness=&quot;1.9399999999999995&quot; side=&quot;LEFT&quot;\&gt;
-
-                \&lt;uniformPosition\&gt;
-
-                    \&lt;horizontalLocation fixed=&quot;true&quot; overridable=&quot;false&quot; value=&quot;0.4&quot;/\&gt;
-
-                    \&lt;verticalLocation fixed=&quot;true&quot; overridable=&quot;false&quot; value=&quot;0.2&quot;/\&gt;
-
-                    \&lt;frontalLocation fixed=&quot;true&quot; overridable=&quot;false&quot; value=&quot;0.8&quot;/\&gt;
-
-                \&lt;/uniformPosition\&gt;
-
-                \&lt;handShape overridable=&quot;false&quot; value=&quot;THUMBS\_UP&quot;/\&gt;
-
-                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
-
-                    w=&quot;0.77570920759845&quot; x=&quot;0.229371150580855&quot;
-
-                    y=&quot;0.5638008304865397&quot; z=&quot;-0.16671149951604317&quot;/\&gt;
-
-            \&lt;/hand\&gt;
-
-            \&lt;hand openness=&quot;2.0&quot; side=&quot;RIGHT&quot;\&gt;
-
-                \&lt;uniformPosition\&gt;
-
-                    \&lt;horizontalLocation fixed=&quot;false&quot;
-
-                        overridable=&quot;false&quot; value=&quot;0.4&quot;/\&gt;
-
-                    \&lt;verticalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.2&quot;/\&gt;
-
-                    \&lt;frontalLocation fixed=&quot;false&quot; overridable=&quot;false&quot; value=&quot;0.8&quot;/\&gt;
-
-                \&lt;/uniformPosition\&gt;
-
-                \&lt;handShape overridable=&quot;false&quot; value=&quot;THUMBS\_UP&quot;/\&gt;
-
-                \&lt;wristOrientation global=&quot;false&quot; overridable=&quot;false&quot;
-
-                    w=&quot;0.7693592285450751&quot; x=&quot;0.24984450549157042&quot;
-
-                    y=&quot;-0.5591855398224663&quot; z=&quot;0.1815919397485926&quot;/\&gt;
-
-            \&lt;/hand\&gt;
-
-        \&lt;/phase\&gt;
-
-    \&lt;/gesture\&gt;
+```xml
+<gesture category="performative" id="Great">
+	<phase>
+		<hand openness="1.9399999999999995" side="LEFT">
+			<uniformPosition>
+				<horizontalLocation fixed="true" overridable="false" value="0.4"/>
+				<verticalLocation fixed="true" overridable="false" value="0.2"/>
+				<frontalLocation fixed="true" overridable="false" value="0.8"/>
+			</uniformPosition>
+			<handShape overridable="false" value="THUMBS_UP"/>
+			<wristOrientation global="false" overridable="false"
+				w="0.77570920759845" x="0.229371150580855"
+				y="0.5638008304865397" z="-0.16671149951604317"/>
+		</hand>
+		<hand openness="2.0" side="RIGHT">
+			<uniformPosition>
+				<horizontalLocation fixed="false"
+					overridable="false" value="0.4"/>
+				<verticalLocation fixed="false" overridable="false" value="0.2"/>
+				<frontalLocation fixed="false" overridable="false" value="0.8"/>
+			</uniformPosition>
+			<handShape overridable="false" value="THUMBS_UP"/>
+			<wristOrientation global="false" overridable="false"
+				w="0.7693592285450751" x="0.24984450549157042"
+				y="-0.5591855398224663" z="0.1815919397485926"/>
+		</hand>
+	</phase>
+</gesture>
+```
 
 **Creating the XML file**
 
 Go on and create a new blank xml file for the new interaction. The XML file contains of both the BML and FML descriptions. Let&#39;s start with the BML part that deals with the speech content and parameters.
 
-\&lt;?xml version=&quot;1.0&quot; encoding=&quot;ISO-8859-1&quot; ?\&gt;
-
-\&lt;fml-apml\&gt;
-
-        \&lt;bml\&gt;
-
-                \&lt;speech id=&quot;s1&quot; start=&quot;0.0&quot; language=&quot;english&quot; voice=&quot;openmary&quot; type=&quot;SAPI4&quot; text=&quot;&quot;\&gt;
-
-                        \&lt;description level=&quot;1&quot; type=&quot;gretabml&quot;\&gt;
-
-                                \&lt;reference\&gt;tmp/from-fml-apml.pho\&lt;/reference\&gt;
-
-                        \&lt;/description\&gt;
-
-                        \&lt;tm id=&quot;tm1&quot;/\&gt;
-
-                                Hello. Lets count together from one to three.
-
-                        \&lt;tm id=&quot;tm2&quot;/\&gt;
-
-                                Okay. Lets start.
-
-                        \&lt;tm id=&quot;tm3&quot;/\&gt;
-
-                                One Two Three.
-
-                        \&lt;tm id=&quot;tm4&quot;/\&gt;
-
-                                Great.
-
-                        \&lt;tm id=&quot;tm5&quot;/\&gt;
-
-
-
-                        \&lt;pitchaccent id=&quot;pa1&quot; type=&quot;HStar&quot; level=&quot;medium&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1&quot;/\&gt;
-
-                        \&lt;boundary type=&quot;LL&quot; id=&quot;b1&quot; start=&quot;s1:tm5&quot; end=&quot;s1:tm5+0.5&quot;/\&gt;
-
-                \&lt;/speech\&gt;
-
-        \&lt;/bml\&gt;
+```xml
+<bml>
+	<speech id="s1" start="0.0" language="english" voice="openmary" type="SAPI4" text="">
+		<description level="1" type="gretabml">
+			<reference>tmp/from-fml-apml.pho</reference>
+		</description>
+			
+		<tm id="tm1"/>
+			Hello. Lets count together from one to three. 
+		<tm id="tm2"/>
+			Okay. Lets start.
+		<tm id="tm3"/>
+			One Two Three.
+		<tm id="tm4"/>
+			Great.
+		<tm id="tm5"/>
+			
+		
+		<pitchaccent id="pa1" type="HStar" level="medium" start="s1:tm2" end="s1:tm3" importance="1"/>
+		<boundary type="LL" id="b1" start="s1:tm5" end="s1:tm5+0.5"/>
+	</speech>
+</bml>
+```
 
 Now let&#39;s move on to the FML part that specifies the gestures and expressions for each time instances.
 
@@ -522,70 +438,46 @@ We will use the following gestures and facial expressions for creating the inter
 5. **[**Great\_Ges\_B**][**surprise-happy] **Great!**
 
 Now, let&#39;s write the fml for the same.
-
-        \&lt;fml\&gt;
-
-                \&lt;performative id=&quot;p1&quot; type=&quot;Greet\_Ges\_R&quot; start=&quot;s1:tm1&quot; end=&quot;s1:tm2&quot; importance=&quot;1.0&quot;/\&gt;
-
-                \&lt;performative id=&quot;p2&quot; type=&quot;Ask\_Ges\_R&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm3&quot; importance=&quot;1.0&quot;/\&gt;
-
-                \&lt;performative id=&quot;p3&quot; type=&quot;Counting\_Ges\_R&quot; start=&quot;s1:tm3&quot; end=&quot;s1:tm4&quot; importance=&quot;1.0&quot;/\&gt;
-
-                \&lt;performative id=&quot;p4&quot; type=&quot;Great&quot; start=&quot;s1:tm4&quot; end=&quot;s1:tm5&quot; importance=&quot;1.0&quot;/\&gt;
-
-                \&lt;emotion id=&quot;e1&quot; type=&quot;surprise-happy&quot; start=&quot;s1:tm2&quot; end=&quot;s1:tm5&quot; importance=&quot;1.0&quot;/\&gt;
-
-        \&lt;/fml\&gt;
-
-\&lt;/fml-apml\&gt;
+```xml
+<fml>
+	<performative id="p1" type="Greet_Ges_R" start="s1:tm1" end="s1:tm2" importance="1.0"/>	
+	<performative id="p2" type="Ask_Ges_R" start="s1:tm2" end="s1:tm3" importance="1.0"/>
+	<performative id="p3" type="Counting_Ges_R" start="s1:tm3" end="s1:tm4" importance="1.0"/>
+	<performative id="p4" type="Great" start="s1:tm4" end="s1:tm5" importance="1.0"/>
+	<emotion id="e1" type="surprise-happy" start="s1:tm2" end="s1:tm5" importance="1.0"/>
+</fml>
+```
 
 **Defining the lexicon pair**
 
 Now let us define the lexicon pair (Communicative act, multimodal behavior) in BehaviorPlanner/IntentionLexicon/lexicon\_Camille.xml.
-
-        \&lt;behaviorset name=&quot;performative-Greet\_Ges\_R&quot;\&gt;
-
-                \&lt;signals\&gt;
-
-                        \&lt;signal id=&quot;1&quot; name=&quot;faceexp=joyStrong&quot; modality=&quot;face&quot; repetitivity=&quot;0&quot; min=&quot;1&quot; max=&quot;2&quot;  probability\_start=&quot;1.0&quot; probability\_end=&quot;0.0&quot;/\&gt;
-
-                        \&lt;signal id=&quot;2&quot; name=&quot;performative=Greet\_Ges\_R&quot; modality=&quot;gesture&quot;/\&gt;
-
-                \&lt;/signals\&gt;
-
-        \&lt;/behaviorset\&gt;
-
-        \&lt;behaviorset name=&quot;performative-Ask\_Ges\_R&quot;\&gt;
-
-                \&lt;signals\&gt;
-
-                        \&lt;signal id=&quot;1&quot; name=&quot;performative=Ask\_Ges\_R&quot; modality=&quot;gesture&quot;/\&gt;
-
-                \&lt;/signals\&gt;
-
-        \&lt;/behaviorset\&gt;
-
-        \&lt;behaviorset name=&quot;performative-Counting\_Ges\_R&quot;\&gt;
-
-                \&lt;signals\&gt;
-
-                        \&lt;signal id=&quot;1&quot; name=&quot;performative=Counting\_Ges\_R&quot; modality=&quot;gesture&quot;/\&gt;
-
-                \&lt;/signals\&gt;
-
-        \&lt;/behaviorset\&gt;
-
-        \&lt;behaviorset name=&quot;performative-Great&quot;\&gt;
-
-                \&lt;signals\&gt;
-
-                        \&lt;signal id=&quot;1&quot; name=&quot;faceexp=surprise-happy&quot; modality=&quot;face&quot; repetitivity=&quot;0&quot; min=&quot;1&quot; max=&quot;2&quot;  probability\_start=&quot;1.0&quot; probability\_end=&quot;0.0&quot;/\&gt;
-
-                        \&lt;signal id=&quot;2&quot; name=&quot;performative=Great&quot; modality=&quot;gesture&quot;/\&gt;
-
-                \&lt;/signals\&gt;
-
-        \&lt;/behaviorset\&gt;
+```xml
+<behaviorset name="performative-Greet_Ges_R">
+		<signals>
+			<signal id="1" name="faceexp=joyStrong" modality="face" repetitivity="0" min="1" max="2"  probability_start="1.0" probability_end="0.0"/>
+			<signal id="2" name="performative=Greet_Ges_R" modality="gesture"/>
+		</signals>
+	</behaviorset>
+	
+	<behaviorset name="performative-Ask_Ges_R">
+		<signals>
+			<signal id="1" name="performative=Ask_Ges_R" modality="gesture"/>
+		</signals>
+	</behaviorset>
+	
+	<behaviorset name="performative-Counting_Ges_R">
+		<signals>
+			<signal id="1" name="performative=Counting_Ges_R" modality="gesture"/>
+		</signals>
+	</behaviorset>
+	
+	<behaviorset name="performative-Great">
+		<signals>
+			<signal id="1" name="faceexp=surprise-happy" modality="face" repetitivity="0" min="1" max="2"  probability_start="1.0" probability_end="0.0"/>
+			<signal id="2" name="performative=Great" modality="gesture"/>
+		</signals>
+</behaviorset>
+```
 
 Now that everything is defined, you can go send the newly created XML to GRETA and see the output.
 
