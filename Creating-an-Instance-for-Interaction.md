@@ -208,7 +208,7 @@ Once you have created the handshape, now start creating the gesture using the ar
 
 Example:
 ```xml
-<gesture category="performative" id="Great">
+<gesture category="performative" id="Great_Ges_B">
 	<phase>
 		<hand openness="1.9399999999999995" side="LEFT">
 			<uniformPosition>
@@ -277,11 +277,10 @@ We will use the following gestures and facial expressions for creating the inter
 Now, let's write the fml for the same.
 ```xml
 <fml>
-	<performative id="p1" type="Greet_Ges_R" start="s1:tm1" end="s1:tm2" importance="1.0"/>	
-	<performative id="p2" type="Ask_Ges_R" start="s1:tm2" end="s1:tm3" importance="1.0"/>
-	<performative id="p3" type="Counting_Ges_R" start="s1:tm3" end="s1:tm4" importance="1.0"/>
-	<performative id="p4" type="Great" start="s1:tm4" end="s1:tm5" importance="1.0"/>
-	<emotion id="e1" type="surprise-happy" start="s1:tm2" end="s1:tm5" importance="1.0"/>
+	<performative id="p1" type="Greeting" start="s1:tm1" end="s1:tm2" importance="1.0"/>	
+	<performative id="p2" type="Asking" start="s1:tm2" end="s1:tm3" importance="1.0"/>
+	<performative id="p3" type="Counting" start="s1:tm3" end="s1:tm4" importance="1.0"/>
+	<performative id="p4" type="Compliment" start="s1:tm4" end="s1:tm5" importance="1.0"/>
 </fml>
 ```
 
@@ -289,26 +288,26 @@ Now, let's write the fml for the same.
 
 Now let us define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
 ```xml
-<behaviorset name="performative-Greet_Ges_R">
+<behaviorset name="performative-Greeting">
 		<signals>
 			<signal id="1" name="faceexp=joyStrong" modality="face" repetitivity="0" min="1" max="2"  probability_start="1.0" probability_end="0.0"/>
 			<signal id="2" name="performative=Greet_Ges_R" modality="gesture"/>
 		</signals>
 	</behaviorset>
 	
-	<behaviorset name="performative-Ask_Ges_R">
+	<behaviorset name="performative-Asking">
 		<signals>
 			<signal id="1" name="performative=Ask_Ges_R" modality="gesture"/>
 		</signals>
 	</behaviorset>
 	
-	<behaviorset name="performative-Counting_Ges_R">
+	<behaviorset name="performative-Counting">
 		<signals>
 			<signal id="1" name="performative=Counting_Ges_R" modality="gesture"/>
 		</signals>
 	</behaviorset>
 	
-	<behaviorset name="performative-Great">
+	<behaviorset name="performative-Compliment">
 		<signals>
 			<signal id="1" name="faceexp=surprise-happy" modality="face" repetitivity="0" min="1" max="2"  probability_start="1.0" probability_end="0.0"/>
 			<signal id="2" name="performative=Great" modality="gesture"/>
