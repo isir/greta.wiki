@@ -16,7 +16,7 @@
 
 # Overview
 
-[[Architecture]]
+[[Greta Architecture]]
 
 [[KeyFrameAnimationPipeline]]
 
