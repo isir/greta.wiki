@@ -2,11 +2,11 @@
 
 # Tutorials
 
-[[Getting started with GRETA]]
+Getting started with GRETA
 
-[[Getting started with GRETA]]:[[Installing the speech synthesizer]]
+Getting started with GRETA:Installing the speech synthesizer
 
-[[HowToUseNetbeansWithGreta]]
+HowToUseNetbeansWithGreta
 
 # Overview
 
