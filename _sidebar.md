@@ -14,7 +14,7 @@
 
 * [[Generating new hand configurations]]
 
-* [[Creating a new instance for interaction]]
+* [[Creating an Instance for Interaction]]
 
 
 [[HowToUseNetbeansWithGreta]]
