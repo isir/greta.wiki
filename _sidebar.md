@@ -5,15 +5,10 @@
 [[Quick start]]
 
 * [[Installing the speech synthesizer]]
-
 * [[Quick demo]]
-
 * [[Generating New Facial expressions]]
-
 * [[Generating New Gestures]]
-
 * [[Generating new hand configurations]]
-
 * [[Creating an Instance for Interaction]]
 
 
