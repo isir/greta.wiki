@@ -1,10 +1,21 @@
 [[Home]]
 
-# Tutorials
+# Getting started with GRETA
 
-[[Getting started with GRETA]]
+* [[Quick start]]
 
 * [[Installing the speech synthesizer]]
+
+* [[Quick demo]]
+
+* [[Generating New Facial expressions]]
+
+* [[Generating New Gestures]]
+
+* [[Generating new hand configurations]]
+
+* [[Creating a new instance for interaction]]
+
 
 [[HowToUseNetbeansWithGreta]]
 
