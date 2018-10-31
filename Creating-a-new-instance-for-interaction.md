@@ -1,4 +1,5 @@
 Now we can use the newly created expression and gesture to create a new sample interaction. To use the newly added gestures and expressions, we have to define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
+
 Open ``bin/BehaviorPlanner/IntentionLexicon/lexicon{_<character>}.xml``, manually add the gesture as follows:
 
 ```xml
