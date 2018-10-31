@@ -1,4 +1,3 @@
-= Signal =
 In the Greta System, Signal means "''communicative signal''".
 It can be a gesture or a speech or a facial expression etc.
 
