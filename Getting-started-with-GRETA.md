@@ -236,10 +236,10 @@ Here&#39;s the dialogue for the speech:
 
 To design the interaction, it is better to break down the script into blocks that convey specific intents, gestures and emotions.
 
-1. **[**Greeting**] Hello, Let&#39;s count together from one to three.****
-2. **[**Question**] Okay. Let&#39;s start.**
-3. **[**Performance**] One . Two. Three**
-4. **[**Response**] Great**
+1. **[**Performative=Greet**][**Emotion=Joy**] Hello, Let&#39;s count together from one to three.****
+2. **[**Performative=Ask**] Okay. Let&#39;s start.**
+3. **[**Performative=Count**] One . Two. Three**
+4. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
 
 **Making GRETA count**
 
@@ -420,7 +420,7 @@ We will use the following gestures and facial expressions for creating the inter
 1. **[**Greet\_Ges\_R**]** [joyStrong] **Hello, Let&#39;s count together from one to three.****
 2. **[**Ask\_Ges\_R**] Okay. Let&#39;s start.**
 3. **[**Count\_Ges\_R**] One. Two. Three**
-4. **[**Great\_Ges\_B**][**surprise-happy] **Great**
+4. **[**Great\_Ges\_B**][**surprise-happy**] **Great**
 
 Now, let's write the fml for the same.
 ```xml
