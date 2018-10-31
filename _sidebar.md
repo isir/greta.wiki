@@ -17,6 +17,8 @@
 # Overview
 
 [[Greta Architecture]]
+* [[Modular Application]]
+* [[Basic Configuration]]
 
 [[KeyFrameAnimationPipeline]]
 
