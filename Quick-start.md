@@ -1,0 +1,20 @@
+# OVERVIEW
+
+Greta is a Java modular software designed to run on Java 1.8 only and mainly on Windows, it is not ready for Java 1.9 yet. All parts of Greta/VIB are licensed under the GNU GPL v3.
+
+Greta depends on external software for Speech Synthesis, Cereproc or OpenMary, and 3D Rendering, Ogre or Unity. Therefore, some configuration is required once you retrieve the source files of the project before being able to start it.
+
+# Quick start
+
+- Navigate to [https://github.com/gretaproject/greta](https://github.com/gretaproject/greta) and clone the repository to retrieve all files from the GRETA project.
+![image](https://user-images.githubusercontent.com/39828754/47734241-465dda00-dc6a-11e8-8eae-f3b08fcc3a41.png)
+
+Greta is composed of several Java projects, you need to open them in your favorite Java IDE and to build them.
+- Open the downloaded file and go to the folder ``\bin\Player\Lib\External\{your platform}``.
+- You need to edit the plugins configuration files Plugins\_DX9.cfg and Plugins\_OpenGL.cfg. Change the PluginFolder variable so it uses the absolute path (starting from ``C:/...``) instead of the relative path as follows.
+
+``PluginFolder=C:\greta-master\greta-master\bin\Player\Lib\External\Win64\DLL``
+
+- Run the modular.exe from the ``greta-master/bin`` to launch GRETA virtual agent.
+- This action would launch the player window, configuration window, FML reader and BML reader windows.
+![image](https://user-images.githubusercontent.com/39828754/47734359-7a38ff80-dc6a-11e8-93e6-14f0a33688f4.png)
