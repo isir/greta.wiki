@@ -1,16 +1,16 @@
 [[Home]]
 
-# Tutorial
+# Tutorials
 
 [[Getting started with GRETA]]
+
+[[HowToUseNetbeansWithGreta]]
 
 # Overview
 
 [[Architecture]]
 
 [[KeyFrameAnimationPipeline]]
-
-[[HowToUseNetbeansWithGreta]]
 
 [[BML]]
 
