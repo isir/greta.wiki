@@ -2,7 +2,7 @@
 
 # Getting started with GRETA
 
-* [[Quick start]]
+[[Quick start]]
 
 * [[Installing the speech synthesizer]]
 
