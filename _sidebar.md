@@ -8,7 +8,7 @@
 * [[Quick demo]]
 * [[Generating New Facial expressions]]
 * [[Generating New Gestures]]
-* [[Generating new hand configurations]]
+* [[Generating new Hand configurations]]
 * [[Creating an Instance for Interaction]]
 
 
