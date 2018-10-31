@@ -50,7 +50,7 @@ Greta is composed of several Java projects, you need to open them in your favori
 
 - To compose a new facial expression, add the FaceLibrary Viewer module to the agent configuration window. You can find it in the configuration window under the 'ADD'; tab inside 'Tools' category.
 - Connect it to the "Simple AU Performer" (Add / AU Performers / Simple AU Performer). In the off-the-shelf module, it is already available with as the "AU to FAP" node
-- You can start editing the FaceLibraryViewer by changing the AU values. Don't forget to save your modification. You can also create new ones.
+- You can start editing the FaceLibraryViewer by changing the AU values interactively. Don't forget to save your modification. You can also create new ones.
 - The new facial expression will be saved in ``BehaviorRealizer/facelibrary.xml``.
 - You can also specify the intensity for each AU manually by modifying the file.
 ```xml
@@ -73,7 +73,7 @@ Greta is composed of several Java projects, you need to open them in your favori
 - You can start editing the existing gesture. You can also create new ones.
 ![image](https://user-images.githubusercontent.com/39828754/47734538-c5531280-dc6a-11e8-932a-9d7896b2b0ca.png)
 
-- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can be defined in this file using an xml description of the gestures.
+- The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file. New gestures can be defined in this file using an xml description of the gestures.
 
 In GretaModular, a naming convention is followed when creating gestures. A gesture is referenced by its category and its name/id.
 
@@ -115,7 +115,7 @@ Examples :
 
 **Structure**
 
-- Arm position defines the gesture arm position by Symbolic value in gesture space.
+- Arm position defines the gesture arm position by specifying interactively X,Y,Z positions of the wrist in gesture space or by indicating touch point on the body.
 - Hand Shape defines the hand shape key frame which is already defined in library.
 - Hand Orientation defines the hand orientation by using different combination of directions.
 - Curve Trajectory defines the trajectory for arm gesture by adding new key frames on the path.
@@ -123,7 +123,7 @@ Examples :
 
 # Generating new hand configurations
 
-In each phase, a hand configuration has to be described. Both hands (left and right) can be described or only one. Hand configurations are composed of the actual position of the wrist in the space and the orientation of the hand. For now the wrist positions can be described using two different kinds of position:
+In each phase, a hand configuration has to be described. Both hands (left and right) can be described or only one. Hand configurations are composed of the orientation of the hand and of its shape. For now the wrist positions can be described using two different kinds of position:
 
 - The SymbolicPosition
 - The TouchPosition
