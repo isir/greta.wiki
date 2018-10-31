@@ -325,6 +325,6 @@ Here&#39;s the sample of how the final result: [https://www.youtube.com/watch?v=
 - Do version the code. There is no undo function and most of the settings are saved in the project as text files. The easiest way to restore your project after you do something bad is by having it versioned in the first place, and then wiping out your destructive changes.
 - Sample videos of GRETA
 
-[https://www.youtube.com/watch?v=QFLlEhoD600](https://www.youtube.com/watch?v=QFLlEhoD600)
+Front camera view : [https://www.youtube.com/watch?v=QFLlEhoD600](https://www.youtube.com/watch?v=QFLlEhoD600)
 
-[https://www.youtube.com/watch?v=svzUD1aHVf4](https://www.youtube.com/watch?v=svzUD1aHVf4)
+Side camera view : [https://www.youtube.com/watch?v=svzUD1aHVf4](https://www.youtube.com/watch?v=svzUD1aHVf4)
