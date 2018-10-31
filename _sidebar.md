@@ -1,4 +1,4 @@
-[[Home]]
+# [[Home]]
 
 # Getting started with GRETA
 
@@ -28,8 +28,7 @@
 
 [[Environment]]
 
-# Projects
-[[Projects]]
+# [[Projects]]
 
 [[MyPresentingAvatar]]
 
