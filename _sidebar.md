@@ -4,6 +4,8 @@
 
 [[Getting started with GRETA]]
 
+[[Getting started with GRETA]]:[[Installing the speech synthesizer]]
+
 [[HowToUseNetbeansWithGreta]]
 
 # Overview
