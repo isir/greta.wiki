@@ -86,9 +86,9 @@ A gesture is referenced by its category and its name/id.
 The category is a single word, like performative or iconic for instance. The name contains several informations :
 
 - The actual name of the gesture
-- The type if it uses one (a position) or several (a complete gesture) phases
-- If it uses one or both hands
-- An (optional) adjective to differentiate similar gestures
+- The type if it uses one (a position) or several (a complete gesture) phases. (POS= position, GES= gesture )
+- If it uses one or both hands ( R= Right, L= Left, B= Both hands)
+- An (optional) adjective to differentiate similar gestures ( eg: Strong, Medium, Low etc) 
 ```xml
 <gesture category="<categoryName>" id="<actualName>_<Ges/Pos>_<B/R/L>%_<adjective>%">
 </gesture>
