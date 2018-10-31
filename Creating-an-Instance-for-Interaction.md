@@ -1,10 +1,9 @@
 - [Creating a New Instance for interaction](#heading)
-- [Designing a new multimodal interaction episode](#heading-1)
+- [Designing a new multi-modal interaction episode](#heading-1)
   * [Sub-heading](#sub-heading-1)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Heading](#heading-2)
-  * [Sub-heading](#sub-heading-2)
-    + [Sub-sub-heading](#sub-sub-heading-2)
+  * [Sub-heading](#sub-heading-1)
+  * [Sub-heading](#sub-heading-1)
+    
 
 
 # Creating a New Instance for interaction
@@ -57,7 +56,7 @@ Here is an example,
 ```
 ![image](https://user-images.githubusercontent.com/39828754/47734592-ddc32d00-dc6a-11e8-976b-d5e278a82c9d.png)
 
-# Designing a new multimodal interaction episode
+# Designing a new multi-modal interaction episode
 
 Let&#39;s try to build a more complex instance for multimodal interaction that involves hand gestures, hand shapes, speech and facial expressions together. For a reference, go and watch the video on &#39;Common french gestures&#39; and try to make GRETA character do one of the gestures while speaking in French.
 
