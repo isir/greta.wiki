@@ -12,7 +12,7 @@
 * [[Creating an Instance for Interaction]]
 
 
-[[HowToUseNetbeansWithGreta]]
+[[How to use Netbeans with Greta]]
 
 # Overview
 
