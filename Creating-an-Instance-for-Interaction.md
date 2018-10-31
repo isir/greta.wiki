@@ -1,8 +1,12 @@
+# Table of Content
 - [Creating a New Instance for interaction](#heading)
 - [Designing a new multi-modal interaction episode](#heading-1)
-  * [Sub-heading](#sub-heading-1)
-  * [Sub-heading](#sub-heading-1)
-  * [Sub-heading](#sub-heading-1)
+  * [GRETA feeling GREAT](#sub-heading-1)
+  * [Making GRETA count](#sub-heading-1)
+    * [Creating the 'Great' gesture](#sub-heading-2)
+    * [Creating the XML file](#sub-heading-2)
+    * [Defining the lexicon pair](#sub-heading-2)
+  * [Misc](#sub-heading-1)
     
 
 
@@ -62,7 +66,7 @@ Let&#39;s try to build a more complex instance for multimodal interaction that i
 
 Here&#39;s the link to the video : [https://youtu.be/tn2kew1FiWw](https://youtu.be/tn2kew1FiWw)
 
-**GRETA feeling GREAT !!**
+## GRETA feeling GREAT !!
 
 Let&#39;s go with the &#39;feeling great&#39; gesture and try to build a better interaction involving this gesture.
 
@@ -85,7 +89,7 @@ To design the interaction, it is better to break down the script into blocks tha
 3. **[**Performative=Count**] One . Two. Three**
 4. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
 
-**Making GRETA count**
+## Making GRETA count
 
 For the instances from 1 - 2 you can find predefined gestures in the GRETA platform.So let&#39;s try to create few new gestures in GRETA that involves both gesture and handshape manipulations with multiple strokes.
 
@@ -158,7 +162,7 @@ Here's the XML equivalent for the gesture :
 </gesture>
 ```
 
-**Creating the 'Great' gesture**
+### Creating the 'Great' gesture
 
 Let's start with the Handshape editor first and try to create the 'thumbs up' shape needed for the gesture.
 
@@ -229,7 +233,7 @@ Example:
 </gesture>
 ```
 
-**Creating the XML file**
+### Creating the XML file
 
 Go on and create a new blank xml file for the new interaction. The XML file contains of both the BML and FML descriptions. Let's start with the BML part that deals with the speech content and parameters.
 
@@ -277,7 +281,7 @@ Now, let's write the fml for the same.
 </fml>
 ```
 
-**Defining the lexicon pair**
+### Defining the lexicon pair
 
 Now let us define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
 ```xml
@@ -312,7 +316,7 @@ Now that everything is defined, you can go send the newly created XML to GRETA a
 
 Here&#39;s the sample of how the final result: [https://www.youtube.com/watch?v=nLjXgHLidsM](https://www.youtube.com/watch?v=nLjXgHLidsM)
 
-**Misc**
+## Misc
 
 - To record a video: Go to capture controller: press &#39;video&#39;. It starts recording right away. You then need to run the FML file from FML File reader. Once the FML file is over, press Stop on the Capture Controller. An AVI file is saved in the main directory of the software.
 - Do version the code. There is no undo function and most of the settings are saved in the project as text files. The easiest way to restore your project after you do something bad is by having it versioned in the first place, and then wiping out your destructive changes.
