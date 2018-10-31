@@ -75,8 +75,14 @@ Greta is composed of several Java projects, you need to open them in your favori
 
 - The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file. New gestures can be defined in this file using an xml description of the gestures.
 
-In GretaModular, a naming convention is followed when creating gestures. A gesture is referenced by its category and its name/id.
+In GretaModular, a naming convention is followed when creating gestures.
+For the naming of gestures the rules are:
 
+-          Category: the name of the category is always in LOWER letters
+
+-          Name of gesture: nameofgesture_Pos_Hand_Adjective
+
+A gesture is referenced by its category and its name/id.
 The category is a single word, like performative or iconic for instance. The name contains several informations :
 
 - The actual name of the gesture
