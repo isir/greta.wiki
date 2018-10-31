@@ -114,6 +114,8 @@ To add the mid-stroke, go to Gesture&gt; Add Keyframe. Select the appropriate ha
 
 - The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
 
+![capture_3916879_3](https://user-images.githubusercontent.com/39828754/47786215-5d083d80-dd0b-11e8-922e-f58de52b819b.png)
+
 Here's the XML equivalent for the gesture :
 ```xml
 <gesture category="performative" id="Count_Ges_R">
