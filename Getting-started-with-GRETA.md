@@ -247,7 +247,7 @@ For the instances from 1 - 2 you can find predefined gestures in the GRETA platf
 To make GRETA do the counting gesture, we will have to make use of strokes in the GestureEditor. For this, first define the handshapes with one, two and three fingers respectively using the handshape editor.
 
 - To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
-- The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
+- The hand shape, in this case, refers only to the finger positions. To create a new shape, do the following:
 - Open ``bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
@@ -317,8 +317,8 @@ Here's the XML equivalent for the gesture :
 
 Let's start with the Handshape editor first and try to create the 'thumbs up' shape needed for the gesture.
 
-- To edit the handshape graphically, add the HandShape Editor module from the 'Tools' category and connect it to the  MPEG4 Animatable block .
-- The hand shape, in this case, refers only to the finger positions. For whatever reason, the editor can edit an existing shape, but it cannot create a new shape. So, to create  new shape, do the following:
+- To edit the handshape graphically, add the HandShape Editor module from the 'Tools' category and connect it to the  MPEG4 Animatable block.
+- The hand shape, in this case, refers only to the finger positions. To create a new shape, do the following:
 - Open ``bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
