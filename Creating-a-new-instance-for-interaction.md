@@ -16,9 +16,8 @@ Open ``bin/BehaviorPlanner/IntentionLexicon/lexicon{_<character>}.xml``, manuall
 </behaviorset>
 ```
 
--
-  - Here is an example:
-  -
+Here is an example:
+
 ```xml
 <behaviorset name="deictic-new_gesture1">
     <signals>
