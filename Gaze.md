@@ -37,7 +37,7 @@ Below an example of BML command for the simple gaze behavior:
 The syntax of the command: 
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/39828750/47910906-830d1980-de94-11e8-9dd3-d9dd851d9074.png">
+  <img src="https://user-images.githubusercontent.com/39828750/47912379-b81b6b00-de98-11e8-90ed-f5a3aec43eab.png">
 </p>
 
 The command in the example indicates the agent to gaze towards the target(bluebox). Starting from second 1 the agent moves to reach the target, using eyes and head (influence=”HEAD”), and within second 9 it will come back to the starting position. This behavior causes the character to temporarily direct its gaze to the requested target.  
