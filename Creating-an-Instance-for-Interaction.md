@@ -269,10 +269,10 @@ Now let&#39;s move on to the FML part that specifies the gestures and expression
 
 We will use the following gestures and facial expressions for creating the interaction.
 
-1. **[**Greet\_Ges\_R**]** [joyStrong] **Hello, Let&#39;s count together from one to three.****
-2. **[**Ask\_Ges\_R**] Okay. Let&#39;s start.**
-3. **[**Count\_Ges\_R**] One. Two. Three**
-4. **[**Great\_Ges\_B**][**surprise-happy**] **Great**
+1. **[**Performative=Greet**][**Emotion=Joy**] Hello, Let&#39;s count together from one to three.****
+2. **[**Performative=Ask**] Okay. Let&#39;s start.**
+3. **[**Performative=Count**] One . Two. Three**
+4. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
 
 Now, let's write the fml for the same.
 ```xml
