@@ -112,50 +112,27 @@ After creating the handshapes, make sure you reload GRETA to make the changes ef
 
 Here's the XML equivalent for the handshapes for counting (REPLACE code) :
 ```xml
-<gesture category="performative" id="Count_Ges_R">
-	<phase>
-		<hand side="RIGHT">
-			<uniformPosition>
-				<horizontalLocation fixed="false"
-					overridable="false" value="0.6"/>
-				<verticalLocation fixed="false" overridable="false" value="0.6"/>
-				<frontalLocation fixed="false" overridable="false" value="0.6"/>
-			</uniformPosition>
-			<handShape overridable="false" value="COUNT_ONE"/>
-			<wristOrientation global="false" overridable="false"
-				w="0.7325260639190674" x="0.10509379208087921"
-				y="0.6643162965774536" z="0.10509379208087921"/>
-		</hand>
-	</phase>
-	<phase>
-		<hand side="RIGHT">
-			<uniformPosition>
-				<horizontalLocation fixed="false"
-					overridable="false" value="0.6"/>
-				<verticalLocation fixed="false" overridable="false" value="0.6"/>
-				<frontalLocation fixed="false" overridable="false" value="0.6"/>
-			</uniformPosition>
-			<handShape overridable="false" value="COUNT_TWO"/>
-			<wristOrientation global="false" overridable="false"
-				w="0.7325260639190674" x="0.10509379208087921"
-				y="0.6643162965774536" z="0.10509379208087921"/>
-		</hand>
-	</phase>
-	<phase>
-		<hand side="RIGHT">
-			<uniformPosition>
-				<horizontalLocation fixed="false"
-					overridable="false" value="0.6"/>
-				<verticalLocation fixed="false" overridable="false" value="0.6"/>
-				<frontalLocation fixed="false" overridable="false" value="0.6"/>
-			</uniformPosition>
-			<handShape overridable="false" value="COUNT_THREE"/>
-			<wristOrientation global="false" overridable="false"
-				w="0.7325260639190674" x="0.10509379208087921"
-				y="0.6643162965774536" z="0.10509379208087921"/>
-		</hand>
-	</phase>
-</gesture>
+  <HandShape id="count_three">
+        <r_index0 x="0.000" y="0.000" z="0.000"/>
+        <r_index2 x="0.000" y="0.000" z="0.000"/>
+        <r_index1 x="0.000" y="0.000" z="0.000"/>
+        <r_middle1 x="0.000" y="0.000" z="0.000"/>
+        <r_index3 x="0.000" y="0.000" z="0.000"/>
+        <r_middle0 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb3 x="-16.000" y="0.000" z="0.000"/>
+        <r_pinky3 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb2 x="-7.000" y="0.000" z="0.000"/>
+        <r_pinky2 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb1 x="-14.000" y="2.000" z="-2.000"/>
+        <r_pinky1 x="0.000" y="0.000" z="0.000"/>
+        <r_pinky0 x="0.000" y="0.000" z="0.000"/>
+        <r_middle2 x="0.000" y="0.000" z="0.000"/>
+        <r_ring3 x="0.000" y="0.000" z="0.000"/>
+        <r_middle3 x="0.000" y="0.000" z="0.000"/>
+        <r_ring2 x="0.000" y="0.000" z="0.000"/>
+        <r_ring1 x="0.000" y="0.000" z="0.000"/>
+        <r_ring0 x="0.000" y="0.000" z="0.000"/>
+    </HandShape>
 ```
 
 ### Creating the 'Great' gesture
