@@ -1,6 +1,5 @@
-GretaModular is a program which implements an agent without coding, but graphically.
-=Usage=
-''(Coming soon)''
+Greta Modular is a program which implements an agent without coding, but graphically.
+
 =Configuration=
 All menus, modules, connectors and styles are defined in an XML file named gretaModular.xml (defined by this [[GretaModular/XSD|XSD]]).<br>
 The base content of this file is (in any order) :
