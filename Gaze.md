@@ -1,5 +1,18 @@
 (Original authors : M. Chollet & D. Simonetti)
 
+# Content
+- [Gaze](#heading-1)
+- [BML Command](#heading-1)
+  - [gaze](#heading-2)
+  - [gazeShift](#heading-2)
+  - [BML examples](#heading-2)
+- [FML Command](#heading-1)
+- [Target attribute](#heading-1)
+- [Influence attribute](#heading-1)
+- [Offset attributes](#heading-1)
+- [To Do](#heading-1)
+
+# Gaze
 Gaze is the one of the nonverbal cues used by humans during interactions. It can be used to communicate, manage attention and so triggering in people social and cognitive process. It can help to facilitate the natural interaction between ECAs and the humans.  
 
 In the Greta platform it is possible use the gaze behavior. The gaze model built in the platform is based on the study of (Pejsa, Andrist, Gleicher, & Mutlu, 2015).  
@@ -7,6 +20,7 @@ In the Greta platform it is possible use the gaze behavior. The gaze model built
 The gaze behavior is based on coordinated movements of the eyes, head, shoulder and trunk toward the objects and information in the environment (like, other agents). The model takes as input the position of the target and the orientation of the body parts involved in the movements (eyes, head, shoulder and torso). Given these data and applying a set of kinematic laws derived from measurements of primate gaze reported in neurophysiology research (Guitton & Volle, 1987)(McCluskey & Culle, 2007), the model computes the shifts of the body parts necessary to look at the target. The shifts are achieved by rotating the body joints, distributed into several groups that are controlled jointly. Neck joints (cervical vertebrae) are grouped together under the head. Similar to humans, the rotation of the head involves the simultaneous rotation of the joints that constitute the head. In the same way, shoulders rotation is achieved through simultaneous rotation of the thoracic vertebrae, and so trunk rotation is referred to distributed rotation among lower spine joints (lumbar vertebrae). 
 
 The gaze behavior is performed by the agents based on commands received by FML or BML. To process the BML or FML command, the Environment module should be connected to the BehaviorRealizer. This allows to retrieve angles to the target. If it is not connected, the agent will not be able to process gazes with a target but only with offsetDirection and offsetAngles. 
+
 # BML Command 
 In the BML two different type of gazecan be specified: 
 1. ```<gaze/>```: to temporarily direct the gaze of the character towards a target; 
@@ -42,6 +56,35 @@ The syntax is the same, except for the sync attributes; they will include just â
 
 In this example, the command indicates the agent to change the default gaze direction to be towards the blue box. The shift in gaze takes 1 second to be ready and will employ the eyes and the head. 
 This behavior causes the character to direct its gaze to the requested target. This changes the default state of the agent: after completing this behavior, the new target will be the default gaze direction of the character.  
+
+## BML examples 
+
+Example of a gaze command from the character A towards the chair C, using only the eyes:
+
+```xml
+<bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" id="gazeBMLTest1">
+    <gaze id="gaze1" start="1.0" end="3.0" influence="EYES"
+		origin="A" target="C"/>
+</bml>
+```
+
+Example of a gaze command that makes the A character look to 30 degrees to the right, using eyes, head and shoulders:
+
+```xml
+<bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" id="gazeBMLTest1">
+    <gaze id="gaze1" start="1.0" end="3.0" influence="SHOULDER"
+		origin="A" offsetDirection="RIGHT" offsetAngle="30" />
+</bml>
+```
+
+Example of a gaze command that makes the A character look 10 degrees to the left of a chair C, using the whole body:
+
+```xml
+<bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" id="gazeBMLTest1">
+    <gaze id="gaze1" start="1.0" end="3.0" influence="WHOLE"
+		origin="A" target="C" offsetDirection="LEFT" offsetAngle="10" />
+</bml>
+```
 
 # FML Command 
 In the FML file the intention to control the gaze behavior of the agent can be included. The command can tell the character to look at something or use the gaze to express an emotional state (i.e. when we are sad, we look down without a precise target).  
@@ -82,35 +125,6 @@ The offsetDirection and offsetAngle attributes are optional. However, if you wis
 
 The offsetDirection attribute should match one of the entries in the GazeDirection enumeration: RIGHT, LEFT, UP, DOWN, UPRIGHT, UPLEFT, DOWNLEFT, DOWNRIGHT.
 The offsetAngle should have a value in degrees.
-
-# BML examples #
-
-Example of a gaze command from the character A towards the chair C, using only the eyes:
-
-```xml
-<bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" id="gazeBMLTest1">
-    <gaze id="gaze1" start="1.0" end="3.0" influence="EYES"
-		origin="A" target="C"/>
-</bml>
-```
-
-Example of a gaze command that makes the A character look to 30 degrees to the right, using eyes, head and shoulders:
-
-```xml
-<bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" id="gazeBMLTest1">
-    <gaze id="gaze1" start="1.0" end="3.0" influence="SHOULDER"
-		origin="A" offsetDirection="RIGHT" offsetAngle="30" />
-</bml>
-```
-
-Example of a gaze command that makes the A character look 10 degrees to the left of a chair C, using the whole body:
-
-```xml
-<bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" id="gazeBMLTest1">
-    <gaze id="gaze1" start="1.0" end="3.0" influence="WHOLE"
-		origin="A" target="C" offsetDirection="LEFT" offsetAngle="10" />
-</bml>
-```
 
 # To Do #
 
