@@ -20,14 +20,10 @@
 * [[Modular Application]]
   - [[Modular.xml]]
 * [[Basic Configuration]]
-
-[[KeyFrameAnimationPipeline]]
-
-[[BML]]
-
-[[BehaviorRealizer]]
-
-[[Environment]]
+  - [[BehaviorRealizer]]
+  - [[Environment]]
+  - [[BML]]
+  - [[Keyframe Animation Pipeline]]
 
 # [[Projects]]
 
