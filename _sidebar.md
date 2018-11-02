@@ -25,8 +25,6 @@
 
 [[BML]]
 
-[[GretaModular]]
-
 [[BehaviorRealizer]]
 
 [[Environment]]
