@@ -78,9 +78,9 @@ Here&#39;s the dialogue for the speech:
 
 **Okay. Let&#39;s start.**
 
-** One.**
-** Two.**
-** Three**
+**One.**
+**Two.**
+**Three**
 
 **Great**
 
@@ -88,8 +88,8 @@ To design the interaction, it is better to break down the script into blocks tha
 
 1. **[**Performative=Greet**][**Emotion=Joy**] Hello, Let&#39;s count together from one to three.****
 2. **[**Performative=Ask**] Okay. Let&#39;s start.**
-3. **[**Performative=Count**] One. **
-4. **[**Performative=Count**] Two. **
+3. **[**Performative=Count**] One.**
+4. **[**Performative=Count**] Two.**
 5. **[**Performative=Count**] Three.**
 6. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
 
