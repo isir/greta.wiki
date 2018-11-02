@@ -1,7 +1,6 @@
 # [[Home]]
 
 # Getting started with GRETA
-
 [[Quick start]]
 
 * [[Installing the speech synthesizer]]
@@ -11,11 +10,9 @@
 * [[Generating new Hand configurations]]
 * [[Creating an Instance for Interaction]]
 
-
 [[How to use Netbeans with Greta]]
 
 # Overview
-
 [[Greta Architecture]]
 * [[Modular Application]]
   - [[Modular.xml]]
@@ -24,6 +21,7 @@
   - [[Environment]]
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
+  - [[Add Boundaries Automatically]]
 
 * [[Signal]]
   - [[Gesture]]
@@ -41,21 +39,11 @@
 * [[GretaUnity]]
 
 # Others
-[[Add Boundaries Automatically]]
-
-[[Appreciation Generator]]
-
-[[AutodeskCharacters]]
-
-[[SSI Greta Integration]]
-
-[[TopicPlanner]]
-
-[[Shore]]
-
-[[BR]]
-
-[[Disco]]
-
-[[Feedbacks]]
+* [[Feedbacks]]
+* [[Appreciation Generator]]
+* [[AutodeskCharacters]]
+* [[SSI Greta Integration]]
+* [[TopicPlanner]]
+* [[Shore]]
+* [[Disco]]
 
