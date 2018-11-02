@@ -32,6 +32,8 @@
   - [[Shoulders]]
   - [[Torso]]
 
+* [[Multi Agent Model]]
+
 # [[Projects]]
 * [[My Presenting Avatar]]
 * [[ARIA VALUSPA]]
