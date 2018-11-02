@@ -95,9 +95,9 @@ To design the interaction, it is better to break down the script into blocks tha
 
 ## Making GRETA count
 
-For the instances from 1 - 2 you can find predefined gestures in the GRETA platform.So let&#39;s try to create few new gestures in GRETA that involves both gesture and handshape manipulations with multiple strokes.
+For the instances from 1 - 2 you can find predefined gestures in the GRETA platform. So let&#39;s try to create few new gestures in GRETA that involves both arm movements and handshape manipulations.
 
-To make GRETA do the counting gesture, we will have to make use of strokes in the GestureEditor. For this, first define the handshapes with one, two and three fingers respectively using the handshape editor.
+To make GRETA count using fingers, we have to define the handshapes with one, two and three fingers respectively using the handshape editor.
 
 - To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
 - The hand shape, in this case, refers only to the finger positions. To create a new shape, do the following:
