@@ -239,32 +239,82 @@ To add a new stroke, go to Gesture&gt; Add Keyframe. Select the appropriate hand
 Example:
 ```xml
 <gesture category="performative" id="Great_Ges_B">
-	<phase>
-		<hand openness="1.9399999999999995" side="LEFT">
-			<uniformPosition>
-				<horizontalLocation fixed="true" overridable="false" value="0.4"/>
-				<verticalLocation fixed="true" overridable="false" value="0.2"/>
-				<frontalLocation fixed="true" overridable="false" value="0.8"/>
-			</uniformPosition>
-			<handShape overridable="false" value="THUMBS_UP"/>
-			<wristOrientation global="false" overridable="false"
-				w="0.77570920759845" x="0.229371150580855"
-				y="0.5638008304865397" z="-0.16671149951604317"/>
-		</hand>
-		<hand openness="2.0" side="RIGHT">
-			<uniformPosition>
-				<horizontalLocation fixed="false"
-					overridable="false" value="0.4"/>
-				<verticalLocation fixed="false" overridable="false" value="0.2"/>
-				<frontalLocation fixed="false" overridable="false" value="0.8"/>
-			</uniformPosition>
-			<handShape overridable="false" value="THUMBS_UP"/>
-			<wristOrientation global="false" overridable="false"
-				w="0.7693592285450751" x="0.24984450549157042"
-				y="-0.5591855398224663" z="0.1815919397485926"/>
-		</hand>
-	</phase>
-</gesture>
+        <phase>
+            <hand openness="1.9399999999999995" side="LEFT">
+                <uniformPosition>
+                    <horizontalLocation fixed="true" overridable="false" value="0.415"/>
+                    <verticalLocation fixed="true" overridable="false" value="0.2"/>
+                    <frontalLocation fixed="true" overridable="false" value="0.8"/>
+                </uniformPosition>
+                <handShape overridable="false" value="THUMBS_UP"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.7757092118263245" x="0.22937114536762238"
+                    y="0.5638008117675781" z="-0.1667114943265915"/>
+            </hand>
+            <hand openness="2.0" side="RIGHT">
+                <uniformPosition>
+                    <horizontalLocation fixed="false"
+                        overridable="false" value="0.4"/>
+                    <verticalLocation fixed="false" overridable="false" value="0.2"/>
+                    <frontalLocation fixed="false" overridable="false" value="0.8"/>
+                </uniformPosition>
+                <handShape overridable="false" value="THUMBS_UP"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.7693592309951782" x="0.2498445063829422"
+                    y="-0.5591855645179749" z="0.1815919429063797"/>
+            </hand>
+        </phase>
+        <phase>
+            <hand openness="1.9399999999999995" side="LEFT">
+                <uniformPosition>
+                    <horizontalLocation fixed="true" overridable="false" value="0.415"/>
+                    <verticalLocation fixed="true" overridable="false" value="0.8"/>
+                    <frontalLocation fixed="true" overridable="false" value="0.8"/>
+                </uniformPosition>
+                <handShape overridable="false" value="THUMBS_UP"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.7757092118263245" x="0.22937114536762238"
+                    y="0.5638008117675781" z="-0.1667114943265915"/>
+            </hand>
+            <hand openness="2.0" side="RIGHT">
+                <uniformPosition>
+                    <horizontalLocation fixed="false"
+                        overridable="false" value="0.4"/>
+                    <verticalLocation fixed="false" overridable="false" value="0.8"/>
+                    <frontalLocation fixed="false" overridable="false" value="0.8"/>
+                </uniformPosition>
+                <handShape overridable="false" value="THUMBS_UP"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.7693592309951782" x="0.2498445063829422"
+                    y="-0.5591855645179749" z="0.1815919429063797"/>
+            </hand>
+        </phase>
+        <phase>
+            <hand openness="2.0" side="LEFT">
+                <uniformPosition>
+                    <horizontalLocation fixed="false"
+                        overridable="false" value="0.4"/>
+                    <verticalLocation fixed="false" overridable="false" value="0.0"/>
+                    <frontalLocation fixed="false" overridable="false" value="0.8"/>
+                </uniformPosition>
+                <handShape overridable="false" value="THUMBS_UP"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.7693592309951782" x="0.2498445063829422"
+                    y="0.5591855645179749" z="-0.1815919429063797"/>
+            </hand>
+            <hand openness="1.9399999999999995" side="RIGHT">
+                <uniformPosition>
+                    <horizontalLocation fixed="true" overridable="false" value="0.415"/>
+                    <verticalLocation fixed="true" overridable="false" value="0.0"/>
+                    <frontalLocation fixed="true" overridable="false" value="0.8"/>
+                </uniformPosition>
+                <handShape overridable="false" value="THUMBS_UP"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.7757092118263245" x="0.22937114536762238"
+                    y="-0.5638008117675781" z="0.1667114943265915"/>
+            </hand>
+        </phase>
+    </gesture>
 ```
 
 ### Creating the XML file
