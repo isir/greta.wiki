@@ -25,6 +25,15 @@
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
 
+* [[Signal]]
+  - [[Gesture]]
+    - [[Gesture Editor]]
+  - [[FaceLibraryViewer]]
+  - [[Gaze]]
+  - [[Head]]
+  - [[Shoulders]]
+  - [[Torso]]
+
 # [[Projects]]
 
 [[MyPresentingAvatar]]
@@ -36,22 +45,6 @@
 [[Greta on smartphone project]]
 
 [[GretaUnity]]
-
-# Signals, Gestures & Movements
-[[Signal]]
-
-[[Gesture & GestureEditor]]
-
-[[FaceLibraryViewer]]
-
-[[Gaze]]
-
-[[Head]]
-
-[[Shoulders]]
-
-[[Torso]]
-
 
 # Others
 [[Add Boundaries Automatically]]
