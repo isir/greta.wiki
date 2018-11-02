@@ -379,10 +379,15 @@ Now, let's write the fml for the same.
 
 Now let us define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
 ```xml
-<behaviorset name="performative-Greeting">
+        <behaviorset name="performative-Greeting">
+		<signals>
+			<signal id="2" name="performative=Greet_Ges_R" modality="gesture"/>
+		</signals>
+	</behaviorset>
+        
+        <behaviorset name="emotion-Joyful">
 		<signals>
 			<signal id="1" name="faceexp=joyStrong" modality="face" repetitivity="0" min="1" max="2"  probability_start="1.0" probability_end="0.0"/>
-			<signal id="2" name="performative=Greet_Ges_R" modality="gesture"/>
 		</signals>
 	</behaviorset>
 	
@@ -392,18 +397,35 @@ Now let us define the lexicon pair (Communicative act, multimodal behavior) in `
 		</signals>
 	</behaviorset>
 	
-	<behaviorset name="performative-Counting">
+	<behaviorset name="performative-CountOne">
 		<signals>
-			<signal id="1" name="performative=Counting_Ges_R" modality="gesture"/>
+			<signal id="1" name="performative=CountOne_Pos_R" modality="gesture"/>
 		</signals>
 	</behaviorset>
 	
+        <behaviorset name="performative-CountTwo">
+		<signals>
+			<signal id="1" name="performative=CountTwo_Pos_R" modality="gesture"/>
+		</signals>
+	</behaviorset>
+        
+        <behaviorset name="performative-CountThree">
+		<signals>
+			<signal id="1" name="performative=CountThree_Pos_R" modality="gesture"/>
+		</signals>
+	</behaviorset>
+
 	<behaviorset name="performative-Compliment">
 		<signals>
-			<signal id="1" name="faceexp=surprise-happy" modality="face" repetitivity="0" min="1" max="2"  probability_start="1.0" probability_end="0.0"/>
-			<signal id="2" name="performative=Great" modality="gesture"/>
+			<signal id="1" name="performative=Great" modality="gesture"/>
 		</signals>
-</behaviorset>
+        </behaviorset>
+
+        <behaviorset name="emotion-SurpriseandHappy">
+		<signals>
+			<signal id="1" name="faceexp=surprise-happy" modality="face" repetitivity="0" min="1" max="2"  probability_start="1.0" probability_end="0.0"/>
+		</signals>
+        </behaviorset>
 ```
 
 Now that everything is defined, you can go send the newly created XML to GRETA and see the output.
