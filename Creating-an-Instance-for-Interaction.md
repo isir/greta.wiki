@@ -108,19 +108,9 @@ To make GRETA count using fingers, we have to define the handshapes with one, tw
 
 After creating the handshapes, make sure you reload GRETA to make the changes effective.
 
-Now, open the GestureEditor window and start editing the gesture. To make the character count using fingers, the gesture should be broken down into three strokes:
-
-1. Stroke START : Counting one
-2. Mid-stroke : Counting two
-3. Stroke END : Counting three
-
-To add the mid-stroke, go to Gesture&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
-
-- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
-
 ![capture_3916879_3](https://user-images.githubusercontent.com/39828754/47786215-5d083d80-dd0b-11e8-922e-f58de52b819b.png)
 
-Here's the XML equivalent for the gesture :
+Here's the XML equivalent for the handshapes for counting (REPLACE code) :
 ```xml
 <gesture category="performative" id="Count_Ges_R">
 	<phase>
@@ -207,9 +197,12 @@ Here's the XML equivalent of the handshape;
 
 Once you have created the handshape, now start creating the gesture using the arms.
 
-- Open the GestureEditor and create new gesture by adjusting the position and orientation parameters for both arms.
-- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
+Now, open the GestureEditor window and start editing the gesture. To make the character execute a natural movement during the gesture, we will make use of multiple strokes in the GestureEditor. For the 'Great'gesture we will break the gesture into three strokes with changes in the arm positions. 
 
+To add a new stroke, go to Gesture&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
+
+- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
+(REPLACE CODE)
 Example:
 ```xml
 <gesture category="performative" id="Great_Ges_B">
