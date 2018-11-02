@@ -110,7 +110,7 @@ After creating the handshapes, make sure you reload GRETA to make the changes ef
 
 ![capture_3916879_3](https://user-images.githubusercontent.com/39828754/47786215-5d083d80-dd0b-11e8-922e-f58de52b819b.png)
 
-Here's the XML equivalent for the handshapes for counting (REPLACE code) :
+Here's the XML equivalent for the handshapes for counting three :
 ```xml
   <HandShape id="count_three">
         <r_index0 x="0.000" y="0.000" z="0.000"/>
@@ -134,7 +134,63 @@ Here's the XML equivalent for the handshapes for counting (REPLACE code) :
         <r_ring0 x="0.000" y="0.000" z="0.000"/>
     </HandShape>
 ```
+You can create the other handshapes in the Handshape Editor window.
 
+Once you have created the handshapes, open the GestureEditor window to create the gestures for the same. 
+- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file.
+
+For example, the XML code for the gesture for 'counting one' is as follows:
+
+```xml
+<gesture category="performative" id="CountOne_POS_R">
+        <phase>
+            <hand side="RIGHT">
+                <uniformPosition>
+                    <horizontalLocation fixed="false"
+                        overridable="false" value="0.33"/>
+                    <verticalLocation fixed="false" overridable="false" value="0.36"/>
+                    <frontalLocation fixed="false" overridable="false" value="0.5"/>
+                </uniformPosition>
+                <handShape overridable="false" value="COUNT_ONE"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.8109630942344666" x="0.0"
+                    y="0.5850972533226013" z="0.0"/>
+            </hand>
+        </phase>
+    </gesture>
+    <gesture category="performative" id="CountThree_POS_R">
+        <phase>
+            <hand side="RIGHT">
+                <uniformPosition>
+                    <horizontalLocation fixed="false"
+                        overridable="false" value="0.33"/>
+                    <verticalLocation fixed="false" overridable="false" value="0.36"/>
+                    <frontalLocation fixed="false" overridable="false" value="0.52"/>
+                </uniformPosition>
+                <handShape overridable="false" value="COUNT_THREE"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.8109631195052179" x="0.0"
+                    y="0.5850972729404622" z="0.0"/>
+            </hand>
+        </phase>
+    </gesture>
+    <gesture category="performative" id="CountTwo_POS_R">
+        <phase>
+            <hand side="RIGHT">
+                <uniformPosition>
+                    <horizontalLocation fixed="false"
+                        overridable="false" value="0.33"/>
+                    <verticalLocation fixed="false" overridable="false" value="0.36"/>
+                    <frontalLocation fixed="false" overridable="false" value="0.52"/>
+                </uniformPosition>
+                <handShape overridable="false" value="COUNT_TWO"/>
+                <wristOrientation global="false" overridable="false"
+                    w="0.8109630942344666" x="0.0"
+                    y="0.5850972533226013" z="0.0"/>
+            </hand>
+        </phase>
+    </gesture>
+```
 ### Creating the 'Great' gesture
 
 ![capture_2085551_2](https://user-images.githubusercontent.com/39828754/47784877-4cee5f00-dd07-11e8-924a-79021b77ba05.png)
