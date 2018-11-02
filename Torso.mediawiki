@@ -1,5 +1,3 @@
-== Torso ==
-
 The Torso movement is defined along four directional dimensions: Vertical, Collapse, Sagittal and Lateral dimension.
 
 * '''Vertical''' Torso Turn is a Left/Right rotation around the vertical axis (around y axis). 
