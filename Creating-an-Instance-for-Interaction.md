@@ -250,14 +250,18 @@ Go on and create a new blank xml file for the new interaction. The XML file cont
 		<tm id="tm2"/>
 			Okay. Lets start.
 		<tm id="tm3"/>
-			One Two Three.
-		<tm id="tm4"/>
+			One.
+                <tm id="tm4"/>
+			Two.
+                <tm id="tm5"/>
+			Three.
+		<tm id="tm6"/>
 			Great.
-		<tm id="tm5"/>
+		<tm id="tm7"/>
 			
 		
 		<pitchaccent id="pa1" type="HStar" level="medium" start="s1:tm2" end="s1:tm3" importance="1"/>
-		<boundary type="LL" id="b1" start="s1:tm5" end="s1:tm5+0.5"/>
+		<boundary type="LL" id="b1" start="s1:tm7" end="s1:tm7+0.5"/>
 	</speech>
 </bml>
 ```
@@ -268,16 +272,20 @@ We will use the following gestures and facial expressions for creating the inter
 
 1. **[**Performative=Greet**][**Emotion=Joy**] Hello, Let&#39;s count together from one to three.****
 2. **[**Performative=Ask**] Okay. Let&#39;s start.**
-3. **[**Performative=Count**] One . Two. Three**
-4. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
+3. **[**Performative=Count**] One .**
+4. **[**Performative=Count**] Two.**
+5. **[**Performative=Count**] Three.**
+6. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
 
 Now, let's write the fml for the same.
 ```xml
 <fml>
 	<performative id="p1" type="Greeting" start="s1:tm1" end="s1:tm2" importance="1.0"/>	
 	<performative id="p2" type="Asking" start="s1:tm2" end="s1:tm3" importance="1.0"/>
-	<performative id="p3" type="Counting" start="s1:tm3" end="s1:tm4" importance="1.0"/>
-	<performative id="p4" type="Compliment" start="s1:tm4" end="s1:tm5" importance="1.0"/>
+	<performative id="p3" type="CountOne" start="s1:tm3" end="s1:tm4" importance="1.0"/>
+        <performative id="p4" type="CountTwo" start="s1:tm3" end="s1:tm4" importance="1.0"/>
+        <performative id="p5" type="CountThree" start="s1:tm3" end="s1:tm4" importance="1.0"/>
+	<performative id="p6" type="Compliment" start="s1:tm4" end="s1:tm5" importance="1.0"/>
 </fml>
 ```
 
