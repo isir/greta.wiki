@@ -367,11 +367,13 @@ Now, let's write the fml for the same.
 ```xml
 <fml>
 	<performative id="p1" type="Greeting" start="s1:tm1" end="s1:tm2" importance="1.0"/>	
+        <emotion id="e1" type="Joyful" start="s1:tm1" end="s1:tm2" importance="1.0"/>
 	<performative id="p2" type="Asking" start="s1:tm2" end="s1:tm3" importance="1.0"/>
 	<performative id="p3" type="CountOne" start="s1:tm3" end="s1:tm4" importance="1.0"/>
         <performative id="p4" type="CountTwo" start="s1:tm4" end="s1:tm5" importance="1.0"/>
         <performative id="p5" type="CountThree" start="s1:tm5" end="s1:tm6" importance="1.0"/>
 	<performative id="p6" type="Compliment" start="s1:tm6" end="s1:tm7" importance="1.0"/>
+        <emotion id="e2" type="SurpriseandHappy" start="s1:tm6" end="s1:tm7" importance="1.0"/>
 </fml>
 ```
 
