@@ -195,6 +195,9 @@ For example, the XML description for the gesture for the counting positions are 
 
 ![capture_2085551_2](https://user-images.githubusercontent.com/39828754/47784877-4cee5f00-dd07-11e8-924a-79021b77ba05.png)
 
+You can refer to this video of the gesture before starting with the editing.
+- Link to the 'Great' gesture reference: https://youtu.be/CEMGcuzQzv4
+
 Let's start with the Handshape editor first and try to create the 'thumbs up' shape needed for the gesture.
 
 - To edit the handshape graphically, add the HandShape Editor module from the 'Tools' category and connect it to the  MPEG4 Animatable block.
