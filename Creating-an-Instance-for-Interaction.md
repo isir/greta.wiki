@@ -235,7 +235,7 @@ Now, open the GestureEditor window and start editing the gesture. To make the ch
 To add a new stroke, go to Gesture&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
 
 - The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
-(REPLACE CODE)
+
 Example:
 ```xml
 <gesture category="performative" id="Great_Ges_B">
