@@ -381,7 +381,7 @@ Now let us define the lexicon pair (Communicative act, multimodal behavior) in `
 ```xml
         <behaviorset name="performative-Greeting">
 		<signals>
-			<signal id="2" name="performative=Greet_Ges_R" modality="gesture"/>
+			<signal id="1" name="performative=Greet_Ges_R" modality="gesture"/>
 		</signals>
 	</behaviorset>
         
