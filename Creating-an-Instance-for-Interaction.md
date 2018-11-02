@@ -137,7 +137,7 @@ Here's the XML equivalent for the handshapes for counting three :
 You can create the other handshapes in the Handshape Editor window.
 
 Once you have created the handshapes, open the GestureEditor window to create the gestures for the same. 
-- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file.
+- The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file.
 
 For example, the XML code for the gesture for 'counting one' is as follows:
 
@@ -234,7 +234,7 @@ Now, open the GestureEditor window and start editing the gesture. To make the ch
 
 To add a new stroke, go to Gesture&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
 
-- The newly created gesture will be save in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
+- The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
 (REPLACE CODE)
 Example:
 ```xml
