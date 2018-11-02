@@ -419,7 +419,7 @@ Now let us define the lexicon pair (Communicative act, multimodal behavior) in `
 
 	<behaviorset name="performative-Compliment">
 		<signals>
-			<signal id="1" name="performative=Great" modality="gesture"/>
+			<signal id="1" name="performative=Great_Ges_B" modality="gesture"/>
 		</signals>
         </behaviorset>
 
