@@ -139,7 +139,7 @@ You can create the other handshapes in the Handshape Editor window.
 Once you have created the handshapes, open the GestureEditor window to create the gestures for the same. 
 - The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file.
 
-For example, the XML code for the gesture for 'counting one' is as follows:
+For example, the XML description for the gesture for the counting positions are as follows:
 
 ```xml
 <gesture category="performative" id="CountOne_POS_R">
