@@ -35,16 +35,10 @@
   - [[Torso]]
 
 # [[Projects]]
-
-[[MyPresentingAvatar]]
-
-[[ProjectMyPresentingAvatar]]
-
-[[ARIA VALUSPA]]
-
-[[Greta on smartphone project]]
-
-[[GretaUnity]]
+* [[My Presenting Avatar]]
+* [[ARIA VALUSPA]]
+* [[Greta on smartphone project]]
+* [[GretaUnity]]
 
 # Others
 [[Add Boundaries Automatically]]
