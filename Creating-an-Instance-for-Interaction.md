@@ -176,7 +176,7 @@ Here's the XML equivalent for the handshapes for counting are given below :
         <r_ring0 x="0.000" y="0.000" z="0.000"/>
     </HandShape>
 ```
-You can create the other handshapes in the Handshape Editor window.
+You can also try to create your own handshapes in the Handshape Editor window.
 
 Once you have created the handshapes, open the GestureEditor window to create the gestures for the same. 
 - The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file.
