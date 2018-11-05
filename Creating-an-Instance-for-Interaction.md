@@ -474,7 +474,7 @@ Now let us define the lexicon pair (Communicative act, multimodal behavior) in `
 
 Now that everything is defined, you can go send the newly created XML to GRETA and see the output.
 
-Here&#39;s the sample of how the final result: [https://www.youtube.com/watch?v=nLjXgHLidsM](https://www.youtube.com/watch?v=nLjXgHLidsM)
+Here&#39;s the sample of how the final result: [https://youtu.be/bz1hUtwBAFM](https://youtu.be/bz1hUtwBAFM)
 
 ## Misc
 
