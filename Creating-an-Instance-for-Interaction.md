@@ -110,8 +110,50 @@ After creating the handshapes, make sure you reload GRETA to make the changes ef
 
 ![capture_3916879_3](https://user-images.githubusercontent.com/39828754/47786215-5d083d80-dd0b-11e8-922e-f58de52b819b.png)
 
-Here's the XML equivalent for the handshapes for counting three :
+Here's the XML equivalent for the handshapes for counting are given below :
 ```xml
+  <HandShape id="count_one">
+        <r_index0 x="0.000" y="0.000" z="0.000"/>
+        <r_index2 x="0.000" y="0.000" z="0.000"/>
+        <r_index1 x="0.000" y="0.000" z="0.000"/>
+        <r_middle1 x="0.000" y="0.000" z="0.000"/>
+        <r_index3 x="0.000" y="0.000" z="0.000"/>
+        <r_middle0 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb3 x="-16.000" y="0.000" z="0.000"/>
+        <r_pinky3 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb2 x="-7.000" y="0.000" z="0.000"/>
+        <r_pinky2 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb1 x="-14.000" y="2.000" z="-2.000"/>
+        <r_pinky1 x="0.000" y="0.000" z="0.000"/>
+        <r_pinky0 x="0.000" y="0.000" z="0.000"/>
+        <r_middle2 x="0.000" y="0.000" z="0.000"/>
+        <r_ring3 x="0.000" y="0.000" z="0.000"/>
+        <r_middle3 x="0.000" y="0.000" z="0.000"/>
+        <r_ring2 x="0.000" y="0.000" z="0.000"/>
+        <r_ring1 x="0.000" y="0.000" z="0.000"/>
+        <r_ring0 x="0.000" y="0.000" z="0.000"/>
+    </HandShape>
+    <HandShape id="count_two">
+        <r_index0 x="0.000" y="0.000" z="0.000"/>
+        <r_index2 x="0.000" y="0.000" z="0.000"/>
+        <r_index1 x="0.000" y="0.000" z="0.000"/>
+        <r_middle1 x="0.000" y="0.000" z="0.000"/>
+        <r_index3 x="0.000" y="0.000" z="0.000"/>
+        <r_middle0 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb3 x="-16.000" y="0.000" z="0.000"/>
+        <r_pinky3 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb2 x="-7.000" y="0.000" z="0.000"/>
+        <r_pinky2 x="0.000" y="0.000" z="0.000"/>
+        <r_thumb1 x="-14.000" y="2.000" z="-2.000"/>
+        <r_pinky1 x="0.000" y="0.000" z="0.000"/>
+        <r_pinky0 x="0.000" y="0.000" z="0.000"/>
+        <r_middle2 x="0.000" y="0.000" z="0.000"/>
+        <r_ring3 x="0.000" y="0.000" z="0.000"/>
+        <r_middle3 x="0.000" y="0.000" z="0.000"/>
+        <r_ring2 x="0.000" y="0.000" z="0.000"/>
+        <r_ring1 x="0.000" y="0.000" z="0.000"/>
+        <r_ring0 x="0.000" y="0.000" z="0.000"/>
+   </HandShape>
   <HandShape id="count_three">
         <r_index0 x="0.000" y="0.000" z="0.000"/>
         <r_index2 x="0.000" y="0.000" z="0.000"/>
