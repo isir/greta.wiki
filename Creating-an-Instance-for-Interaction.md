@@ -478,10 +478,10 @@ Here&#39;s the sample of how the final result: [https://www.youtube.com/watch?v=
 
 ## Misc
 
-- To record a video: Go to capture controller: press &#39;video&#39;. It starts recording right away. You then need to run the FML file from FML File reader. Once the FML file is over, press Stop on the Capture Controller. An AVI file is saved in the main directory of the software.
+- To record a video: Use the CaptureController and VideoCaptureOutput modules to record the video of the player output. Connect the CaptureController to PlayerOgre and XuggleVideoCapture modules to start recording. Go to capture controller: press &#39;video&#39;. It starts recording right away. You then need to run the FML file from FML File reader. Once the FML file is over, press Stop on the Capture Controller. An AVI file is saved in the main directory of the software.
 - Do version the code. There is no undo function and most of the settings are saved in the project as text files. The easiest way to restore your project after you do something bad is by having it versioned in the first place, and then wiping out your destructive changes.
-- Sample videos of GRETA
 - After you edit an XML file manually (except the FML file), you have to restart GRETA. GRETA loads those XMLs while GRETA is being started. Therefore, your changes on the XML file(s) are not going to be detected by GRETA unless you restart GRETA. The FML files are the exception of this rule.
+- Sample videos of GRETA
 
 Front camera view : [https://www.youtube.com/watch?v=QFLlEhoD600](https://www.youtube.com/watch?v=QFLlEhoD600)
 
