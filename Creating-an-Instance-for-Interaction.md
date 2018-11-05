@@ -437,7 +437,7 @@ Now let us define the lexicon pair (Communicative act, multimodal behavior) in `
 	
 	<behaviorset name="performative-Asking">
 		<signals>
-			<signal id="1" name="performative=Ask_Ges_R" modality="gesture"/>
+			<signal id="1" name="performative=Ask_Ges_B" modality="gesture"/>
 		</signals>
 	</behaviorset>
 	
