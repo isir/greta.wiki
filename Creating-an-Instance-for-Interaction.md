@@ -483,6 +483,6 @@ Here&#39;s the sample of how the final result: [https://youtu.be/bz1hUtwBAFM](ht
 - After you edit an XML file manually (except the FML file), you have to restart GRETA. GRETA loads those XMLs while GRETA is being started. Therefore, your changes on the XML file(s) are not going to be detected by GRETA unless you restart GRETA. The FML files are the exception of this rule.
 - Sample videos of GRETA
 
-Front camera view : [https://www.youtube.com/watch?v=QFLlEhoD600](https://www.youtube.com/watch?v=QFLlEhoD600)
+Front camera view : [https://youtu.be/4cljFqpnrBI](https://youtu.be/4cljFqpnrBI)
 
 Side camera view : [https://www.youtube.com/watch?v=svzUD1aHVf4](https://www.youtube.com/watch?v=svzUD1aHVf4)
