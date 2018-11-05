@@ -110,7 +110,7 @@ After creating the handshapes, make sure you reload GRETA to make the changes ef
 
 ![capture_3916879_3](https://user-images.githubusercontent.com/39828754/47786215-5d083d80-dd0b-11e8-922e-f58de52b819b.png)
 
-Here's the XML equivalent for the handshapes for counting are given below :
+Here's the XML equivalent for the handshapes for counting :
 ```xml
   <HandShape id="count_one">
         <r_index0 x="0.000" y="0.000" z="0.000"/>
