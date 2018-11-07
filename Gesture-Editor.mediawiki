@@ -20,7 +20,7 @@ the gesture space using symbolic representations in 3 dimensions by McNeill sect
 We define the expressivity as the manner of executing the gestures<br>
 We have modulated the quality of body movements by a set of expressivity parameters<br>
 We group these parameters into 3 sets:
-*'''Gesture Volume''' controls the spatial variation of gestures;[[BR]]
+*'''Gesture Volume''' controls the spatial variation of gestures;
 *'''spatial parameter''' controls the variation of McNeill's sectors
 *'''openness parameter''' changes the gesture form (elbow space) in IK
 
