@@ -62,6 +62,8 @@ The MPEG-4 module is the skeleton of the agent. Once the BAP or FAP keyframes ar
 
 The Environment module is used to add characters and objects into a scene. This module creates a tree of the scene, where characters and objects are leaves. Each leaf contains 3 nodes for direction, rotation and scale. Because this tree is compatible with computer graphics standards, this environment can be used in different graphic engines like Ogre3D or Unity3D. 
 
+## Editors
+
 In the Greta System there are also modules that allow to edit gesture, libraries or the environment, like: 
 * Gesture Editor: it allows to create the own proper gesture choosing: 
   - Arm position: defines the gestures arm position by symbolic value gestures (see MecNeill sectors) 
