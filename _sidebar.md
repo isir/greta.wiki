@@ -19,6 +19,8 @@
 * [[Basic Configuration]]
   - [[BehaviorRealizer]]
   - [[Environment]]
+    - [[Add Object in the Environment]]
+    - [[Environment Editor]]
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
   - [[Add Boundaries Automatically]]
