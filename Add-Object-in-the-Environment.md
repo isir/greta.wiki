@@ -2,8 +2,8 @@
 
 # Content
 - [How to create a flat object](#heading-1)
-- [Pre requirements](#heading-2)
-- [How add the object in Greta Environment](#heading-2)
+  - [Pre requirements](#heading-2)
+  - [How add the object in Greta Environment](#heading-2)
 - [Blender2Ogre plugin](#heading-1)
 
 # How to create a flat object
