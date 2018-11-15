@@ -31,7 +31,7 @@ You only need to run Modular and open the configuration file located at: ''<VIB 
 == Run the Demo == 
 In order to run the demo you need to follow, in this exact order, the following steps:
 
-# Run OpenMaryTTS: ''<YOUR OPENMARYTTS FOLDER>\MARYTTS431\bin\maryserver.bat'' (if it is the first time you used Open MaryTTS look the wiki page [[GretaUnity#Installing the speech syntetizer|Installing the speech syntetizer]])
+# Run OpenMaryTTS: ''<YOUR OPENMARYTTS FOLDER>\MARYTTS431\bin\maryserver.bat'' (if it is the first time you used Open MaryTTS look the wiki page [[Installing the speech syntetizer|Installing the speech syntetizer]])
 # Lunch Modular (with the given configuration for Unity)
 # Open and Play, in Unity3D. 
 ## You can '''Gadd the character in the unity scene''' drugging and dropping the character in the folder Asset/Prefabs/Character. 
