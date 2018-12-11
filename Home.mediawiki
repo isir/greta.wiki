@@ -15,3 +15,17 @@ Greta is used in various European projects: [http://aria-agent.eu ARIA-VALUSPA],
 == System demonstrator ==
 
 You can find the [http://www.tsi.enst.fr/~pelachau/Greta/files/form.php installer] of the public version of Greta System ([http://www.mindmakers.org/projects/Psyclone/ Psyclone] version), the [http://sourceforge.net/projects/semaine/ installer] of the [http://activemq.apache.org/ ActiveMQ] version for the SEMAINE project and some demo [http://www.tsi.enst.fr/~pelachau/Greta/clips/public/ videos].
+
+
+== Content of the wiki pages ==
+The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see in the sidebar at right the wiki is divided in 4 areas:
+* '''''Getting started with GRETA''''': here you will find tutorials about how install the platform and getting start with it. It will give you a guide in the installation's steps and also examples to how use the platform, generate gestures, facial expressions, hand shapes and instances for interacion;
+* '''''Overview''''': in this section you will have more details about the main modules of the platform, what are thier functionalities and how to use them; 
+* '''''Projects''''': to have an idea of which project Greta is involved in;
+* '''''Others''''': you will find information about others modules
+
+Note that the '''''code''''' in the github is divided in '''''3 brahces''''':
+* '''''master''''': contained the main platform;
+* '''''gaze''''': contained the main platform + the gaze model(not the last version);
+* '''''multi-character''''': contained the multi-agent model and the gaze model;
+Therefore, I suggest to use the '''''multi-character''''' branch because is the most recent version. You can find also a video about how create a basic configuration.   
