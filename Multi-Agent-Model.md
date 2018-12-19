@@ -11,6 +11,6 @@ Earlier, there was an assumption that allowed only one character at a time. Henc
   <img src="https://user-images.githubusercontent.com/39828750/47909892-7b984100-de91-11e8-99c8-a0991726973f.png">
 </p>
 
-To have an idea to how the new CharacterManager reference works, below there is a link for a video that shows you how to create a basic configuration for a single agent in the environment: https://youtu.be/rzt1319n2Ms .
+To have an idea to how the new CharacterManager reference works, below there is a link for a video that shows you how to create a basic configuration for a single agent in the environment: https://youtu.be/IOpM-TeYp8o .
 
 To have more that one agent, you should recreate a CharacterManager module with all its children and connect the new MPEG4 module to the same environment of previous one. 
