@@ -11,4 +11,4 @@ In figure below a basic configuration containing the main modules is shown. This
 </p>
 
 To **create the basic configuration** for the **master branch** you will have to add all the module you see in the picture above and connect them. But if you use the **multi-character branch** code, the creation of a basic configuration with an agent in the environment, will be just a little bit different. 
-You can find an example of basic configuration's creation in this video: https://youtu.be/rzt1319n2Ms .
+You can find an example of basic configuration's creation in this video: https://youtu.be/IOpM-TeYp8o .
