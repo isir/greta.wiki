@@ -12,7 +12,7 @@
 We can explain the role of each module by following the workflow that FML and BML files take to be processed and to be translated into real verbal and non-verbal behaviours. The workflow can start from a very high level, like the FML file, or from lower level, BML file. The FML represents what an agent wants to achieve: its intentions, goals and plans. The BML language allows us to specify the signals that can be expressed through the agent communication modalities (head, torso, face, gaze, body, legs, gesture, speech, lips).
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/39828750/50734884-343a7380-11a6-11e9-8824-6397082687ce.png">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/50734884-343a7380-11a6-11e9-8824-6397082687ce.png">
 </p>
 
 ## FML File Reader 
@@ -31,6 +31,13 @@ Once the module receives the list of intentions, they are temporized and sorted 
   <img src="https://user-images.githubusercontent.com/39828750/47792661-c8a6d680-dd1c-11e8-863e-ff6be54a3829.png">
 </p>
 
+The BehaviorPlanner module allows to update the Agent lexicon without restarting the platform. Once selected the BehaviorPlanner module, a window will appear containing a button to update the character lexicon. 
+
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/50734993-c98a3780-11a7-11e9-9c91-76cf8c794098.png">
+</p>
+
+
 ## Behavior Realizer 
 
 This module receives the list of signals sent by the BehaviorPlanner or the “BMLFileReader” module as input.
@@ -46,9 +53,21 @@ Once received the signals’ list, the BehaviorRealizer follows some steps to tr
 
 The Behavior Realizer solves eventual conflicts between the signals that are scheduled to happen on the same modality at the same time. It uses repository files of predefined facial expressions, gestures, torso movements and so on. 
 
+The BehaviorRealizer module allows to update the Agent libraries without restarting the platform. Once selected the BehaviorRealizer module, a window will appear containing buttons to update the face, gestures, head and torso libraries. 
+
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/50735083-29351280-11a9-11e9-853e-2bea27ada2cc.png">
+</p>
+
 ## Keyframe Performers 
 
 The keyframes’ list contains different kind of keyframe: AUKeyframe (for face expression and gaze), BodyKeyframe (for Head, Torso, Shoulder and Arms gestures), SpeechKeyframe. There are sent to the correspondent Keyframe performer (i.e. BodyAnimationPerformer, FaceKeyframePerformer, LipModel, AudioPerformer). Each keyframe is translated as FAP ( Face Animation Parameter) or BAP (Body Animation Parameter) keyframe or audio and then sent to the MPEG-4 module.
+
+The SimpleAUKeyframePerformer module allows to update the AUlibraries without restarting the platform. Once selected the module, a window will appear containing a button to update the character AU library.
+
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/50735101-5f729200-11a9-11e9-8573-4bc177a17fc0.png">
+</p>
 
 ## MPEG-4
 
