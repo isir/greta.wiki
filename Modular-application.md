@@ -10,5 +10,12 @@ In figure below a basic configuration containing the main modules is shown. This
   <img width="460" height="300" src="https://user-images.githubusercontent.com/39828750/50734738-e7ee3400-11a3-11e9-97c2-f9e217a8327e.png">
 </p>
 
-To **create the basic configuration** for the **master branch** you will have to add all the module you see in the picture above and connect them. But if you use the **multiCharacters branch** code, the creation of a basic configuration with an agent in the environment, will be just a little bit different. 
+To **create the basic configuration** you will have to add all the modules you see in the picture above and connect them. 
+
+In the multiCharacters branch it is important know that the **first** module to **add** is the **Environment**. It is the parent node for all the modules necessary to create one or more characters. 
+
+The **second module to add** is the **CharacterManager**. Whitout this the agent cannot be created. Once added this two modules all the others can be inserted. 
+
+Don't worry if you don't know which order follow to add the modules; you will find a video below that show you how create the basic configuration and also a message box will appear when a module is added in the wrong way.   
+
 You can find an example of **basic configuration's creation** in this **video**: https://www.youtube.com/watch?v=IOpM-TeYp8o&t=3s .
