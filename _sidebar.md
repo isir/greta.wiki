@@ -33,6 +33,7 @@
   - [[Head]]
   - [[Shoulders]]
   - [[Torso]]
+  - [[Noise]]
 
 * [[Multi Agent Model]]
 
