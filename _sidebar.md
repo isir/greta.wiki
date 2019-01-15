@@ -21,6 +21,8 @@
   - [[Environment]]
     - [[Add Object in the Environment]]
     - [[Environment Editor]]
+  - [[OGRE]]
+    - [[Video Capture]]
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
   - [[Add Boundaries Automatically]]
