@@ -27,5 +27,7 @@ If you try to run one of the already existent configuration and the system crush
 - check that the path you changed in the Plugins\_OpenGL.cfg file is correct;
 - check you have installed Visual C++ Redistributable for Visual Studio version you have on your computer.
 
-Once you did these you can try to run again the Modular.jar and open one of the configuration. If the platform still crush you can open the file .\bin\Player\Lib\External\Win64\Plugins_OpenGL.cfg and comment the line where you have “Plugin=Plugin_CgProgramManager” (to comment the line you just have to put # at the beginning of the row).
+Once you did these you can try to run again the Modular.jar and open one of the configuration. 
+
+If the platform still crush you can open the file .\bin\Player\Lib\External\Win64\Plugins_OpenGL.cfg and comment the line where you have “Plugin=Plugin_CgProgramManager” (to comment the line you just have to put # at the beginning of the row).
  
