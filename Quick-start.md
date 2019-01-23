@@ -34,6 +34,8 @@ Greta is composed of several Java projects, you need to open them in your favori
   <img alt="drawing" width="1000" src="https://user-images.githubusercontent.com/39828750/51599234-674b6980-1eff-11e9-8f32-7c1906e3c83c.png">
 </p>
 
+In **Modular Application** you will find also a tutorial on how to create a basic configuration (the video will show you all the steps).
+
 # Problem can face during platform installation and solutions
 
 If you try to run one of the already existent configuration and the system crush, usually the problem is the Ogre3D. To solve the problem you should:
