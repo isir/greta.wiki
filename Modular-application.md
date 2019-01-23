@@ -19,3 +19,5 @@ The **second module to add** is the **CharacterManager**. Whitout this the agent
 Don't worry if you don't know which order follow to add the modules; you will find a video below that show you how create the basic configuration and also a message box will appear when a module is added in the wrong way.   
 
 You can find an example of **basic configuration's creation** in this **video**: https://www.youtube.com/watch?v=IOpM-TeYp8o&t=3s .
+
+If you want to know how each module in the basic configuration works and what are their functionalities you can read the **Basic Configuration** page. You can also find additional infos about some of these modules in the correspondent pages you find in the sidebar menu.  
