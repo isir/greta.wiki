@@ -7,7 +7,7 @@ Greta depends on external software for Speech Synthesis, Cereproc or OpenMary, a
 
 # How to start
 
-- Navigate to [https://github.com/gretaproject/greta](https://github.com/gretaproject/greta) and clone the repository to retrieve all files from the GRETA project. In the repository you there are 3 branches: master, gaze and multiCharacters. **I suggest to use the multiCharacters code**. This is the the most up-to-date code and contains all the recent developed models, multi-agent and the gaze models.  
+Navigate to [https://github.com/gretaproject/greta](https://github.com/gretaproject/greta) and clone the repository to retrieve all files from the GRETA project. In the repository you there are 3 branches: master, gaze and multiCharacters. **I suggest to use the multiCharacters code**. This is the the most up-to-date code and contains all the recent developed models, multi-agent and the gaze models.  
 
 In the image below, at the left of the page you can find the button **Branch master**. Clicking on it you can choose the branch you want to download or just look into. Once selected the branch, to download the code, at the right you can see a green button **Clone or download**. Via the green button you can choose to **Open in Desktop** or **Download ZIP**
 
