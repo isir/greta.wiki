@@ -11,7 +11,9 @@ Greta depends on external software for Speech Synthesis, Cereproc or OpenMary, a
 
 In the image below, at the left of the page you can find the button **Branch master**. Clicking on it you can choose the branch you want to download or just look into. Once selected the branch, to download the code, at the right you can see a green button **Clone or download**. Via the green button you can choose to **Open in Desktop** or **Download ZIP**
 
-![image](https://user-images.githubusercontent.com/39828750/51596950-5f3cfb00-1efa-11e9-87ca-c2fd4016ae9b.png)
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/51596950-5f3cfb00-1efa-11e9-87ca-c2fd4016ae9b.png">
+</p>
 
 Greta is composed of several Java projects, you need to open them in your favorite Java IDE and to build them.
 - Open the downloaded file and go to the folder ``\bin\Player\Lib\External\{your platform}``.
@@ -22,11 +24,16 @@ Greta is composed of several Java projects, you need to open them in your favori
 - Run the modular.jar from the ``greta-multiCharacters/bin`` to launch GRETA virtual agent.
 - This action would launch the start window
 
-![image](https://user-images.githubusercontent.com/39828750/51597588-e179ef00-1efb-11e9-9c8b-81031651c957.png)
+<p align="center">
+  <img alt="drawing" width="350" src="https://user-images.githubusercontent.com/39828750/51597588-e179ef00-1efb-11e9-9c8b-81031651c957.png">
+</p>
 
 - Then go to **File**, **Open** and choose one of the .xml configuration file to open it;
 
-![image](https://user-images.githubusercontent.com/39828754/47734359-7a38ff80-dc6a-11e8-93e6-14f0a33688f4.png)
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828754/47734359-7a38ff80-dc6a-11e8-93e6-14f0a33688f4.png">
+</p>
+![image]()
 
 # Problem can face during platform installation and solutions
 
