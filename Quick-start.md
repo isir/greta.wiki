@@ -25,15 +25,14 @@ Greta is composed of several Java projects, you need to open them in your favori
 - This action would launch the start window
 
 <p align="center">
-  <img alt="drawing" width="350" src="https://user-images.githubusercontent.com/39828750/51597588-e179ef00-1efb-11e9-9c8b-81031651c957.png">
+  <img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/51598717-68c86200-1efe-11e9-82aa-2bd3b30512fd.png">
 </p>
 
 - Then go to **File**, **Open** and choose one of the .xml configuration file to open it;
 
 <p align="center">
-  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828754/47734359-7a38ff80-dc6a-11e8-93e6-14f0a33688f4.png">
+  <img alt="drawing" width="1000" src="https://user-images.githubusercontent.com/39828750/51599234-674b6980-1eff-11e9-8f32-7c1906e3c83c.png">
 </p>
-![image]()
 
 # Problem can face during platform installation and solutions
 
