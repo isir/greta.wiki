@@ -1,5 +1,12 @@
+- [Prerequisite](#heading-1)
 - [How to start](#heading-1)
 - [Problem can face during platform installation and solutions](#heading-1)
+
+# Prerequisite
+- java SE 1.8 and Netbeans 8.2 --> https://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-3413139-esa.html
+- Visual C++ Redistributable for Visual Studio 2013(if doesn't work try with 2015):
+ https://www.microsoft.com/it-it/download/details.aspx?id=40784.
+- Speech synthesizer (see page **Installing the speech synthesizer**)
 
 Greta is a Java modular software designed to run on Java 1.8 only and mainly on Windows, it is not ready for Java 1.9 yet. All parts of Greta/VIB are licensed under the GNU GPL v3.
 
@@ -41,7 +48,8 @@ In **Modular Application** page you will find also a tutorial on how to create a
 If you try to run one of the already existent configuration and the system crush, usually the problem is the Ogre3D. To solve the problem you should:
 
 - check that the path you changed in the Plugins\_OpenGL.cfg file is correct;
-- check you have installed Visual C++ Redistributable for Visual Studio version you have on your computer.
+- check you have installed Visual C++ Redistributable for Visual Studio 2013(if doesn't work try with 2015):
+ https://www.microsoft.com/it-it/download/details.aspx?id=40784 .
 
 Once you did these you can try to run again the Modular.jar and open one of the configuration. 
 
