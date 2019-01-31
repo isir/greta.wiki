@@ -19,11 +19,14 @@ The Baseline below instead refers to an agent which is less active. This can be 
 
 ## How to change Baseline in Greta
 
-The Baseline files are stored in the folder .\bin\BehaviorPlanner\Baseline. 
-Below an example of a basic baseline:
+The Baseline .xml files are stored in the folder .\bin\BehaviorPlanner\Baseline. 
+Below an example of a generic baseline:
+
 <p align="center">
   <img alt="drawing" width="800" src="https://user-images.githubusercontent.com/39828750/52052667-65b11f80-2557-11e9-9e9e-ef8c0b2744ac.png">
 </p>
 
+In the Baseline the expressivity parameters are specified for each type of non-verbal behavior.
 
 The Baseline used for each character is specified in the character .ini file (in the folder .\bin\Common\Data\characters). In these file there is an attribute BASELINE that has like value the path of the file take as baseline. So you can change the value of this attribute with the path of the baseline that you want to use. 
+If you change the value of this attribute while the platform is running, to see the modification you should stop the platform and restart. 
