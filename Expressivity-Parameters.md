@@ -1,6 +1,6 @@
-People vary a lot in nonverbal communication, depending on their personality, environmental situation, social rules, etc. For example, people with an extroverted personality smile and look more; or a person may gesture a lot while talking due for example to their nationality and/or their actual emotional state and/or any another kind of inﬂuence. Argyle [1] and Gallaher [43] state that there is a kind of underlying tendency which is constantly present in each person’s behavior. People that tend to look more and perform a lot of gestures will continue to do so in most situations. 
+People vary a lot in nonverbal communication, depending on their personality, environmental situation, social rules, etc. For example, people with an extroverted personality smile and look more; or a person may gesture a lot while talking due for example to their nationality and/or their actual emotional state and/or any another kind of inﬂuence. Argyle [1] and Gallaher [2] state that there is a kind of underlying tendency which is constantly present in each person’s behavior. People that tend to look more and perform a lot of gestures will continue to do so in most situations. 
 
-Hartmann et al. [2] have deﬁned the **expressivity of behavior over 6 dimensions**:
+Hartmann et al. [3] have deﬁned the **expressivity of behavior over 6 dimensions**:
 
 * **Overall Activity - OAC**: _amount of activity (e.g., passive/static versus animated/engaged)_. This parameter inﬂuences the number of single behaviors occurring during the communication. For example, as this parameter increases, the number of head movements, facial expressions, gestures and so on, increases. Its value is a ﬂoating point number ranging from 0 to 1 where a value of zero corresponds to no activity, and a value of one corresponds to maximum activity.
 
@@ -20,4 +20,7 @@ In the Greta platform this expressivity parameters are used to both define the a
 
 # References
 [1] M. Argyle. _Bodily Communication_. Methuen & Co., London, 2nd edition, 1988.
-[2] B. Hartmann, M. Mancini, S. Buisine, and C. Pelachaud. _Design and evaluation of expressive gesture synthesis for embodied conversational agents_. In Third International Joint Conference on Autonomous Agents & Multi-Agent Systems, Utretch, July 2005.
+
+[2] P. E. Gallaher. _Individual diﬀerences in nonverbal behavior: Dimensions of style_. Journal of Personality and Social Psychology, 63(1):133–145, 1992.
+
+[3] B. Hartmann, M. Mancini, S. Buisine, and C. Pelachaud. _Design and evaluation of expressive gesture synthesis for embodied conversational agents_. In Third International Joint Conference on Autonomous Agents & Multi-Agent Systems, Utretch, July 2005.
