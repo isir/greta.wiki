@@ -30,15 +30,16 @@
 * [[Signal]]
   - [[Gesture]]
     - [[Gesture Editor]]
-    - [[Expressivity Parameters]]
-      - [[Baseline]]
-      - [[DynamicLine]]
   - [[FaceLibraryViewer]]
   - [[Gaze]]
   - [[Head]]
   - [[Shoulders]]
   - [[Torso]]
   - [[Noise]]
+
+* [[Expressivity Parameters]]
+   - [[Baseline]]
+   - [[Dynamicline]]
 
 * [[Multi Agent Model]]
 
