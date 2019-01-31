@@ -1,4 +1,4 @@
-## Content=
+## Content
 - [Dynamicline](#heading-2)
 - [How to use the Dynamicline in Greta](#heading-2)
 - [References](#heading-2)
