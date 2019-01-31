@@ -31,6 +31,8 @@
   - [[Gesture]]
     - [[Gesture Editor]]
     - [[Expressivity Parameters]]
+      - Baseline
+      - DynamicLine
   - [[FaceLibraryViewer]]
   - [[Gaze]]
   - [[Head]]
