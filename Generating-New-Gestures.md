@@ -56,4 +56,4 @@ Examples :
 - Hand Shape defines the hand shape key frame which is already defined in library.
 - Hand Orientation defines the hand orientation by using different combination of directions.
 - Curve Trajectory defines the trajectory for arm gesture by adding new key frames on the path.
-- Expressive parameter defines the expressivity that can influence the variation of a whole gesture.
+- Expressivity parameters defines the expressivity that can influence the variation of a whole gesture. They are better explained in the page **Expressivity Parameters** 
