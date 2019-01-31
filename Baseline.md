@@ -1,3 +1,7 @@
+## Content
+- [Baseline](#heading-2)
+- [How to change Baseline in Greta](#heading-2)
+
 The Baseline of an agent is deﬁned as a set of ﬁxed parameters (**Expressivity Parameters**) that represent the agent’s general, underlying behavior tendencies. It is a static global parameter. 
 
 A Baseline (or Dynamicline) is a list of modalities. A modality is composed of a preference value and a list of expressivity parameters.
@@ -28,5 +32,5 @@ Below an example of a generic baseline:
 
 In the Baseline the expressivity parameters are specified for each type of non-verbal behavior.
 
-The Baseline used for each character is specified in the character .ini file (in the folder .\bin\Common\Data\characters). In these file there is an attribute BASELINE that has like value the path of the file take as baseline. So you can change the value of this attribute with the path of the baseline that you want to use. 
-If you change the value of this attribute while the platform is running, to see the modification you should stop the platform and restart. 
+The Baseline used for each character is specified in the character .ini file (in the folder .\bin\Common\Data\characters). In these files there is an attribute BASELINE that has the path of the file took as baseline. You can change the value of this attribute with the path of the baseline file that you want to use. 
+If you change the value of this attribute when the platform is running, to see the modification you should stop and restart the platform. 
