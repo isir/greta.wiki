@@ -30,6 +30,7 @@
 * [[Signal]]
   - [[Gesture]]
     - [[Gesture Editor]]
+    - [[Expressivity Parameters]]
   - [[FaceLibraryViewer]]
   - [[Gaze]]
   - [[Head]]
