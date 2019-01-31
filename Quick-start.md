@@ -30,7 +30,8 @@ In the image below, at the left of the page you can find the button **Branch mas
 ``PluginFolder=C:\greta-multiCharacters\bin\Player\Lib\External\Win64\DLL``
 
 Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
-In order to build the projects, open Netbeans and select File --> Project Groups... --> New Group... -->Folder of Project --> Browse... to find and open the folder just downloaded from Github --> Create a Group
+In order to build the projects, open Netbeans and select File --> Project Groups... --> New Group... -->Folder of Project --> Browse... to find and open the folder just downloaded from Github --> Create a Group.
+
 Once open all the projects, select all of them except for the Modular once and with the right button of the mouse select Build
 
 <p align="center">
@@ -53,7 +54,7 @@ This action would launch the start window
 
 In **Modular Application** page you will find also a tutorial on how to create a basic configuration (the video will show you all the steps).
 
-# Problem can face during platform installation and solutions
+# Problem could face during platform installation and related solutions
 
 If you try to run one of the already existent configuration and the system crush, usually the problem is the Ogre3D. To solve the problem you should:
 
