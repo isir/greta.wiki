@@ -1,3 +1,10 @@
+Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
+In this page we propose two different ways to build the java projects:
+- via Netbeans
+- via build script
+
+The easiest solution for the general user can be via script, but if you are using the platform and you want to develop other modules I suggest to use Netbeans. 
+
 - [Build via Netbeans](#heading-1)
 - [Build via script](#heading-1)
   - [ANT Installation and Setup (in Windows)](#heading-2)
@@ -13,11 +20,6 @@
     - [Directory of Class Files](#heading-3)
     - [Hygiene](#heading-3)
 - [Not So Basic](#heading-1)
-
-Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
-In this page we propose two different way yo build the java projects:
-- via Netbeans
-- via build script
 
 # Build via Netbeans
 In order to build the projects, open Netbeans and select File --> Project Groups... --> New Group... -->Folder of Project --> Browse... to find and open the folder just downloaded from Github --> Create a Group.
