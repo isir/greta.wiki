@@ -25,7 +25,7 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 * '''''Others''''': you will find information about others modules
 
 Note that the '''''code''''' in the github is divided in '''''3 brahces''''':
-* '''''master''''': containes the main platform;
+* '''''master''''': is the main version that contain all the latest modifications (Download this);
 * '''''gaze''''': containes the main platform + the gaze model(not the lastest version);
-* '''''multi-character''''': containes the multi-agent model and the gaze model;
-Therefore, I suggest to use the '''''multi-character''''' branch because is the most recent version. You can find also a video about how create a basic configuration.   
+* '''''multi-character''''': containes the multi-agent model and the latest version of gaze model;
+   
