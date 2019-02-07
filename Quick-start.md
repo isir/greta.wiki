@@ -14,7 +14,7 @@ Greta depends on external software for Speech Synthesis, Cereproc or OpenMary, a
 
 # How to start
 
-Navigate to [https://github.com/gretaproject/greta](https://github.com/gretaproject/greta) and clone the repository to retrieve all files from the GRETA project. In the repository you there are 3 branches: master, gaze and multiCharacters. **I suggest to use the multiCharacters code**. This is the the most up-to-date code and contains all the recent developed models, multi-agent and the gaze models.  
+Navigate to [https://github.com/gretaproject/greta](https://github.com/gretaproject/greta) and clone the repository to retrieve all files from the GRETA project. In the repository you there are 3 branches: master, gaze and multiCharacters. **I suggest to use the master code**. This is the the most up-to-date code and contains all the recent developed models, multi-agent and the gaze models.  
 
 In the image below, at the left of the page you can find the button **Branch master**. Clicking on it you can choose the branch you want to download or just look into. Once selected the branch, to download the code, at the right you can see a green button **Clone or download**. Via the green button you can choose to **Open in Desktop** or **Download ZIP**
 
@@ -25,12 +25,12 @@ In the image below, at the left of the page you can find the button **Branch mas
 - Open the downloaded file and go to the folder ``\bin\Player\Lib\External\{your platform}``.
 - You need to edit the plugins configuration files Plugins\_DX9.cfg and Plugins\_OpenGL.cfg. Change the PluginFolder variable so it uses the absolute path (starting from ``C:/...``) instead of the relative path, as in the following example.
 
-``PluginFolder=C:\greta-multiCharacters\bin\Player\Lib\External\Win64\DLL``
+``PluginFolder=C:\greta-master\bin\Player\Lib\External\Win64\DLL``
 
 Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
 To know how to build them, you can look into the page **Build the java projects**.
 
-Once built you can run the modular.jar from the ``greta-multiCharacters/bin`` to launch GRETA virtual agent.
+Once built you can run the modular.jar from the ``greta-master/bin`` to launch GRETA virtual agent.
 This action would launch the start window
 
 <p align="center">
