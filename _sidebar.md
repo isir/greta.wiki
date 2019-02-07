@@ -3,6 +3,7 @@
 # Getting started with GRETA
 [[Quick start]]
 
+* [[Build the java projects]]
 * [[Installing the speech synthesizer]]
 * [[Quick demo]]
 * [[Generating New Facial expressions]]
