@@ -1,3 +1,39 @@
+- [Build via Netbeans](#heading-1)
+- [Build via script](#heading-1)
+  - [ANT Installation and Setup (in Windows)](#heading-2)
+  - [Running the ANT Build Scripts](#heading-2)
+  - [Basic](#heading-2)
+  - [Conventions](#heading-2)
+    - [JAR Output Name](#heading-3)
+    - [JAR Output Directory](#heading-3)
+    - [Java Version](#heading-3)
+    - [Source Directory Name](#heading-3)
+    - [Build Script File Name](#heading-3)
+    - [Default Build Task](#heading-3)
+    - [Directory of Class Files](#heading-3)
+    - [Hygiene](#heading-3)
+- [Not So Basic](#heading-1)
+
+Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
+In this page we propose two different way yo build the java projects:
+- via Netbeans
+- via build script
+
+# Build via Netbeans
+In order to build the projects, open Netbeans and select File --> Project Groups... --> New Group... -->Folder of Project --> Browse... to find and open the folder just downloaded from Github --> Create a Group.
+
+Once open all the projects, select all of them except for the Modular once and with the right button of the mouse select Build
+
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/52046882-1fa08f80-2548-11e9-96ec-f9b676778f57.png">
+</p>
+
+Done that, you can select **Modular** project and in the same way **Clean and Build** it.
+
+Now you are ready to run the Modular application.
+
+# Build via script
+
 ## ANT Installation and Setup (in Windows)
 
 You can download ANT from [https://ant.apache.org/](https://ant.apache.org/). Download the binary distribution, unzip it, and move it to a directory of your choice. After that, set these environment variables:
