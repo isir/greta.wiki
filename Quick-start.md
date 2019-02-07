@@ -22,24 +22,15 @@ In the image below, at the left of the page you can find the button **Branch mas
   <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/51596950-5f3cfb00-1efa-11e9-87ca-c2fd4016ae9b.png">
 </p>
 
-
-
 - Open the downloaded file and go to the folder ``\bin\Player\Lib\External\{your platform}``.
 - You need to edit the plugins configuration files Plugins\_DX9.cfg and Plugins\_OpenGL.cfg. Change the PluginFolder variable so it uses the absolute path (starting from ``C:/...``) instead of the relative path, as in the following example.
 
 ``PluginFolder=C:\greta-multiCharacters\bin\Player\Lib\External\Win64\DLL``
 
 Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
-In order to build the projects, open Netbeans and select File --> Project Groups... --> New Group... -->Folder of Project --> Browse... to find and open the folder just downloaded from Github --> Create a Group.
+To know how to build them, you can look into the page **Build the java projects**.
 
-Once open all the projects, select all of them except for the Modular once and with the right button of the mouse select Build
-
-<p align="center">
-  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/52046882-1fa08f80-2548-11e9-96ec-f9b676778f57.png">
-</p>
-
-Done that, you can select **Modular** project and in the same way **Clean and Build** it.
-Now you can run the modular.jar from the ``greta-multiCharacters/bin`` to launch GRETA virtual agent.
+Once built you can run the modular.jar from the ``greta-multiCharacters/bin`` to launch GRETA virtual agent.
 This action would launch the start window
 
 <p align="center">
