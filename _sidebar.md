@@ -27,7 +27,6 @@
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
   - [[Add Boundaries Automatically]]
-  - [[Back Channels]]
 
 * [[Signal]]
   - [[Gesture]]
@@ -38,6 +37,8 @@
   - [[Shoulders]]
   - [[Torso]]
   - [[Noise]]
+
+* [[Back Channels]]
 
 * [[Expressivity Parameters]]
    - [[Baseline]]
