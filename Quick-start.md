@@ -6,7 +6,7 @@
 - java SE 1.8 and Netbeans 8.2 --> https://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-3413139-esa.html
 - Visual C++ Redistributable for Visual Studio 2013(if doesn't work try with 2015):
  https://www.microsoft.com/it-it/download/details.aspx?id=40784.
-- Speech synthesizer (see page **Installing the speech synthesizer**)
+- Speech synthesizer (see page [Installing the speech synthesizer](https://github.com/gretaproject/greta/wiki/Installing-the-speech-synthesizer))
 
 Greta is a Java modular software designed to run on Java 1.8 only and mainly on Windows, it is not ready for Java 1.9 yet. All parts of Greta/VIB are licensed under the GNU GPL v3.
 
@@ -28,7 +28,7 @@ In the image below, at the left of the page you can find the button **Branch mas
 ``PluginFolder=C:\greta-master\bin\Player\Lib\External\Win64\DLL``
 
 Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
-To know how to build them, you can look into the page **Build the java projects**.
+To know how to build them, you can look into the page [Build the java projects](https://github.com/gretaproject/greta/wiki/Build-the-java-projects).
 
 Once built you can run the modular.jar from the ``greta-master/bin`` to launch GRETA virtual agent.
 This action would launch the start window
@@ -43,7 +43,7 @@ This action would launch the start window
   <img alt="drawing" width="1000" src="https://user-images.githubusercontent.com/39828750/51599234-674b6980-1eff-11e9-8f32-7c1906e3c83c.png">
 </p>
 
-In **Modular Application** page you will find also a tutorial on how to create a basic configuration (the video will show you all the steps).
+In [Modular Application](https://github.com/gretaproject/greta/wiki/Modular-application) page you will find also a tutorial on how to create a basic configuration (the video will show you all the steps).
 
 # Problem could face during platform installation and related solutions
 
