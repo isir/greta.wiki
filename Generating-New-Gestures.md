@@ -57,7 +57,7 @@ The category represents the type of gesture.  It should be a single word, all lo
   - Pan: right click on Greta and drag
   - Zoom: alt +  right click and drag
 
-**Add a first keyframe**(or phase)
+**Add a first keyframe** (or phase)
 
 Once you create your gesture, click a check box to **enable the right and/or left arm**.  You will have three options:
 - Uniform: This allows you to specify hand coordinates in Cartesian space, relative to the center of mass. (Use this for the exercise.)
@@ -85,7 +85,7 @@ If you want a two handed gesture, go ahead and add in the other arm by checking 
 
 ![image](https://user-images.githubusercontent.com/39828754/47734550-cc7a2080-dc6a-11e8-9109-827cc4164e07.png)
 
-**Add a second keyframe***
+**Add a second keyframe**
 
 Gesture -> Add Keyframe
  - This will create a second keyframe and has the nice feature of setting the values for this to be the same as the first, so you only need to adjust the values you want to vary. You will see “Stroke Start” and Stroke End” tabs.  Pick the one you want to change and adjust the values as above.
