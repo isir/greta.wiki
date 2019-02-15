@@ -33,6 +33,7 @@
     - [[Gesture Editor]]
   - [[FaceLibraryViewer]]
   - [[Gaze]]
+    - [[Gaze the user]]
   - [[Head]]
   - [[Shoulders]]
   - [[Torso]]
