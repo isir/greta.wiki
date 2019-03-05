@@ -41,6 +41,8 @@
 
 * [[Back Channels]]
 
+* [[Feedbacks]]
+
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
@@ -55,7 +57,6 @@
 * [[Greta on smartphone project]]
 
 # Others
-* [[Feedbacks]]
 * [[Appreciation Generator]]
 * [[AutodeskCharacters]]
 * [[SSI Greta Integration]]
