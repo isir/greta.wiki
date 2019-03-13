@@ -54,8 +54,8 @@ Using the FMLSender in modular you can play the following demo FML files located
 *2-SeeYou.xml
 
 == Current Limitations == 
-*Idle movements generated in VIB are not blended with gestures, currently the character is using the Unity/Mechanim animation for this, but the legs are freezed (i.e. BAPs received by VIB are ignored and idle animation is displayed instead)
+*Idle movements generated in VIB are not blended with gestures, currently the character is using the Unity/Mechanim animation for this, but the legs are frozen (i.e. BAPs received by VIB are ignored and idle animation is displayed instead).
 
-*Speech is synchronized with lips movements, but the produced audio need to be pre-created using Modular and then the corrensponding audio file must be stored in the Unity3D project folder at: ''..\GretaUnity-Simple\Assets\Resources'', this means that the character's voice is not streamed in real-time via thrift (as for the animation parameters), instead it needs to be pre-recorded and when an FML file is requested/sent from/to unity a name matched file needs to be found
+*Speech is synchronized with lip movement, but the produced audio needs to be pre-created using Modular and then the corresponding audio file must be stored in the Unity3D project folder at: ''..\GretaUnity-Simple\Assets\Resources'', this means that the character's voice is not streamed in real-time via thrift (as for the animation parameters), instead it needs to be pre-recorded and when an FML file is requested/sent from/to unity a name matched file needs to be found.
 
 *The only available characters are Camille and Alice. Currently only Camille is included in the assets. If a new character is needed the rig needs to be done in order to work with the CharacterAnimation.cs script and correctly perform the animation parameters received via thrift.
