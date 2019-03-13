@@ -50,8 +50,8 @@ In order to run the demo you need to follow, in this exact order, the following 
 
 === Demo FMLs ===
 Using the FMLSender in modular you can play the following demo FML files located at ''<VIB INSTALLATION FOLDER>/bin/Examples/DemoEN/'':
-*Welcome.xml
-*SeeYou.xml
+*1-Welcome.xml
+*2-SeeYou.xml
 
 == Current Limitations == 
 *Idle movements generated in VIB are not blended with gestures, currently the character is using the Unity/Mechanim animation for this, but the legs are freezed (i.e. BAPs received by VIB are ignored and idle animation is displayed instead)
