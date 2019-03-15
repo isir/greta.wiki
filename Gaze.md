@@ -1,16 +1,16 @@
 (Original authors : M. Chollet & D. Simonetti)
 
 # Content
-- [Gaze](#heading-1)
-- [BML Command](#heading-1)
-  - [gaze](#heading-2)
-  - [gazeShift](#heading-2)
-  - [BML examples](#heading-2)
-- [FML Command](#heading-1)
-- [Target attribute](#heading-1)
-- [Influence attribute](#heading-1)
-- [Offset attributes](#heading-1)
-- [To Do](#heading-1)
+- [Gaze](#gaze)
+- [BML Command](#bml-command)
+  - [gaze](#gaze-1)
+  - [gazeShift](#gazeshift)
+  - [BML examples](#bml-examples)
+- [FML Command](#fml-command)
+- [Target attribute](#target-attribute)
+- [Influence attribute](#influence-attribute)
+- [Offset attributes](#offset-attributes)
+- [To Do](#to-do)
 
 # Gaze
 Gaze is one of the nonverbal cues used by humans during interactions. It can be used to communicate, manage attention and so triggering in people social and cognitive process. It can help to facilitate the natural interaction between ECAs and the humans.  
