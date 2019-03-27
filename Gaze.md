@@ -31,7 +31,7 @@ Below an example of BML command for the simple gaze behavior:
 
 ```xml
 <bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" character="Alice" id="bml1"> 
-<gazeid="gaze1" start="1" end="10" influence="HEAD" target="bluebox"/> 
+<gaze id="gaze1" start="1" end="10" influence="HEAD" target="bluebox"/> 
 </bml> 
 ```
 The syntax of the command: 
