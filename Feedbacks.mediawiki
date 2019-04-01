@@ -14,6 +14,10 @@ To do that, it maintains updated four lists of "Animations" (corresponding to In
 
 = Usage in GretaModular =
 
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/55331699-1b371b00-5494-11e9-8655-39a789d5cec4.png">
+</p>
+
 The Feedbacks module needs two inputs:
 * from a Callback sender, which get the player callbacks (for instance the callbacks from SEMAINE player), and send to the Feedbacks module
 the ''type'', ''time'' and ''id'' of each the callback:
