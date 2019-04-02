@@ -47,11 +47,9 @@ You are ready to use ANT! (don't forget to close the existing command line windo
 
 ## Running the ANT Build Scripts
 
-From the ``application/Modular`` directory, run ``ant -buildfile build_manual.xml -Dant.build.javac.target=1.8 -Dant.build.javac.source=1.8``.
-
 If you want to build from a clean slate, do the following:
-1. Delete the ``bin/Common/Lib/Internal`` directory
-2. Delete the ``bin/Player/Lib/Internal`` directory
+1. Delete the content ``bin/Common/Lib/Internal`` directory
+2. Delete the content ``bin/Player/Lib/Internal`` directory
 3. Delete the ``bin/Modular.jar``
 4. From the ``application/Modular`` directory, run ``ant -buildfile build_manual.xml -Dant.build.javac.target=1.8 -Dant.build.javac.source=1.8``
 
