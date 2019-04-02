@@ -34,6 +34,7 @@
   - [[FaceLibraryViewer]]
   - [[Gaze]]
     - [[Gaze at the user]]
+  - [[Head, Shoulder & Torso]]
   - [[Head]]
   - [[Shoulders]]
   - [[Torso]]
