@@ -45,7 +45,7 @@
 
 * [[MeaningMiner]]
 
-* [[FMLAnnotator]]
+* [[From text to FML]]
 
 * [[Expressivity Parameters]]
    - [[Baseline]]
