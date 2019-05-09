@@ -43,7 +43,9 @@
 
 * [[AU Parser]]
 
-* [[MeaningMiner]]
+* [[MeaningMiner = Automatic gestures]]
+
+* [[Motion Capture to BAP values]]
 
 * [[From text to FML]]
 
