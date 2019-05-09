@@ -43,7 +43,7 @@
 
 * [[AU Parser]]
 
-* [[MeaningMiner = Automatic gestures]]
+* [[Automatic gestures (MeaningMiner)]]
 
 * [[Motion Capture to BAP values]]
 
