@@ -34,7 +34,14 @@ Click on the correspondent button a picture of the Ogre window is taken in that 
 Once click on that button a record of Ogre window is started. The Button label will change in Stop. Once the button is selected againg the video is stopped. During the recording time, the user can decide to run FML or BML file but also use the editors to move the agent.  
 
 ### FML Videos
-This button allows to do the same thing of the previous one. The difference is that, instead of run manually the FML during the recording, the user can select a folder where the fml videos are stored and create a video for each FML contained in that folder. So once select the folder, the user can click the button "FML Videos" and, one at time, the FMLs are read, run, recorded and finally stored in the same folder where the FMLs are taken.   
+
+<p align="center">
+  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/57716892-43608f00-767a-11e9-971c-fc58243eb488.png">
+</p>
+
+To make the "FML Videos" button work it **is necessary connect CaptureController to the FMLFileReader** in order to send the file to this module that will process the fml and make it perform by the agent while the CaptureControl will record.
+
+This button allows to do the same thing of the previous one. The difference is that, instead of run manually the FML during the recording, the user can select a folder where the fml files are stored and create a video for each oner. Once select the folder, the user can click the button "FML Videos" and, one at time, the FMLs are read, run, recorded and finally stored in the same folder where the FML files are taken.   
 
 
   
