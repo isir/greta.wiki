@@ -7,7 +7,7 @@
 
 ## 1. Create the character 
 
-Via Autodesk Character Generator it is possible chose the agent aspect. When a new character is created, make sure that the following parameter are set:
+Via Autodesk Character Generator it is possible to chose the agent aspect. When a new character is created, make sure that the following parameter are set:
 
 * **Name** : just give the name you want
 * **Character Heigth** : chose the height
@@ -32,11 +32,11 @@ Include --> Geometry --> select: "Smoothing Grooups"
   <img alt="drawing" width="600" src="https://user-images.githubusercontent.com/39828750/58470293-a4d83180-8141-11e9-8d02-01de46b85261.png">
 </p>
 
-Select "OK" and you will see the agent on 3ds max scene. it is possible go head and export the virtual agent.
+Select "OK" and you will see the agent on 3ds max scene. Go head and export the virtual agent.
 Before export the agent create a folder with the character name in ./bin/Player/Data/media/<agent name>. Inside this folder create a new folder that has to be called "export".
 
-Now the agent can be export in the last folder created. 
-Make sure that in the option "Save as type", "OGRE Scene (*.SCENE)" has been selected. 
+Now the agent can be export in the created "export" folder. 
+Make sure that when you export, in the option "Save as type", "OGRE Scene (*.SCENE)" has been selected (see figure below). 
  
 <p align="center">
   <img alt="drawing" width="600" src="https://user-images.githubusercontent.com/39828750/58470784-ba019000-8142-11e9-870b-092729b9c14d.png">
@@ -66,7 +66,7 @@ Inside the folder https://github.com/gretaproject/greta/tree/master/tools there 
 * find the line: `static private String characterName = "francois"` and change the charactername with the name of the folder created at the previous step with inside the export folder;
 * find the line: `static private String baseName = <type>`. When a new character is created, "body" should be used. But when a character can have several appearances (usually different outfits) then the name must be changed to not overwrite other meshes (including "body"). For example for Camille, three meshes were made: a "body" by default, a "football" (in football uniform) and a "patient" (in hospital patient's outfit).
 
-Once these changes have been made the AutodeskCharacter.java class can be Run. When it stop check that in the folder ./bin/Player/Data/media/<nom du personnage> there are: 
+Once these changes have been made the AutodeskCharacter.java class can be Run. When it stop check that in the folder ./bin/Player/Data/media/<agent name> there are: 
 * <type></type>.material
 * <type></type>.mesh
 * <type></type>.skeleton
@@ -74,8 +74,8 @@ Once these changes have been made the AutodeskCharacter.java class can be Run. W
 
 The folder "export" is not useful anymore so it can be deleted.
 
-It is then strongly recommended to copy the contents of the file <type></ type>.material without the first line in the file ./bin/Player/Data/media/autodesk.material. You have to put the copied content before the last material named _Eye_trans.
-We must also pay attention to duplicates. Especially in the case of characters with multiple appearances, the hair is in materials always having the same name. Also the <type></ type>.material file is no longer useful for you. You can delete it.
+It is then strongly recommended to copy the contents of the file .material without the first line in the file ./bin/Player/Data/media/autodesk.material. You have to put the copied content before the last material named _Eye_trans.
+We must also pay attention to duplicates. Especially in the case of characters with multiple appearances, the hair is in materials always having the same name. Also the .material file is no longer useful for you. You can delete it.
 
 The last steps to add successfully the new agent in GRETA are:
 * in the vib.ini file (./bin/vib.ini) the Character definition has to be added:
