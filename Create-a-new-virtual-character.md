@@ -1,11 +1,18 @@
- ## Prerequisite
+## Content
+- [Prerequisite](#heading-2)
+- [1. Create the character](#heading-2)
+- [2. Make the Autodesk character compatible with Ogre3D](#heading-2)
+- [3. Add a character in GRETA platform](#heading-2)
+- [4. Add an agent in the Unity scene](#heading-2)
+
+## [Prerequisite](#heading-2)
 
 * Account Autodesk Character Generator: https://charactergenerator.autodesk.com/
 * 3ds Max: https://www.autodesk.com/products/3ds-max/free-trial
 * plugin to export the file in Ogre format: http://wiki.ogre3d.org/Easy+Ogre+Exporter
 * Netbeans [How to use Netbeans with Greta](https://github.com/gretaproject/greta/wiki/How-to-use-Netbeans-with-Greta) 
 
-## 1. Create the character 
+## [1. Create the character](#heading-2)
 
 Via Autodesk Character Generator it is possible to chose the agent aspect. When a new character is created, make sure that the following parameter are set:
 
@@ -21,7 +28,7 @@ Via Autodesk Character Generator it is possible to chose the agent aspect. When 
 
 Once generate the character design, you can download the .fbx file.
 
-## 2. Make the Autodesk character compatible with Ogre3D
+## [2. Make the Autodesk character compatible with Ogre3D](#heading-2)
 
 Import the fbx file in 3DS Max and make sure to set these parameters:
 
@@ -60,7 +67,7 @@ Select "OK" and set these parameters:
   <img alt="drawing" width="300" src="https://user-images.githubusercontent.com/39828750/58471202-9a1e9c00-8143-11e9-9261-53f896621033.png">
 </p>
 
-## 3. Add the character in GRETA platform
+## [3. Add a character in GRETA platform](#heading-2)
 
 Inside the folder https://github.com/gretaproject/greta/tree/master/tools there is "CorrectionMesh" project. Open the project with Netbeans and edit the java class "AutodeskCharacter": 
 * find the line: `static private String characterName = "francois"` and change the charactername with the name of the folder created at the previous step with inside the export folder;
@@ -96,5 +103,13 @@ The last steps to add successfully the new agent in GRETA are:
 </agent>
 ```
 
+## [4. Add an agent in the Unity scene](#heading-2)
 
+After the step 1. you will have a fbx file and some textures. To add the created agent in a Unity scene:
+* create a folder with the character name inside the "Asset" folder;
+* in the folder just creatd "Import a new asset" and select the .fbx file
+* once added the asset, select it and go to the inspector. In the Materials section click on Extract textures and select the folder with the agent texture downloaded at the step 1 (1. Create the character). 
  
+<p align="center">
+  <img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/58483401-8897bd00-8160-11e9-82f3-4bb4c41b3199.png">
+</p>
