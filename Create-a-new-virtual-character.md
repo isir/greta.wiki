@@ -33,7 +33,7 @@ Include --> Geometry --> select: "Smoothing Grooups"
 </p>
 
 Select "OK" and you will see the agent on 3ds max scene. it is possible go head and export the virtual agent.
-Before export the agent create a folder with the character name in ./bin/Player/Data/media/<nom du personnage>. Inside this folder create a new folder that has to be called "export".
+Before export the agent create a folder with the character name in ./bin/Player/Data/media/<agent name>. Inside this folder create a new folder that has to be called "export".
 
 Now the agent can be export in the last folder created. 
 Make sure that in the option "Save as type", "OGRE Scene (*.SCENE)" has been selected. 
@@ -78,6 +78,23 @@ It is then strongly recommended to copy the contents of the file <type></ type>.
 We must also pay attention to duplicates. Especially in the case of characters with multiple appearances, the hair is in materials always having the same name. Also the <type></ type>.material file is no longer useful for you. You can delete it.
 
 The last steps to add successfully the new agent in GRETA are:
-in the vib.ini file (./bin/vib.ini)
+* in the vib.ini file (./bin/vib.ini) the Character definition has to be added:
+
+`<AGENT NAME>= ./Common/Data/characters/<Agent name>.ini` (Example: `CAMILLE = ./Common/Data/characters/Camille.ini` )
+* create the <Agent name>.ini file in the folder ./bin/Common/Data/characters/.
+
+ Replace <aspect> (ASPECT = <aspect>) with the folder name you create at the step 2 (./bin/Player/Data/media/<agent name>).
+
+<p align="center">
+  <img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/58476913-7adb3b00-8152-11e9-9013-d5149d49e18a.png">
+</p>
+
+* in the ./bin/Player/Data/agentList.xml add the following lines: 
+```xml
+<agent name="<aspect>" type="autodesk" scale="1">
+	<all mesh="<nom du personnage>/<type>.mesh" />
+</agent>
+```
+
 
  
