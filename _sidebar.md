@@ -11,6 +11,8 @@
 * [[Generating new Hand configurations]]
 * [[Creating an Instance for Interaction]]
 
+* [[Create a new virtual character]]
+
 [[How to use Netbeans with Greta]]
 
 # Overview
@@ -64,7 +66,6 @@
 
 # Others
 * [[Appreciation Generator]]
-* [[AutodeskCharacters]]
 * [[SSI Greta Integration]]
 * [[TopicPlanner]]
 * [[Shore]]
