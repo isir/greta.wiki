@@ -96,11 +96,11 @@ Le fichier <type>.material ne vous sert plus à rien. Vous pouvez le supprimer.
 ==== Ajout dans le système ====
 Maintenant que l'on à notre joli mesh, il faut que VIB puisse l'utiliser.
 Allez dans le fichier '''<VIB>/bin/Player/Data/agentList.xml''', scrollez tout en bas et ajoutez-y ces quelques lignes :
-<pre>
+
 <agent name="<aspect>" type="autodesk" scale="1">
 	<all mesh="<nom du personnage>/<type>.mesh" />
 </agent>
-</pre>
+
 Où <aspect> correspond au paramètre ASPECT dans les fichier .ini du personnage.<br>
 La norme devrait-être <nom du personnage> pour une valeur par défaut, ou <nom du personnage>.<type> pour les apparences supplémentaire d'un même perso. ex : "camille" pour l’apparence par défaut de camille, "camille.patient" pour sa tenue de patiente d’hôpital.<br>
 Il faut avoir impérativement une valeur par défaut puis des valeurs qualifiées ! La raison est que si quelqu'un ait envie de mettre comme ASPECT "janedoe.chapeau" dans sont fichier ini, celle-ci n'existant pas à ce jour, le player va chercher "janedoe.chapeau" et il ne la trouvera pas. Il va ensuite chercher "janedoe" sans sont chapeau et s'il ne la trouve pas il chargera "greta"... sacré bon en arrière !<br>
