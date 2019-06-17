@@ -91,22 +91,22 @@ In the FML file the intention to control the gaze behavior of the agent can be i
 To just express an emotional state, the intention (performative, emotion, iconic, etc.) can include a gaze expression. As shown in the figure, an intention can include (in the lexicon) a gaze expression whose value is specified in the Facelibrary.    
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/39828750/47910948-9e782480-de94-11e8-8dc8-066274a45960.png">
+  <img alt="drawing" width="800" src="https://user-images.githubusercontent.com/39828750/47910948-9e782480-de94-11e8-8dc8-066274a45960.png">
 </p>
 
 To look at something or someone, the gaze behaviour has to be included in the deictic intention. It can be added as an attribute “target” that gives the ID of the element to gaze at. As shown in the Figure below, the FML file has a deictic intention with a target attribute. In this case there is no gaze expression in the lexicon and in the facelibrary. The attribute target allows to add a new GazeSignal to the list of signals belonging to that deictic intention. Like in the example, the deictic-selftouch intention is made by just gesture signal. The target attribute in the FML file allows to add a gaze signal to look at the “Andre_chair0” in the same time slot (start and end) of gesture signal.   
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/39828750/47910996-b8b20280-de94-11e8-9785-f95ef4a8edca.png">
+  <img alt="drawing" width="800" src="https://user-images.githubusercontent.com/39828750/47910996-b8b20280-de94-11e8-9785-f95ef4a8edca.png">
 </p>  
 
 # Target attribute 
 The "target" attribute both in FML and BML is required to gaze at something. In Greta, we allow BML messages that do not contain a "target" attribute but contain both "offsetDirection" and "offsetAngle" attributes: with this kind of messages, it is possible to look at directions defined in the GazeDirection enumeration.   
-The target attribute should be a reference to leaf of a TreeNode in the Greta Environment. It is possible to access the leaf of that object, have the position in the environment and compute the gaze shift to orientate the agent to the target. Therefore, everything included in the XML TreeNode Environment can be a target for the Gaze.  When we add an object, the position of the object should be set to the base position of the object on the x,y,z plane and not at the center of the object itself. This is done since the position of the target is computed during gaze shift by calculating the sum of the y position of the base position of the object and the half height of the object.
-Now the TreeNode environment contains just the object in the scene and not the position of the agents and their body parts. In order to gaze the other agents, the wording for the target attribute as to be “Agent:nameAgent” (i.e. target="Agent:DEFAULT_CHARACTER"). The name of the Agent is searched among the character in scene and once found the position of the head and eyes is take in order to compute the right rotation angle. 
+The target attribute should be a reference to leaf of a TreeNode in the Greta Environment (example of environment file in https://github.com/gretaproject/greta/tree/master/bin/small_office). It is possible to access the leaf of that object, have the position in the environment and compute the gaze shift to orientate the agent to the target. Therefore, everything included in the XML TreeNode Environment can be a target for the Gaze.  When we add an object, the position of the object should be set to the base position of the object on the x,y,z plane and not at the center of the object itself. This is done since the position of the target is computed during gaze shift by calculating the sum of the y position of the base position of the object and the half height of the object.
+Now the TreeNode environment contains just the object in the scene and not the position of the agents and their body parts. In order to gaze the other agents, the wording for the target attribute as to be “nameAgent” (i.e. target="CAMILLE"). The name of the Agent is searched among the character in the scene and once found it, the position of the head and eyes is take in order to compute the right rotation angle. 
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/39828750/47911072-da12ee80-de94-11e8-9e5a-79adfb484000.png">
+  <img alt="drawing" width="800" src="https://user-images.githubusercontent.com/39828750/47911072-da12ee80-de94-11e8-9e5a-79adfb484000.png">
 </p> 
 
 # Influence attribute 
@@ -115,7 +115,7 @@ For each influence, one should keep in mind that there is a physical limit to mo
 The angle limits are not totally justified. It is used as reference the study of (Pejsa, Andrist, Gleicher, & Mutlu, 2015) and also a logic based on 'folk's wisdom'.   
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/39828750/47911165-04fd4280-de95-11e8-9093-49b6248b7788.png">
+  <img alt="drawing" width="800" src="https://user-images.githubusercontent.com/39828750/47911165-04fd4280-de95-11e8-9093-49b6248b7788.png">
 </p>
 
 
