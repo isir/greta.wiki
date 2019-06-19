@@ -82,6 +82,14 @@ When the configuration is open, the start condition is both user and agent are l
 
 If the agent has to look at the agent, a GazeSignal with the user as target is sent to the behaviour realizer. If the agent has to look away, the direction to looking away is taken randomly among a list of offset gaze direction and with an offset angle of 15 degree.  
 
+The times duration can be changed in the AgenrGazeUser module interface (Figure below). 
+
+<p align="center">
+  <img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/59758377-17928380-928e-11e9-88b9-68ecc7e10fe8.png">
+</p>
+
+The interface allow also to see real time as the Agent and User gaze status change in real time and also the intensity of the user voice. There is a threshold box where the person who is using the platform can chose the intensity necessary to say if the user is talking or not.
+
 The **Feedbacks** module gives information about the agent action. When it starts to speak and when it stops. Can give also information about starting and ending of each signal. The main use in this configuration is to have info just about the agent speaking time. 
 
 ## [Gaze behaviour in a Group (Agents and User) ](#heading-2)
