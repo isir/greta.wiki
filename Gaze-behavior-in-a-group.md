@@ -3,7 +3,7 @@
 - [One Agent Gaze at the User ](#heading-1)
 - [Gaze behaviour in a Group (Agents and User) ](#heading-1)
 
-## Intruduction
+## [Introduction](#heading-2)
 The eye-contact and mutual gaze between two or more conversation’s participants are important cues of social interaction. Gazing at someone is a non-verbal signal that can help to regulate social attention and to influence the receiver.  
 
 Humans are highly sensitive to their social partners’ gaze signals and adapt their behaviours accordingly. Without any eye-contact people do not perceive that they are fully immersed in a conversation and do not have any clue about the amount of interest of the other person. 
@@ -33,7 +33,7 @@ The camera and greta coordinate reference system are different. In the figure be
   <img alt="drawing" width="400" src="https://user-images.githubusercontent.com/39828750/59757825-e9f90a80-928c-11e9-8a2d-bc6a4152fda2.png">
 </p>
 
-## [Introduction](#heading-2)
+## [One Agent Gaze at the User ](#heading-2)
 
 In order to make the virtual agent gazing at the external user the basic configuration should also have 4 more modules: 
 
@@ -84,7 +84,7 @@ If the agent has to look at the agent, a GazeSignal with the user as target is s
 
 The **Feedbacks** module gives information about the agent action. When it starts to speak and when it stops. Can give also information about starting and ending of each signal. The main use in this configuration is to have info just about the agent speaking time. 
 
-## More agent (or more agent and the user) 
+## [Gaze behaviour in a Group (Agents and User) ](#heading-2)
 
 Like shown in the figure below, to have more agent and the user look at each other we need to add for each character AgentGazeUser and Feedbacks module and to connect the user and the agent as part of a group it is necessary the **ConversationalGroup** module. 
 
