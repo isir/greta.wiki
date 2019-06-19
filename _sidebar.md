@@ -35,7 +35,6 @@
     - [[Gesture Editor]]
   - [[FaceLibraryViewer]]
   - [[Gaze]]
-    - [[Gaze at the USER]]
     - [[Gaze behavior in a group]]
   - [[Head, Shoulder & Torso]]
   - [[Noise]]
