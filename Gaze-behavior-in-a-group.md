@@ -26,7 +26,14 @@ The model is designed to have two main situations:
 * One agent and the user 
 * More agent (or more agent and the user)  
 
-## Introduction(#heading-1)
+**Note**
+The camera and greta coordinate reference system are different. In the figure below it is shown:
+
+<p align="center">
+  <img alt="drawing" width="400" src="https://user-images.githubusercontent.com/39828750/59757825-e9f90a80-928c-11e9-8a2d-bc6a4152fda2.png">
+</p>
+
+## [Introduction](#heading-2)
 
 In order to make the virtual agent gazing at the external user the basic configuration should also have 4 more modules: 
 
