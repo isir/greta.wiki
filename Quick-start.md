@@ -22,7 +22,7 @@ In the image below, at the left of the page you can find the button **Branch mas
   <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/51596950-5f3cfb00-1efa-11e9-87ca-c2fd4016ae9b.png">
 </p>
 
-- Open the downloaded file and go to the folder ``\bin\Player\Lib\External\{your platform}``.
+- Open the downloaded file and go to the folder ``greta-master\bin\Player\Lib\External\{your platform}``.
 - You need to edit the plugins configuration files Plugins\_DX9.cfg and Plugins\_OpenGL.cfg. Change the PluginFolder variable so it uses the absolute path (starting from ``C:/...``) instead of the relative path, as in the following example.
 
 ``PluginFolder=C:\greta-master\bin\Player\Lib\External\Win64\DLL``
@@ -30,7 +30,7 @@ In the image below, at the left of the page you can find the button **Branch mas
 Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
 To know how to build them, you can look into the page [Build the java projects](https://github.com/gretaproject/greta/wiki/Build-the-java-projects).
 
-Once built you can run the modular.jar from the ``greta-master/bin`` to launch GRETA virtual agent.
+Once built you can run the **Modular.jar** from the ``greta-master/bin`` to launch GRETA virtual agent plaform.
 This action would launch the start window
 
 <p align="center">
