@@ -109,4 +109,4 @@ The speaker once start will look away from the agents to suggest that it doesnâ€
 ## TO DO
 
 * Improve the code to understand if the user is gazing at the agent or not (would be better to have the eyes orientation)
-* Substitute the randomly choice to the target to look at with. The agent should look the other participants in the Group taking into account also the role of each one in the conversation, the dominance, the affiliation or other variables 
+* Substitute the random choice of the target to look at. The agent should look the other participants of the Group taking into account also the role of each one in the conversation, the dominance, the affiliation or other variables 
