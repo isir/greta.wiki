@@ -1,8 +1,8 @@
 = GretaUnity: Integration of Greta/VIB in Unity3D =
 
-This page contains the instructions to [[GretaUnity#Systems_Setup|setup]] and [[GretaUnity#Run_the_Demo|run]] the Unity3D project '''GretaUnity-Simple''' for development.
+This page contains the instructions to [[GretaUnity#Systems_Setup|setup]] and [[GretaUnity#Run_the_Demo|run]] the Unity3D project '''GretaUnity''' for development.
 
-The '''GretaUnity-Simple''' project in Unity is connected to Greta/VIB via thrift.
+The '''GretaUnity''' project in Unity is connected to Greta/VIB via thrift.
 
 The BAPs and FAPs animation parameters produced in VIB are sent to Unity and a script named ''CharacterAnimation.cs'' attached to the character animates the joints accordingly.
 
@@ -10,7 +10,7 @@ This is a simple starting point for future developments of the Greta-Unity integ
 
 == Pre-requisites ==
 * Unity3D ('''version 4.6''', currently not working with 5): [http://unity3d.com/unity/download Unity Download]
-* Tortoise SVN: [http://tortoisesvn.net/ Tortoise Download]
+* GretaUnity [https://github.com/isir/gretaUnity/]
 * OpenMaryTTS
 * VIB
 
@@ -20,10 +20,8 @@ Make sure that you can run Java programs (needed for running VIB) and that your 
 
 === Setup Unity3D Project ===
 * Install Unity3D
-* Check-out the unity project from our repository at the following link:  [https://hotline.isir.upmc.fr/svn/Greta/trunk/GretaUnity-Simple/ GretaUnity-Simple SVN Checkout]
-* With TortoiseSVN on Windows, right-click in a folder for the desired project location on your hard drive->SVN Checkout...->Insert the svn link provided above and your credentials when asked
-* Open the checked out project with Unity (in the Unity dialog select the folder where you have checked out the project)
-* Using TortoiseSVN, unversion (i.e. add to the ignore list) the Library folder in the unity project folder
+* Download the unity project from our repository at the following link:  [https://github.com/isir/gretaUnity/]
+* Open the downloaded project with Unity (in the Unity dialog select the folder where you have downloaded the project)
 
 === Setup VIB/Greta ===
 You only need to run Modular and open the configuration file located at: ''<VIB INSTALLATION FOLDER>/bin/GretaUnity-Simple.xml''
