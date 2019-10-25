@@ -95,20 +95,3 @@ javac.target=1.6
 #* clic on "Add JAR/Folder" button
 #* choose the good one (in the good folder)
 #* before validating you choice, select "Relative Path"
-
-==Files to add in the SVN==
-* don't add the compiled jars in <span style="color: red">/bin/Common/Lib/Internal</span> or <span style="color: red">/bin</span>
-* add external jars in <span style="color: green">bin/Common/Lib/External</span>
-* in the Netbeans project :
-* don't add the folder <span style="color: red"><myProject>/build/</span> and its content
-* don't add the folder <span style="color: red"><myProject>/dist/</span> and its content (it should not be there if the project is correctly configured)
-* add the folder <span style="color: green"><myProject>/nbproject/</span>
-:* don't add the folder <span style="color: red"><myProject>/nbproject/private/</span> and its content
-:* don't add the file <span style="color: red"><myProject>/nbproject/build.impl.xml</span>
-:* don't add the file <span style="color: red"><myProject>/nbproject/genfiles.properties</span>
-:* add the file <span style="color: green"><myProject>/nbproject/project.properties</span>
-:* add the file <span style="color: green"><myProject>/nbproject/project.xml</span>
-* add the folder <span style="color: green"><myProject>/src/</span> __and its content__
-* add the folder <span style="color: green"><myProject>/test/</span> and its content (optional : it should be empty)
-* add the file <span style="color: green"><myProject>/build.xml</span>
-* add the file <span style="color: green"><myProject>/manifest.mf</span> (only in application project)
