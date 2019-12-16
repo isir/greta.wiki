@@ -13,7 +13,7 @@
 - To compose a new facial expression, add the FaceLibrary Viewer module to the agent configuration window. You can find it in the configuration window under the 'ADD'; tab inside 'Tools' category.
 - Connect it to the "Simple AU Performer" (Add / AU Performers / Simple AU Performer). In the off-the-shelf module, it is already available with as the "AU to FAP" node
 - You can start editing the FaceLibraryViewer by changing the AU values interactively. Don't forget to save your modification. You can also create new ones.
-- The new facial expression will be saved in ``<GRETA_DIR>/bin/BehaviorRealizer/facelibrary.xml``.
+- The new facial expression will be saved in ``\<GRETA_DIR>/bin/BehaviorRealizer/facelibrary.xml``.
 - You can also specify the intensity for each AU manually by modifying the file.
 ```xml
 <expression class="faceexp" instance="new_expression1">

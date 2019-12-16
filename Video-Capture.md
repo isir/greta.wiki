@@ -28,7 +28,7 @@ The GUI of this module contain 3 different buttons:
 </p>
 
 ### Screen Shot
-Click on the correspondent button a picture of the Ogre window is taken in that istant and stored in the ``<GRETA_DIR>/bin/`` folder as a .png file.    
+Click on the correspondent button a picture of the Ogre window is taken in that istant and stored in the ``\<GRETA_DIR>/bin/`` folder as a .png file.    
 
 ### Video 
 Once click on that button a record of Ogre window is started. The Button label will change in Stop. Once the button is selected againg the video is stopped. During the recording time, the user can decide to run FML or BML file but also use the editors to move the agent.  

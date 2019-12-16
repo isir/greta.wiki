@@ -10,10 +10,10 @@ To use the module, in Greta's modular the TopicPlanner should be connected to th
 The engagement of the user can be manually entered by clicking on the module (an unlimited number of times, at any moment during the ongoing interaction).
 Configurations of the topic planner can be set if you right-click on the module.
 
-The topic planner uses a disco scenario that it adapts on the fly during the interaction. An example of such an adaptable disco scenario is ``<GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/TopicPlannerExample.xml``. New scenarios should follow this structure. The scenario should be loaded by the Disco Planner module.
+The topic planner uses a disco scenario that it adapts on the fly during the interaction. An example of such an adaptable disco scenario is ``\<GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/TopicPlannerExample.xml``. New scenarios should follow this structure. The scenario should be loaded by the Disco Planner module.
 
 '''To add a potential topic''' of the interaction (= e.g. museum object):
-* Add object (=topic) to xml file that lists all objects, as in ``<GRETA_DIR>/bin/Projects/A11/ParameterFiles/MuseumObjectsPreferencesEval.xml``
-* Add object's characteristics (=subtopics) to xml files that list object characteristics, as in ``<GRETA_DIR>/bin/Projects/A11/ParameterFiles/PeriodsSimilaritiesPreferencesEval.xml``
+* Add object (=topic) to xml file that lists all objects, as in ``\<GRETA_DIR>/bin/Projects/A11/ParameterFiles/MuseumObjectsPreferencesEval.xml``
+* Add object's characteristics (=subtopics) to xml files that list object characteristics, as in ``\<GRETA_DIR>/bin/Projects/A11/ParameterFiles/PeriodsSimilaritiesPreferencesEval.xml``
 * Make sure that xml files and their entries are parsed by the topic planner in greta.auxiliary.topicplanner.data files
 * Make FMLs (agent behaviour) and add disco tasks in disco scenario to realise (sub)topics.
