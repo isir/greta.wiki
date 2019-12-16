@@ -1,11 +1,11 @@
 Greta is composed of several **Java projects**, you need to open them in your favorite Java IDE and **to build** them.
 In this page we propose two different ways to build the java projects:
-- via Netbeans
+- via NetBeans
 - via build script
 
-The easiest solution for the general user can be via script, but if you are using the platform and you want to develop other modules I suggest to use Netbeans. 
+The easiest solution for the general user can be via script, but if you are using the platform and you want to develop other modules I suggest to use NetBeans. 
 
-- [Build via Netbeans](#heading-1)
+- [Build via NetBeans](#heading-1)
 - [Build via script](#heading-1)
   - [ANT Installation and Setup (in Windows)](#heading-2)
   - [Running the ANT Build Scripts](#heading-2)
@@ -21,8 +21,8 @@ The easiest solution for the general user can be via script, but if you are usin
     - [Hygiene](#heading-3)
 - [Not So Basic](#heading-1)
 
-# Build via Netbeans
-In order to build the projects, open Netbeans and select File --> Project Groups... --> New Group... -->Folder of Project --> Browse... to find and open the folder just downloaded from Github --> Create a Group.
+# Build via NetBeans
+In order to build the projects, open NetBeans and select File --> Project Groups... --> New Group... -->Folder of Project --> Browse... to find and open the folder just downloaded from GitHub --> Create a Group.
 
 Once open all the projects, select all of them except for the Modular once and with the right button of the mouse select Build
 
@@ -274,11 +274,11 @@ The resulting JAR must be runnable by JRE 1.8
 ### Source Directory Name
 The name is ``src``. It is a long-standing convention which we make explicit here. It is okay to have the second (or third, or fourth, or fifth, etc) source directory if you want, just be careful to adjust the compilation instruction accordingly.
 ### Build Script File Name
-The name is ``build_manual.xml``. **Do not** name it ``build.xml`` because that is the file name of the ANT script used by Netbeans for its own build. Netbeans (which we are using by default) uses ANT for its build (of course, it autogenerates the content according to the IDE settings).
+The name is ``build_manual.xml``. **Do not** name it ``build.xml`` because that is the file name of the ANT script used by NetBeans for its own build. NetBeans (which we are using by default) uses ANT for its build (of course, it autogenerates the content according to the IDE settings).
 ### Default Build Task
 The default task name is ``build``. This task will call the build scripts of the dependent projects (if necessary), compile the code, package it into a JAR file, and put the JAR file in the JAR output directory.
 ### Directory of Class Files
-The default directory name is ``compilation``. **Do not** name it ``build`` because that is the directory used by Netbeans for its own compilation.
+The default directory name is ``compilation``. **Do not** name it ``build`` because that is the directory used by NetBeans for its own compilation.
 ### Hygiene
 Delete the class files from the compilation process once the JAR file is created.
 
@@ -305,7 +305,7 @@ There are some cases where the project depends on JARs from multiple directories
         <include name="ActiveMQ.jar"/>
     </fileset>
     <fileset dir="${external.jar.dir}">
-        <include name="activemq-all-5.10.0.jar"/>
+        <include name="activemq-all-5.15.10.jar"/>
     </fileset>
 </path>
 
@@ -339,7 +339,7 @@ The first thing we have to make sure is that the path of the antfile in the ``bu
 Manifest-Version: 1.0
 Ant-Version: Apache Ant 1.10.3
 Created-By: 10.0.1+10 ("Oracle Corporation")
-Class-Path: ./ActiveMQ.jar ./MPEG4.jar ./Util.jar ../External/activemq
+Class-Path: ./ActiveMQ.jar ./MPEG4.jar ./Util.jar ../External/ActiveMQ
  -all-5.10.0.jar
 ```
 
@@ -390,7 +390,7 @@ As of commit 39b3e6336ba2c14cb2ad76a99e8ef4dedf27176b, Modular is the only case 
     </pathconvert> 
     <jar destfile="${modular.jar.output}" basedir="${classes.dir}">
         <manifest>
-            <attribute name="Main-Class" value="vib.application.modular.Modular"/>
+            <attribute name="Main-Class" value="greta.application.modular.Modular"/>
             <attribute name="Class-Path" value="${path.jars.manifest.converted}"/>
         </manifest>
     </jar>

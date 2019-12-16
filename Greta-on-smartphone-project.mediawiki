@@ -89,7 +89,7 @@ The second part of the Java Ogre Player is the Activeplayer : his role is to con
 * Java jdk 1.6
 
 == Step by Step ==
-First, create your applet, using your IDE(Netbeans, Eclipse, ...). Then, crate a .jar with all the .class. <code>jar.exe cf ogre.jar <my_class_folder></code> For the applet source, you can go [wiki:greta:smartphone:source:main here].
+First, create your applet, using your IDE(NetBeans, Eclipse, ...). Then, crate a .jar with all the .class. <code>jar.exe cf ogre.jar <my_class_folder></code> For the applet source, you can go [wiki:greta:smartphone:source:main here].
 
 Then, you need to sign all the .jar you are going to use. It includes :
 The external libraries, like swt.jar

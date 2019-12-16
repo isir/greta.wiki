@@ -5,7 +5,7 @@
 - [Adjust Gesture Expressivity](#heading-1)
 
 # Editing gestures
-In GRETA, **gestures** are the **movements executed with the arms**.
+In Greta, **gestures** are the **movements executed with the arms**.
 
 To create a new gesture, use the **Gesture editor module in the 'Tools' category** (Add->Tools->Gesture Editor). If this doesn’t work for you, click on the large purple block (CharacterManager module) beneath most of the blocks in the Greta window and try again.
 
@@ -129,7 +129,7 @@ The first step is to create a new intention that uses your gesture. Go to Behavi
 
 The the example above is for a new gesture created and where the category is “metaphoric”.  The name of the gesture is “frame_Ges_B”. In the top line, intention name frame (the “frame” part of the name “metaphoric_frame”).
 
-To invoke this intention in your script, you can add an fml command like:
+To invoke this intention in your script, you can add an FML command like:
 
 ```xml
 <fml>

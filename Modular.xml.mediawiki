@@ -29,14 +29,14 @@ This markup needs 2 attributes :
 * '''''path''''' : the relative path of the library from gretaModular
 ''exemple :''
 <source lang="xml">
-<lib id="greta_util" path="./Common/Lib/Internal/GretaUtil.jar" />
+<lib id="greta_util" path="./Common/Lib/Internal/Util.jar" />
 </source>
 In case your library has one or more dependency on another library, you must add one or more <code><depends></code> markup in <code><lib></code>.<br>
 Only one attribut :
 * '''''lib_id''''' : the identifier of the library that it depends
 ''exemple :''
 <source lang="xml">
-<lib id="greta_intentions" path="./Common/Lib/Internal/GretaIntentions.jar" >
+<lib id="greta_intentions" path="./Common/Lib/Internal/Intentions.jar" >
     <depends lib_id="greta_util" />
 </lib>
 </source>

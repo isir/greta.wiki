@@ -59,7 +59,7 @@ The system reads an XML-based text file (a Behavior Markup Language BML document
 To know more abou this study, see the paper:
 **B. Ravenet, C. Pelachaud, C. Clavel, S. Marsella : ***Automating the production of communicative gestures in embodied characters***, Frontiers in Psychology, 2018 vol: 9 (JUL)**
 
-## GRETA platform and ImageSchema Extractor
+## Greta platform and ImageSchema Extractor
 
 To use the model implemented in the study above with the Greta platform, two module can be used: **ImageSchemaExtractor ** (Add/Input/MeaningMiner/) or **FMLReceiver_MeaningMiner ** (Add/NetworkConnections/ActiveMQ/Receivers/).
 

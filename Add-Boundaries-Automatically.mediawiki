@@ -10,7 +10,7 @@ The script '''addBoundaries.py''' only processes input files with an '''.xml''' 
 * after the text contained in a <code><speech/></code> element
 * after each punctuation mark included in the text in a <code><speech/></code> element
 
-This is the common method to format '''FML-APML''' documents for GRETA. The <code><boundary/></code> elements will be written by the script '''addBoundaries.py''' according to these <code><tm/></code> elements.
+This is the common method to format '''FML-APML''' documents for Greta. The <code><boundary/></code> elements will be written by the script '''addBoundaries.py''' according to these <code><tm/></code> elements.
 
 == Download ==
 
@@ -230,7 +230,7 @@ Input file:
 <?xml version="1.0" encoding="ISO-8859-1" ?>
 <fml-apml>
 	<bml id="04c7bd0b-f447-4111-889e-cb823c5eadc9" agent="Greta">
-		<speech id="s1" language="english" start="0.0" voice="openmary">
+		<speech id="s1" language="english" start="0.0" voice="marytts">
 				
 			<tm id="tm1"/>
 				The REVERIE project is an FP7 european project.
@@ -261,7 +261,7 @@ Output file written in the '''Results''' directory :
 <?xml version="1.0" ?>
 <fml-apml>
 	<bml agent="Greta" id="04c7bd0b-f447-4111-889e-cb823c5eadc9">
-		<speech id="s1" language="english" start="0.0" voice="openmary">
+		<speech id="s1" language="english" start="0.0" voice="marytts">
 			<tm id="tm1"/>
 				The REVERIE project is an FP7 european project.
 			<tm id="tm2"/>

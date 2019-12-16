@@ -17,7 +17,7 @@ In this document you can find information about:
 == Setup Modular == 
 === Using the pre-existing modular configuration ===
 There is a modular configuration that already includes the SSITranslator for testing purposes.
-You can open this configuration from modular, it is located in: <code><VIB Folder>/bin/SSITest.xml</code>
+You can open this configuration from modular, it is located in: <code><GRETA_DIR>/bin/SSITest.xml</code>
 
 === Using your own modular configuration ===
 If you want to setup SSI in your own modular configuration you can add the SSITranslator module by selecting:
@@ -95,7 +95,7 @@ This module can be added by selecting:
 ''Add->NetworkConnections->ActiveMQ->Text Editor''
 
 You can find an example SSI-XML file that you can open (click on the TextEditor->File->Open) and then Send (using the button on the right) to the SSITranslator.
-The sample file can be found in: <code><VIB Folder>/bin/Examples/SSI/SSI-Sample-Input.xml</code>
+The sample file can be found in: <code><GRETA_DIR>/bin/Examples/SSI/SSI-Sample-Input.xml</code>
 
 = SSIFrame =
 

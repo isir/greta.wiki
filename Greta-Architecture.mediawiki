@@ -3,11 +3,11 @@ SAIBA has adopted the strategy of using separate interfaces to specify an agent�
 
 The main three architectural components are: (1) '''''Intent Planner''''' that produces the communicative intentions and handles the emotional state of the agent; (2) '''''Behaviour Planner''''' that transforms the communicative intents received in input into multi-modal signals and (3) '''''Behaviour Realizer''''' that produces the movements and rotations for the joints of the ECA.
 
-Below an image that represents an overview of the GRETA architecture. In this architecture, three main modules of the system, Intent Planner, Behavior Planner and Behavior Realizer are used as common modules for agents. Only the module of Animation Generator is specific to an agent.
+Below an image that represents an overview of the Greta architecture. In this architecture, three main modules of the system, Intent Planner, Behavior Planner and Behavior Realizer are used as common modules for agents. Only the module of Animation Generator is specific to an agent.
 
 [[http://greta.isir.upmc.fr/images/5/59/Overview.png]]
 
-The Greta platform is contained in a java program, called Modular.jar, which implements an agent without coding but just using graphic modules. The modular architecture of this platform supports the interconnection with external tools, Cereproc text-to-speech engine, enhancing an agent’s detection and synthesis capabilities. 
+The Greta platform is contained in a java program, called Modular.jar, which implements an agent without coding but just using graphic modules. The modular architecture of this platform supports the interconnection with external tools, CereProc text-to-speech engine, enhancing an agent’s detection and synthesis capabilities. 
 
 
 

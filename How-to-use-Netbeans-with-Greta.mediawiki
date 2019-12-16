@@ -1,42 +1,42 @@
-This page is dedicated to developers to install, compile and make development on VIB Project.
-Netbeans use many templates to help developers to code easily. But its default managment is to simplistic for the development of VIB. That's why we must take care on some stuff when we create a new Netbeans project in VIB.
+This page is dedicated to developers to install, compile and make development on Greta Project.
+NetBeans use many templates to help developers to code easily. But its default managment is to simplistic for the development of Greta. That's why we must take care on some stuff when we create a new NetBeans project in Greta.
 
-==How to install VIB and compile it with Netbeans ==
+==How to install Greta and compile it with NetBeans ==
 Installation:
-# Install tortoise svn and checkout :  https://hotline.isir.upmc.fr/svn/Greta/trunk/
-# Install Java 32 bits http://java.com/fr/download/manual.jsp 
-# Install Netbeans https://netbeans.org/downloads/ version all
+# Install TortoiseSVN and checkout :  https://hotline.isir.upmc.fr/svn/Greta/trunk/
+# Install Java 64 bits http://java.com/fr/download/manual.jsp 
+# Install NetBeans https://netbeans.org/downloads/ version all
 
 Configuration files modification
-# Open bin/Player/Lib/External/Win64/Plugins_DX9.cfg and bin/Player/Lib/External/Win64/Plugins_OpenGL.cfg
+# Open <GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_DX9.cfg and <GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_OpenGL.cfg
 # Change "PluginFolder" value to absolute path
 
-Netbeans configuration :
-# Open Netbeans and right click on project space (left of netbeans window)
+NetBeans configuration :
+# Open NetBeans and right click on project space (left of netbeans window)
 # Select Project Group/New Group and choose the name that you want to give to your project
-# Select Folder of Projects and browse in the directory (previously get from svn) \trunk\VIB
+# Select Folder of Projects and browse in the directory (previously get from SVN) /trunk/VIB
 [[http://greta.isir.upmc.fr/images/2/29/GretaNetbeans.JPG]]
 # Compile the project All_Javadoc by clicking right on it
 # Do the same for compiling Modular
 
 ==Set your correct @author tag==
 Make this step only once.
-#In the Netbeans menu, choose "Tools" -> "Templates" to open the template manager
+#In the NetBeans menu, choose "Tools" -> "Templates" to open the template manager
 #Clic on "Settings" button. It opens the <code>User.properties</code> file.
 #Add the line with you name using the correct case<br><code>user=Firstname Lastname</code>
 
 ==Template to include the license in the code==
 Make this step only once.
-#In the Netbeans menu, choose "Tools" -> "Templates" to open the template manager
+#In the NetBeans menu, choose "Tools" -> "Templates" to open the template manager
 # select the "Licenses" folder and clic on "Add..." button
-# choose the file <code><vib code directory>/license-vib.txt</code>
+# choose the file <code><greta code directory>/license-greta.txt</code>
 # select the "Licenses" folder and clic on "Add..." button
-# choose the file <code><vib code directory>/license-vib-auxiliary.txt</code>
+# choose the file <code><greta code directory>/license-greta-auxiliary.txt</code>
 If you don't do it, you will have some (benign) error when creating a new class.
 
 ==Create a library==
 # create a new project with netbeans, and choose "Java Class Library" then choose a good name and path
-# edit the file <code><myProject>/build.xml</code> :<br>insert (and check relative path !) :<br><code><import file="../../VIB_build.xml"/></code><br>/!\ it must be added before the line : <br><code><import file="nbproject/build-impl.xml"/></code>
+# edit the file <code><myProject>/build.xml</code> :<br>insert (and check relative path !) :<br><code><import file="../../nbbuild.xml"/></code><br>/!\ it must be added before the line : <br><code><import file="nbproject/build-impl.xml"/></code>
 # edit the file <code><myProject>/nbproject/project.properties</code> :<br>add lines :
 <source lang="ini">
 compile.on.save=true
@@ -44,7 +44,7 @@ do.depend=false
 do.jar=true
 javac.debug=true
 javadoc.preview=true
-project.license=vib
+project.license=greta
 </source>
 : change the values (and check relative path!):
 <source lang="ini">
@@ -53,14 +53,14 @@ dist.dir=../../bin/Common/Lib/Internal
 javac.source=1.6
 javac.target=1.6
 </source>
-: first: because it's Catherine's. second : set the final destination of the jar<br>if your version of Netbeans is lower than 7.x, you must add the line : <code>mkdist.disabled=true</code>
+: first: because it's Catherine's. second : set the final destination of the jar<br>if your version of NetBeans is lower than 7.x, you must add the line : <code>mkdist.disabled=true</code>
 : 4. save the two files
 : 5. shut down netbeans and restart it
 
 ==Create an executable==
 ''(it's almost the same)''
 # create a new project with netbeans, and choose "Java Application" then choose a good name and path
-# edit the file <code><myProject>/build.xml</code>:<br>insert (and check relative path !) :<br><code><import file="../../VIB_build.xml"/></code><br>/!\ it must be added before the line :<br><code><import file="nbproject/build-impl.xml"/></code>
+# edit the file <code><myProject>/build.xml</code>:<br>insert (and check relative path !) :<br><code><import file="../../nbbuild.xml"/></code><br>/!\ it must be added before the line :<br><code><import file="nbproject/build-impl.xml"/></code>
 # edit the file <code><myProject>/nbproject/project.properties</code>:<br>add lines :
 <source lang="ini">
 compile.on.save=true
@@ -69,7 +69,7 @@ do.jar=true
 javac.debug=true
 javadoc.preview=true
 work.dir=../../bin
-project.license=vib
+project.license=greta
 </source>
 change the values (and check relative path !):
 <source lang="ini">
@@ -86,12 +86,12 @@ javac.target=1.6
 # right clic on the project name in netbeans and select "Properties"
 # on the pop up window, choose "Libraries"
 # choose the "Compile" tab if it is not already the case
-# to add an existing VIB projet :
+# to add an existing Greta projet :
 #* clic on "Add Project..." button
 #* choose the good one
-#* check if the corresponding jar is in a good folder (<code>/bin/Common/Lib/Internal</code>for libraries, <code>/bin</code> for executables) else it's probably necessary to change the target project ([[HowToUseNetbeansWithGreta#Template_to_include_the_license_in_the_code|here]] or [[HowToUseNetbeansWithGreta#Create_a_library|here]])
+#* check if the corresponding jar is in a good folder (<code><GRETA_DIR>/bin/Common/Lib/Internal</code>for libraries, <code><GRETA_DIR>/bin</code> for executables) else it's probably necessary to change the target project ([[HowToUseNetbeansWithGreta#Template_to_include_the_license_in_the_code|here]] or [[HowToUseNetbeansWithGreta#Create_a_library|here]])
 # to add an external jar :
-#* make sure that this one is in <code>bin/Common/Lib/External</code> folder
+#* make sure that this one is in <code><GRETA_DIR>/bin/Common/Lib/External</code> folder
 #* clic on "Add JAR/Folder" button
 #* choose the good one (in the good folder)
 #* before validating you choice, select "Relative Path"

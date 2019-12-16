@@ -20,7 +20,7 @@ The Feedbacks module needs two inputs:
 * from a Callback sender, which get the player callbacks (for instance the callbacks from SEMAINE player), and send to the Feedbacks module
 the ''agent_name'', ''fml id'', ''type'', ''time'' and ''id'' of each the callback:
   * ''agent_name'' is the name of agent  whom is performing the signals; 
-  * ''fml_id'' is the id of the fml file sent to the agent to be performed;
+  * ''fml_id'' is the id of the FML file sent to the agent to be performed;
   * ''type'' is a value in ''start'', ''dead'', ''stopped'' and ''end'';
   * ''time'' is absolute time (time of GretaModular) in seconds;
   * ''id'' is the unique id of the Animations which was given by the module which have generated this Animation.

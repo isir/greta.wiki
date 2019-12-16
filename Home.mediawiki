@@ -1,4 +1,4 @@
-= GRETA: Embodied Conversational Agent =
+= Greta: Embodied Conversational Agent =
 
 [[http://greta.isir.upmc.fr/images/2/22/Greta_hello.png|right|200px]] 
 
@@ -19,7 +19,7 @@ You can find the [http://www.tsi.enst.fr/~pelachau/Greta/files/form.php installe
 
 == Content of the wiki pages ==
 The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see in the sidebar at right the wiki is divided in 4 areas:
-* '''''Getting started with GRETA''''': here you will find tutorials about how install the platform and getting start with it. It will give you a guide in the installation's steps and also examples to how use the platform, generate gestures, facial expressions, hand shapes and instances for interacion;
+* '''''Getting started with Greta''''': here you will find tutorials about how install the platform and getting start with it. It will give you a guide in the installation's steps and also examples to how use the platform, generate gestures, facial expressions, hand shapes and instances for interacion;
 * '''''Overview''''': in this section you will have more details about the main modules of the platform, what are thier functionalities and how to use them; 
 * '''''Projects''''': to have an idea of which project Greta is involved in;
 * '''''Others''''': you will find information about others modules

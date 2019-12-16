@@ -5,7 +5,7 @@ The main function of this module is to convert the stream of BVH data to BAP dat
   <img alt="drawing" width="600" src="https://user-images.githubusercontent.com/39828750/57930967-9c693680-78b7-11e9-9fbc-ccf401ce9eb4.png">
 </p>
 
-Examples of bhv file are stored in the folder ./bin/Examples/BvhMocap/
+Examples of bhv file are stored in the folder <GRETA_DIR>/bin/Examples/BvhMocap/
 
 The bvh file can have different agent's root position in the space and when you run different bhv file can you see the agent shift or disappear from the current camera view. To overcome this problem in the BVHFileReader interface there are three checkbox:
 (example of https://github.com/gretaproject/greta/blob/master/bin/Examples/BvhMocap/c-ladder.bvh and https://github.com/gretaproject/greta/blob/master/bin/Examples/BvhMocap/Dance.bvh run with any of the checkbox enabled https://youtu.be/Vxqv0W5gKTg)

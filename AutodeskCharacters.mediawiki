@@ -2,15 +2,15 @@ Voici la liste des paramètres qui ont servi à la créations des différents pe
 ==Paramettres de Generation==
 '''Name''' : Dépend du personnage<br>
 ''' Character Heigth''' : Dépend de la taille du personnage<br>
-''' Poly Resolutions''' :Pour VIB il ne faut que la plus haute résolution ('''High''')<br>
+''' Poly Resolutions''' :Pour Greta il ne faut que la plus haute résolution ('''High''')<br>
 '''Geometry''' : '''Triangles'''<br>
-'''Textures''' : '''Clothes''' c'est le minimum. les autres ne servent pas encore dans VIB.<br>
+'''Textures''' : '''Clothes''' c'est le minimum. les autres ne servent pas encore dans Greta.<br>
 '''Facial Expressions''' : '''Facial bone rig'''<br>
 '''Generate''' : Generic .fbx<br>
 '''Skeleton Resolution ''' : '''High'''<br>
 '''Character Orientation''' : Y-up
 
-== Importation dans vib ==
+== Importation dans Greta ==
 Il faut 3D studio max + un plugin d'exportation pour le format Ogre.
 Celui nécessaire ici est
 [http://www.ogre3d.org/tikiwiki/tiki-index.php?page=Easy+Ogre+Exporter|Easy Ogre Exporter]
@@ -25,8 +25,8 @@ De même, dans la catégorie Include/Inclure->Geometry/Géometrie l'option "Smoo
 Puis cliquer sur "OK". Le personnage apparaît dans la scène de 3D studio max et peut être maintenant exporté.
 
 ==== Expoter au format Ogre pour traitement. ====
-Ce qui sera exporté ne pourra pas être utilisable directement dans VIB. On exporte, dans un premier temps, une premier version :
-Dans <code><VIB>/bin/Player/Data/media/<nom du personnage></code> créez un répertoire nommé "export".
+Ce qui sera exporté ne pourra pas être utilisable directement dans Greta. On exporte, dans un premier temps, une premier version :
+Dans <code><GRETA_DIR>/bin/Player/Data/media/<nom du personnage></code> créez un répertoire nommé "export".
 Puis dans 3DS Max, Bouton "max"(toujours en haut à gauche)->export/exporter, sélectionnez ce nouveau répertoire. pour le nom du fichier, mettez ce que vous voulez (ça n'a pas d'importance). Par contre, pour le type de fichier, il faut choisir "Ogre Scene (*.SCENE)" qui correspond au plugin cité ci-dessus. Validez.
 Dans le popup "Easy Ogre Exporter" qui apparaît, les options doivent être :
 Sont notées en '''gras''' les valeurs importantes.
@@ -70,8 +70,8 @@ Cliquer sur "OK". Si un de vos répertoire contient des accents, il se peut que 
 Puis un popup de Warning apparaît : "Warning : Vertex found with more than 4 weights on : ....." Fermez se popup, ce n'est pas grave.
 Enfin, après quelques secondes de moulinette, apparaît le popup "Export done successfully." Fermez le, on en a fini avec 3D studio max.
 
-=== Dans Netbeans ===
-Ouvrez le projet '''CorrectionMesh''' (<code><VIB>/tools/CorrectionMesh</code>).<br>
+=== Dans NetBeans ===
+Ouvrez le projet '''CorrectionMesh''' (<code><Greta>/tools/CorrectionMesh</code>).<br>
 Editez la classe '''correctionmesh.AutodeskCharacter.java'''. Ce fichier contient un script qui va normaliser ce qui a été exporté précédemment.<br>
 Il y a plusieurs champs String. Ne vous en faites pas, il n'y en a que un ou deux à modifier :<br>
 * <code>static private String characterName = <nome du personnage></code> doit correspondre au répertoire contenant le sous-répertoire "export" de l’étape précédente
@@ -79,9 +79,9 @@ Il y a plusieurs champs String. Ne vous en faites pas, il n'y en a que un ou deu
 Une fois ces champs modifiés vous pouvez lancer le script soit en faisant shift+F6 soit en faisant clic droit->"Run File".<br>
 Le script est long car le maillage est gros et non optimisé. Il y a plus d'une centaine de Mo de texte à analyser et tout autant de vertex à optimiser... Prévoyez 5 bonnes minutes et ne vous en faite pas s'il reste bloqué un moment sur H_DDS_HighRes.mesh.xml, c'est normal c'est le plus gros fichier.
 
-=== Dans VIB ===
+=== Dans Greta ===
 ==== Nettoyage ====
-Une fois l’étape précédente terminée vous pouvez aller dans votre répertoire '''<VIB>/bin/Player/Data/media/<nom du personnage>'''.<br>
+Une fois l’étape précédente terminée vous pouvez aller dans votre répertoire '''<GRETA_DIR>/bin/Player/Data/media/<nom du personnage>'''.<br>
 Il doit contenir maintenant les fichiers :<br>
 *<type>.material
 *<type>.mesh
@@ -89,13 +89,13 @@ Il doit contenir maintenant les fichiers :<br>
 *et quelques textures
 le répertoire "export" ne sert plus à rien et vous pouvez le supprimer.
 
-Il est ensuite vivement conseillé de copier le contenu du fichier <type>.material sans la première ligne (import machin chose) dans le fichier '''<VIB>/bin/Player/Data/media/autodesk.material'''. Il faut mettre ce fameux contenu avant le dernier material nommé _Eye_trans. la raison est que la transparence est parfois mal gérée si Ogre parse ce dernier matériel avant celui que l'on vient de généré. Dans un tel cas, les yeux apparaissent blanc...<br>
+Il est ensuite vivement conseillé de copier le contenu du fichier <type>.material sans la première ligne (import machin chose) dans le fichier '''<GRETA_DIR>/bin/Player/Data/media/autodesk.material'''. Il faut mettre ce fameux contenu avant le dernier material nommé _Eye_trans. la raison est que la transparence est parfois mal gérée si Ogre parse ce dernier matériel avant celui que l'on vient de généré. Dans un tel cas, les yeux apparaissent blanc...<br>
 Il faut aussi faire attention aux doublons. Notamment dans le cas des personnages ayant plusieurs apparences, les cheveux sont dans des matériaux ayant toujours le même nom.
 Le fichier <type>.material ne vous sert plus à rien. Vous pouvez le supprimer.
 
 ==== Ajout dans le système ====
-Maintenant que l'on à notre joli mesh, il faut que VIB puisse l'utiliser.
-Allez dans le fichier '''<VIB>/bin/Player/Data/agentList.xml''', scrollez tout en bas et ajoutez-y ces quelques lignes :
+Maintenant que l'on à notre joli mesh, il faut que Greta puisse l'utiliser.
+Allez dans le fichier '''<GRETA_DIR>/bin/Player/Data/agentList.xml''', scrollez tout en bas et ajoutez-y ces quelques lignes :
 
 <agent name="<aspect>" type="autodesk" scale="1">
 	<all mesh="<nom du personnage>/<type>.mesh" />
@@ -106,7 +106,7 @@ La norme devrait-être <nom du personnage> pour une valeur par défaut, ou <nom 
 Il faut avoir impérativement une valeur par défaut puis des valeurs qualifiées ! La raison est que si quelqu'un ait envie de mettre comme ASPECT "janedoe.chapeau" dans sont fichier ini, celle-ci n'existant pas à ce jour, le player va chercher "janedoe.chapeau" et il ne la trouvera pas. Il va ensuite chercher "janedoe" sans sont chapeau et s'il ne la trouve pas il chargera "greta"... sacré bon en arrière !<br>
 On peut aussi, s'il on veut, faire du "janedoe.chapeau.bleu" avec ce même raisonnement... (ou "camille.patient.blue" pour certain ;) ).<br>
 
-Et voila, vous pouvez maintenant utiliser ce nouvel aspect dans VIB.
+Et voila, vous pouvez maintenant utiliser ce nouvel aspect dans Greta.
 
 == Camille ==
 ===Visage===

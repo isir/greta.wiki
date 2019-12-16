@@ -1,6 +1,6 @@
 # [[Home]]
 
-# Getting started with GRETA
+# Getting started with Greta
 [[Quick start]]
 
 * [[Build the java projects]]
@@ -13,7 +13,7 @@
 
 [[Create a new virtual character]]
 
-[[How to use Netbeans with Greta]]
+[[How to use NetBeans with Greta]]
 
 # Overview
 [[Greta Architecture]]

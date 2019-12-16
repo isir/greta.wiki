@@ -10,7 +10,7 @@ Humans are highly sensitive to their social partners’ gaze signals and adapt t
 
 We tried to create a simple model where the agent knows the user head position and can gaze at him/her according its amount of mutual gaze or gaze away times that can change according their personality. For example, a shy person could try to look less at the other person eyes and so have a less mutual gaze time and a more frequent gaze away behaviour. 
 
-In the actual model develop on GRETA the dutation of mutual gaze and gaze away are set by the platform user. 
+In the actual model develop on Greta the dutation of mutual gaze and gaze away are set by the platform user. 
 
 One problem is to understand if the user is gazing at the agent or not. Without any eyes trackier it can be difficult. One way could have been, use just the rotational angle of user head and setting a threshold that decides if the user gaze at the agent or not. The way it is actually done it is different.  We should take into account that the user head can be rotate and shift from the central position and still gazing at the agent. Therefore, using just the rotation we lose information. To have a better understanding of user gazing direction, both user head position and head rotation are used. 
 The head position it is used to calculate the head angle that the user should have to look at the agent face. The angle computed from the user head position is then compared with the actual head rotation extract by the camera. If the two angles are similar, the user is looking at the agent and viceversa.  
@@ -47,7 +47,7 @@ In order to make the virtual agent gazing at the external user the basic configu
   <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/59755815-e2376700-9288-11e9-9b7d-6a17f2cfe495.png">
 </p>
 
-The **ActiveMQBroker** need to be add to create a ActiveMQ connection that the **SSITranslator** module can use to receive xml message (example xml message https://github.com/gretaproject/greta/blob/master/bin/Examples/SSI/SSI-Sample-Input.xml) about the user info from an external software. Every software that can use ActiveMQ and send information about head position, head rotation, voice intensity of the user can be used to communicate with GRETA platform via SSITranslator module. 
+The **ActiveMQBroker** need to be add to create a ActiveMQ connection that the **SSITranslator** module can use to receive xml message (example xml message https://github.com/gretaproject/greta/blob/master/bin/Examples/SSI/SSI-Sample-Input.xml) about the user info from an external software. Every software that can use ActiveMQ and send information about head position, head rotation, voice intensity of the user can be used to communicate with Greta platform via SSITranslator module. 
 
 The **User** module receive the information about the user and does some transformation. Through the User module interface can be set the position of the camera respect to the actual position of Agent face. Let's imagine the webcam is over a huge screen while the agent face is in the centre of the screen. This difference can make the agent look in wrong direction because the position and the rotation of user head are computed considering the position of the camera.  
 

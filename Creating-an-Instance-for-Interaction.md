@@ -2,7 +2,7 @@
 - [Creating a New Instance for interaction](#heading)
 - [Designing a new multi-modal interaction episode](#heading-1)
   * [GRETA feeling GREAT](#sub-heading-1)
-  * [Making GRETA count](#sub-heading-1)
+  * [Making Greta count](#sub-heading-1)
     * [Creating the 'Great' gesture](#sub-heading-2)
     * [Creating the XML file](#sub-heading-2)
     * [Defining the lexicon pair](#sub-heading-2)
@@ -14,7 +14,7 @@
 
 Now we can use the newly created expression and gesture to create a new sample interaction. To use the newly added gestures and expressions, we have to define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
 
-Open ``bin/BehaviorPlanner/IntentionLexicon/lexicon{_<character>}.xml``, manually add the gesture as follows:
+Open ``<GRETA_DIR>/bin/BehaviorPlanner/IntentionLexicon/lexicon{_<character>}.xml``, manually add the gesture as follows:
 
 ```xml
 <behaviorset name="{type}-{name}">
@@ -45,8 +45,8 @@ Here is an example:
 </behaviorset>
 ```
 
-- Whenever you do a change in a Library, you need to reload the GRETA-Platform to be able to manipulate it. Libraries are loaded into the system only when it is first run.
-- Reload the GRETA platform to access the newly added gesture and expression.
+- Whenever you do a change in a Library, you need to reload the Greta-Platform to be able to manipulate it. Libraries are loaded into the system only when it is first run.
+- Reload the Greta platform to access the newly added gesture and expression.
 - Now, to create a new interaction, create a copy of the 1-Welcome.xml file and try changing the existing gesture and emotion to the newly created ones.
 
 Here is an example,
@@ -62,7 +62,7 @@ Here is an example,
 
 # Designing a new multi-modal interaction episode
 
-Let&#39;s try to build a more complex instance for multimodal interaction that involves hand gestures, hand shapes, speech and facial expressions together. For a reference, go and watch the video on &#39;Common french gestures&#39; and try to make GRETA character do one of the gestures while speaking in French.
+Let&#39;s try to build a more complex instance for multimodal interaction that involves hand gestures, hand shapes, speech and facial expressions together. For a reference, go and watch the video on &#39;Common french gestures&#39; and try to make Greta character do one of the gestures while speaking in French.
 
 Here&#39;s the link to the video : [https://youtu.be/tn2kew1FiWw](https://youtu.be/tn2kew1FiWw)
 
@@ -70,7 +70,7 @@ Here&#39;s the link to the video : [https://youtu.be/tn2kew1FiWw](https://youtu.
 
 Let&#39;s go with the &#39;feeling great&#39; gesture and try to build a better interaction involving this gesture.
 
-We will create an instance where GRETA asks the user to count from one to three together and ends the interaction with the &#39;great&#39; gesture.
+We will create an instance where Greta asks the user to count from one to three together and ends the interaction with the &#39;great&#39; gesture.
 
 Here&#39;s the dialogue for the speech:
 
@@ -93,20 +93,20 @@ To design the interaction, it is better to break down the script into blocks tha
 5. **[**Performative=Count**] Three.**
 6. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
 
-## Making GRETA count
+## Making Greta count
 
-For the instances from 1 - 2 you can find predefined gestures in the GRETA platform. So let&#39;s try to create few new gestures in GRETA that involves both arm movements and handshape manipulations.
+For the instances from 1 - 2 you can find predefined gestures in the Greta platform. So let&#39;s try to create few new gestures in Greta that involves both arm movements and handshape manipulations.
 
-To make GRETA count using fingers, we have to define the handshapes with one, two and three fingers respectively using the handshape editor.
+To make Greta count using fingers, we have to define the handshapes with one, two and three fingers respectively using the handshape editor.
 
 - To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
 - The hand shape, in this case, refers only to the finger positions. To create a new shape, do the following:
-- Open ``bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
-- Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
+- Open ``<GRETA_DIR>/bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
+- Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the Greta.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 ![image](https://user-images.githubusercontent.com/39828754/47734571-d56af200-dc6a-11e8-94d2-5eb3c0f86d1d.png)
 
-After creating the handshapes, make sure you reload GRETA to make the changes effective.
+After creating the handshapes, make sure you reload Greta to make the changes effective.
 
 ![capture_3916879_3](https://user-images.githubusercontent.com/39828754/47786215-5d083d80-dd0b-11e8-922e-f58de52b819b.png)
 
@@ -244,8 +244,8 @@ Let's start with the Handshape editor first and try to create the 'thumbs up' sh
 
 - To edit the handshape graphically, add the HandShape Editor module from the 'Tools' category and connect it to the  MPEG4 Animatable block.
 - The hand shape, in this case, refers only to the finger positions. To create a new shape, do the following:
-- Open ``bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
-- Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the GRETA.
+- Open ``<GRETA_DIR>/bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
+- Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the Greta.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 
 Here's the XML equivalent of the handshape;
@@ -368,7 +368,7 @@ Go on and create a new blank xml file for the new interaction. The XML file cont
 
 ```xml
 <bml>
-	<speech id="s1" start="0.0" language="english" voice="openmary" type="SAPI4" text="">
+	<speech id="s1" start="0.0" language="english" voice="marytts" type="SAPI4" text="">
 		<description level="1" type="gretabml">
 			<reference>tmp/from-fml-apml.pho</reference>
 		</description>
@@ -405,7 +405,7 @@ We will use the following gestures and facial expressions for creating the inter
 5. **[**Performative=Count**] Three.**
 6. **[**Performative=Compliment**][**Emotion=Blend of Surprise and Happy**] Great**
 
-Now, let's write the fml for the same.
+Now, let's write the FML for the same.
 ```xml
 <fml>
 	<performative id="p1" type="Greeting" start="s1:tm1" end="s1:tm2" importance="1.0"/>	
@@ -472,7 +472,7 @@ Now let us define the lexicon pair (Communicative act, multimodal behavior) in `
         </behaviorset>
 ```
 
-Now that everything is defined, you can go send the newly created XML to GRETA and see the output.
+Now that everything is defined, you can go send the newly created XML to Greta and see the output.
 
 Here&#39;s the video of the final result: [https://youtu.be/VcaYTNdeSfE](https://youtu.be/VcaYTNdeSfE)
 
@@ -480,7 +480,7 @@ Here&#39;s the video of the final result: [https://youtu.be/VcaYTNdeSfE](https:/
 
 - To record a video: Use the CaptureController and VideoCaptureOutput modules to record the video of the player output. Connect the CaptureController to PlayerOgre and XuggleVideoCapture modules to start recording. Go to capture controller: press &#39;video&#39;. It starts recording right away. You then need to run the FML file from FML File reader. Once the FML file is over, press Stop on the Capture Controller. An AVI file is saved in the main directory of the software.
 - Do version the code. There is no undo function and most of the settings are saved in the project as text files. The easiest way to restore your project after you do something bad is by having it versioned in the first place, and then wiping out your destructive changes.
-- After you edit an XML file manually (except the FML file), you have to restart GRETA. GRETA loads those XMLs while GRETA is being started. Therefore, your changes on the XML file(s) are not going to be detected by GRETA unless you restart GRETA. The FML files are the exception of this rule.
-- Sample videos of GRETA
+- After you edit an XML file manually (except the FML file), you have to restart Greta. Greta loads those XMLs while Greta is being started. Therefore, your changes on the XML file(s) are not going to be detected by Greta unless you restart Greta. The FML files are the exception of this rule.
+- Sample videos of Greta
 
 Side camera view : [https://youtu.be/AU1zmMaYgIc](https://youtu.be/AU1zmMaYgIc)

@@ -107,7 +107,7 @@ There are two characters (Camille and DefaultCharacter) available on the GitHub 
 
 ## INI Manager 
 
-This module contains information stored in “vib.ini” file (see Figure 8). It displayed the info about all characters’ path file, external TTS software (OpenMary and Cereproc) and Ogre3D engine, etc.  All data contained in INIManager module are accessible by any of the other modules.  
+This module contains information stored in “Greta.ini” file (see Figure 8). It displayed the info about all characters’ path file, external TTS software (MaryTTS and CereProc) and Ogre3D engine, etc.  All data contained in INIManager module are accessible by any of the other modules.  
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/39828750/47793217-15d77800-dd1e-11e8-8838-3736b783accd.png">
