@@ -20,8 +20,8 @@ You need 4 modules in the Greta Modular GUI in addition to those which are basic
 
 === A) Open the pre-defined configuration file ===
 
-* Copy-paste the file ``\<GRETA_DIR>/bin/Projects/A11/ModularConfigs/AppreciationGeneratorConfiguration.xml`` in the directory ``\<GRETA_DIR>/bin/``. Do not commit this file on the SVN repository.
-* Click on <code>Fichier -> Ouvrir</code>, and select the file ``\<GRETA_DIR>/bin/AppreciationGeneratorConfiguration.xml``
+* Copy-paste the file <code><GRETA_DIR>/bin/Projects/A11/ModularConfigs/AppreciationGeneratorConfiguration.xml</code> in the directory <code><GRETA_DIR>/bin/</code>. Do not commit this file on the SVN repository.
+* Click on <code>Fichier -> Ouvrir</code>, and select the file <code><GRETA_DIR>/bin/AppreciationGeneratorConfiguration.xml</code>
 
 === B) Make your own configuration file ===
 
@@ -56,18 +56,18 @@ When you click on the Appreciation Generator in the Modular GUI, you can see sev
 * '''Policy for the generation of agent's sentences''': the Appreciation Generator is able to generate appreciation sentences about topics. You can choose between appreciation sentences with other-repetition, appreciation sentences without other-repetitions, or no appreciation sentence at all. In the last case, a default sentence will be played. You can specify the default sentence in the DISCO scenario.
 * '''Show user's engagement statistics''': when this box is checked, it displays a window giving information in real-time about the length of user's speaking turns, and the engagement level which is computed.
 * '''Enable the detection of user's appreciations (WOZ)''': this option displays a window allowing an expert for detecting appreciations in user's speech (Wizard-Of-Oz). The expert can click on two buttons: one when a negative appreciation is detected, and one when a positive appreciation is detected. This input is used by the Appreciation Generator Module to control agent's behaviours when it is in listener mode.
-* '''Agent's preferences -> Choose File...''': this button allows you to choose the file from which agent's preferences must be read. You can find an example file at the location ``\<GRETA_DIR>/bin/Projects/A11/ParameterFiles/agentPreferencesForObjects.xml``.
-* '''Objects description -> Choose File...''': this button allows you to choose the file from which objects description must be read. You can find an example file at the location ``\<GRETA_DIR>/bin/Projects/A11/ParameterFiles/objectsAndCharactersDescription.xml``
+* '''Agent's preferences -> Choose File...''': this button allows you to choose the file from which agent's preferences must be read. You can find an example file at the location <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/agentPreferencesForObjects.xml</code>.
+* '''Objects description -> Choose File...''': this button allows you to choose the file from which objects description must be read. You can find an example file at the location <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/objectsAndCharactersDescription.xml</code>
 * '''Save logs in directory''': this button allows to save the logs of user's engagement statistics in the chosen directory. It should be used at the end of the interaction. It saves the chart of user's statistics, and a csv file recording the length of each user's turn.
 
 == Using a DISCO scenario calling the Appreciation Generator ==
 
-An example of a DISCO scenario calling the Appreciation Generator module can be found in the directory ``\<GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/DemoAppreciationGenerator``. To launch this scenario with Greta, you should first add the required modules as explained above in the Section "Including the Appreciation Generator Module with the Greta Modular GUI". Make sure that you have added the components required for the speech synthesis and the animation of the agent.
+An example of a DISCO scenario calling the Appreciation Generator module can be found in the directory <code><GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/DemoAppreciationGenerator</code>. To launch this scenario with Greta, you should first add the required modules as explained above in the Section "Including the Appreciation Generator Module with the Greta Modular GUI". Make sure that you have added the components required for the speech synthesis and the animation of the agent.
 
 Then, proceed with the following steps:
-* configure the Greta.ini file in the ``\<GRETA_DIR>/bin/</code> directory such as <code>DISCO_FML_PATH = ./``
+* configure the Greta.ini file in the <code><GRETA_DIR>/bin/</code> directory such as <code>DISCO_FML_PATH = ./</code>
 * run Modular, and click on the DiscoPlanner Module in the Greta GUI. You should now see the DiscoPlanner window. It is inserted at the bottom of the GUI Modular window, or displayed as a separate window.
-* choose the DISCO scenario to launch with <code>Ouvrir</code>. Select ``\<GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.xml``
+* choose the DISCO scenario to launch with <code>Ouvrir</code>. Select <code><GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.xml</code>
 * click on <code>Envoyer</code> to send the scenario files to the DISCO dialogue Manager
 
 [[http://greta.isir.upmc.fr/images/0/06/SelectFileInDiscoPlanner.png|100%]]
@@ -78,14 +78,14 @@ Then, proceed with the following steps:
 == Configure the database ==
 
 Two types of database files are needed for the Appreciation Generator Module:
-* '''object description file''': an xml file containing the description of the different objects discussed in the dialogue scenario, on which an appreciation task could be triggered. This file should be formatted as the file you can find in ``\<GRETA_DIR>/bin/Projects/A11/ParameterFiles/objectsAndCharactersDescription.xml``.
-* '''agent's preferences file''': an xml file containing agent's preferences for objects. This file should be formatted as the file you can find in ``\<GRETA_DIR>/bin/Projects/A11/ParameterFiles/agentPreferencesForObjects.xml``. An object referenced in the '''agent's preference file''' should be included in the '''object description file'''.
+* '''object description file''': an xml file containing the description of the different objects discussed in the dialogue scenario, on which an appreciation task could be triggered. This file should be formatted as the file you can find in <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/objectsAndCharactersDescription.xml</code>.
+* '''agent's preferences file''': an xml file containing agent's preferences for objects. This file should be formatted as the file you can find in <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/agentPreferencesForObjects.xml</code>. An object referenced in the '''agent's preference file''' should be included in the '''object description file'''.
 
 == Writing a DISCO scenario that uses the Appreciation Generator ==
 
 The Appreciation Generator is tightly coupled with the DISCO Dialogue Manager. When you write a DISCO scenario file (.d4g.xml) that you want to use with the Appreciation Generator Module, you have to write specific information in that file. In order to help you to write your own scenario, open these two example files in a text editor: 
-* ``\<GRETA_DIR>/bin/Common/Data/DiscoScenarios/A11Project/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.d4g.xml``
-* ``\<GRETA_DIR>/bin/Common/Data/DiscoScenarios/A11Project/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.properties``
+* <code><GRETA_DIR>/bin/Common/Data/DiscoScenarios/A11Project/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.d4g.xml</code>
+* <code><GRETA_DIR>/bin/Common/Data/DiscoScenarios/A11Project/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.properties</code>
 
 === Step 1: write the Appreciation Task. ===
 
@@ -120,7 +120,7 @@ This task is composed of 4 speaking turns. The 4th speaking turn is a user turn 
  
 You can modify this task in order to change user's possible answers. In this case, be sure to:
 * pass the correct parameters to the <code>generateAppreciation</code> method (see Javadoc for details)
-* add the appreciation words in the lexicon of appreciation words <code>appreciationWordsLexicon.xml</code>, located in the source code of the Appreciation Generator Module (``\<GRETA_DIR>/auxiliary/AppreciationGenerator/src/greta/auxiliary/apprgenerator/database/appreciationWordsLexicon.xml``).
+* add the appreciation words in the lexicon of appreciation words <code>appreciationWordsLexicon.xml</code>, located in the source code of the Appreciation Generator Module (<code><GRETA_DIR>/auxiliary/AppreciationGenerator/src/greta/auxiliary/apprgenerator/database/appreciationWordsLexicon.xml</code>).
 
 === Step 2: write the tasks corresponding to the decision process of the Appreciation Generator Module. ===
 

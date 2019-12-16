@@ -49,7 +49,7 @@ The category represents the type of gesture.  It should be a single word, all lo
 </gesture>
 ```
 
-- The newly created gesture will be saved in ``\<GRETA_DIR>/bin/BehaviorRealizer/gestuary.xml`` file. New gestures can be defined in this file using an xml description of the gestures.
+- The newly created gesture will be saved in <code><GRETA_DIR>/bin/BehaviorRealizer/gestuary.xml</code> file. New gestures can be defined in this file using an xml description of the gestures.
 
 - Navigation
   - To adjust your 3D view:

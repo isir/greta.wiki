@@ -8,7 +8,7 @@ Installation:
 # Install NetBeans https://netbeans.org/downloads/ version all
 
 Configuration files modification
-# Open ``\<GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_DX9.cfg`` and ``\<GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_OpenGL.cfg``
+# Open <code><GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_DX9.cfg</code> and <code><GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_OpenGL.cfg</code>
 # Change "PluginFolder" value to absolute path
 
 NetBeans configuration :
@@ -29,9 +29,9 @@ Make this step only once.
 Make this step only once.
 #In the NetBeans menu, choose "Tools" -> "Templates" to open the template manager
 # select the "Licenses" folder and clic on "Add..." button
-# choose the file ``\<GRETA_DIR>/license-greta.txt``
+# choose the file <code><GRETA_DIR>/license-greta.txt</code>
 # select the "Licenses" folder and clic on "Add..." button
-# choose the file ``\<GRETA_DIR>/license-greta-auxiliary.txt``
+# choose the file <code><GRETA_DIR>/license-greta-auxiliary.txt</code>
 If you don't do it, you will have some (benign) error when creating a new class.
 
 ==Create a library==
@@ -89,9 +89,9 @@ javac.target=1.6
 # to add an existing Greta projet :
 #* clic on "Add Project..." button
 #* choose the good one
-#* check if the corresponding jar is in a good folder (``\<GRETA_DIR>/bin/Common/Lib/Internal`` for libraries, ``\<GRETA_DIR>/bin`` for executables) else it's probably necessary to change the target project ([[HowToUseNetbeansWithGreta#Template_to_include_the_license_in_the_code|here]] or [[HowToUseNetbeansWithGreta#Create_a_library|here]])
+#* check if the corresponding jar is in a good folder (<code><GRETA_DIR>/bin/Common/Lib/Internal</code> for libraries, <code><GRETA_DIR>/bin</code> for executables) else it's probably necessary to change the target project ([[HowToUseNetbeansWithGreta#Template_to_include_the_license_in_the_code|here]] or [[HowToUseNetbeansWithGreta#Create_a_library|here]])
 # to add an external jar :
-#* make sure that this one is in ``\<GRETA_DIR>/bin/Common/Lib/External/`` folder
+#* make sure that this one is in <code><GRETA_DIR>/bin/Common/Lib/External/</code> folder
 #* clic on "Add JAR/Folder" button
 #* choose the good one (in the good folder)
 #* before validating you choice, select "Relative Path"
