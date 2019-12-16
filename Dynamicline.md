@@ -21,7 +21,7 @@ The computation of the agent’s **Dynamicline consists in “applying”** some
 
 ## How to use the Dynamicline in Greta
 
-The Dynamicline xml file is stored in the folder <code><GRETA_DIR>/bin/BehaviorPlanner/Qualifier/</code>. In the file can be added the matematical operations to perform over the parameters for a specific intention.
+The Dynamicline xml file is stored in the folder ``<GRETA_DIR>/bin/BehaviorPlanner/Qualifier/``. In the file can be added the matematical operations to perform over the parameters for a specific intention.
 
 Below an example of behavior qualifier for an intention:
 
@@ -37,7 +37,7 @@ The behavior qualifier below allow to _ADD_ a value of _100_ to the exixting bas
   <img lt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/52063252-88046680-2572-11e9-97cc-96500b7fd3fd.png">
 </p> 
 
-In the character .ini files (<code><GRETA_DIR>/bin/Common/Data/characters/</code>) can be possible the qualifier file to consider for the dinamicline. In these file should be the attribute QUALIFIER. If the QUALIFIER isn't in the character specific ini file, it will be in default.ini file. So for all the characters is take the default qualifier. 
+In the character .ini files (``<GRETA_DIR>/bin/Common/Data/characters/``) can be possible the qualifier file to consider for the dinamicline. In these file should be the attribute QUALIFIER. If the QUALIFIER isn't in the character specific ini file, it will be in default.ini file. So for all the characters is take the default qualifier. 
 
 But if you want to specify a different qualifier you can add the attribute QUALIFIER to the character .ini file and assign to it the qualifier the file path, like in the example below
 

@@ -12,9 +12,9 @@
 
 # Creating a New Instance for interaction
 
-Now we can use the newly created expression and gesture to create a new sample interaction. To use the newly added gestures and expressions, we have to define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
+Now we can use the newly created expression and gesture to create a new sample interaction. To use the newly added gestures and expressions, we have to define the lexicon pair (Communicative act, multimodal behavior) in ``<GRETA_DIR>/bin/BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
 
-Open <code><GRETA_DIR>/bin/BehaviorPlanner/IntentionLexicon/lexicon{_<character>}.xml</code>, manually add the gesture as follows:
+Open ``<GRETA_DIR>/bin/BehaviorPlanner/IntentionLexicon/lexicon{_<character>}.xml``, manually add the gesture as follows:
 
 ```xml
 <behaviorset name="{type}-{name}">
@@ -101,7 +101,7 @@ To make Greta count using fingers, we have to define the handshapes with one, tw
 
 - To edit the handshape graphically, add the HandShape Editor module from the &#39;Tools&#39; category and connect it to the  MPEG4 Animatable block .
 - The hand shape, in this case, refers only to the finger positions. To create a new shape, do the following:
-- Open <code><GRETA_DIR>/bin/BehaviorRealizer/AnimationLexicon/HandShape.xml</code>
+- Open ``<GRETA_DIR>/bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the Greta.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 ![image](https://user-images.githubusercontent.com/39828754/47734571-d56af200-dc6a-11e8-94d2-5eb3c0f86d1d.png)
@@ -179,7 +179,7 @@ Here's the XML equivalent for the handshapes for counting :
 You can also try to create your own handshapes in the Handshape Editor window.
 
 Once you have created the handshapes, open the GestureEditor window to create the gestures for the same. 
-- The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file.
+- The newly created gesture will be saved in ``<GRETA_DIR>/bin/BehaviorRealizer/gestuary.xml`` file.
 
 For example, the XML description for the gesture for the counting positions are as follows:
 
@@ -244,7 +244,7 @@ Let's start with the Handshape editor first and try to create the 'thumbs up' sh
 
 - To edit the handshape graphically, add the HandShape Editor module from the 'Tools' category and connect it to the  MPEG4 Animatable block.
 - The hand shape, in this case, refers only to the finger positions. To create a new shape, do the following:
-- Open <code><GRETA_DIR>/bin/BehaviorRealizer/AnimationLexicon/HandShape.xml</code>
+- Open ``<GRETA_DIR>/bin/BehaviorRealizer/AnimationLexicon/HandShape.xml``
 - Copy one of the hand shape, paste it after the last hand shape, give it a new name, and save the XML file and restart the Greta.
 - Back to the Hand Shape Editor, choose the hand shape you have created, and start playing around with the joints there.
 
@@ -279,7 +279,7 @@ Now, open the GestureEditor window and start editing the gesture. To make the ch
 
 To add a new stroke, go to Gesture&gt; Add Keyframe. Select the appropriate handshapes for each stroke and complete the gesture editing.
 
-- The newly created gesture will be saved in ``BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
+- The newly created gesture will be saved in ``<GRETA_DIR>/bin/BehaviorRealizer/gestuary.xml`` file. New gestures can also be defined in this file using an xml description of the gestures.
 
 Example:
 ```xml
@@ -421,7 +421,7 @@ Now, let's write the FML for the same.
 
 ### Defining the lexicon pair
 
-Now let us define the lexicon pair (Communicative act, multimodal behavior) in ``BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
+Now let us define the lexicon pair (Communicative act, multimodal behavior) in ``<GRETA_DIR>/bin/BehaviorPlanner/IntentionLexicon/lexicon_Camille.xml``.
 ```xml
         <behaviorset name="performative-Greeting">
 		<signals>

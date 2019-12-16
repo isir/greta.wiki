@@ -22,7 +22,7 @@ Note that each file you want to convert has to be in the same folder of OgreXMLC
 
 ## How add the object in Greta Environment
 
-<code><GRETA_DIR>/bin/Player/Data/objectList.ini</code> --> every object (file .mesh) you want to create has to be put inside the environment and so has to be add in this list, giving it an id (i.e. object.chair) and write its path.
+``<GRETA_DIR>/bin/Player/Data/objectList.ini`` --> every object (file .mesh) you want to create has to be put inside the environment and so has to be add in this list, giving it an id (i.e. object.chair) and write its path.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/39828750/48547342-ac816880-e8ca-11e8-8c9c-2795e0bf8b18.png">

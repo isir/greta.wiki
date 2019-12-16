@@ -76,18 +76,18 @@ A module is defined inside <code><modules></code> by a markup <code><module></co
 * '''''get_on''''' : the object on which the <code>get</code> method is called. Values are <code>object</code> or <code>frame</code>.
 ''exemple 1 :''
 <source lang="xml">
-<module name="LogPrinter" style="GretaDefault" restrict="1" >
+<module name="LogPrinter" style="DEFAULT" restrict="1" >
     <object class="greta.core.util.log.LogPrinter" lib_id="greta_modular" />
 </module>
 </source>
 This module, named <code>LogPrinter</code> can be instanciated only once (<code>restrict="1"</code>). When it is instancated, two objects are created :
 * an instance of the class <code>greta.core.util.log.LogPrinter</code> defined in the library called <code>greta_modular</code>.
-* a cell in the graph with the style called <code>GretaDefault</code>.
+* a cell in the graph with the style called <code>DEFAULT</code>.
 No frame and no parameter are used with this module.
 
 ''exemple 2 :''
 <source lang="xml">
-<module name="LogFrame" style="GretaDefault" >
+<module name="LogFrame" style="DEFAULT" >
     <description>Displays the logs in a window.</description>
     <object class="greta.application.modular.controls.DocOutput" lib_id="greta_modular" />
     <frame type="frame" class="greta.application.modular.controls.DocOutputFrame" lib_id="greta_modular">
@@ -101,7 +101,7 @@ No frame and no parameter are used with this module.
 This module, named <code>LogFrame</code> can be instanciated as many times as it is desired (implicit <code>restrict="0"</code>). When it is instancated, three objects are created :
 * an instance of the class <code>greta.application.modular.controls.DocOutput</code> defined in the library called <code>greta_modular</code>. Used as the main object.
 * an instance of the class <code>greta.application.modular.controls.DocOutputFrame</code> defined in the library called <code>greta_modular</code>. Used as a frame.
-* a cell in the graph with the style called <code>GretaDefault</code>.
+* a cell in the graph with the style called <code>DEFAULT</code>.
 After instanciations, the program will execute the equivalent of this code:
 <source lang="java">
 frame.setDocOutput(object);
@@ -199,7 +199,7 @@ You can add an other style adding a markup <code><style></code> in <code><styles
 * '''''color''''' : ''Optional''. the color in hexadecimal. the default value is <code>0xFDFDFD</code>.
 ''exemple :''
 <source lang="xml">
-<style name="GretaDefault" color="0xCCCCFF" />
+<style name="DEFAULT" color="0xCCCCFF" />
 </source>
 
 = gretaModular.xsd =

@@ -26,7 +26,7 @@ Puis cliquer sur "OK". Le personnage apparaît dans la scène de 3D studio max e
 
 ==== Expoter au format Ogre pour traitement. ====
 Ce qui sera exporté ne pourra pas être utilisable directement dans Greta. On exporte, dans un premier temps, une premier version :
-Dans <code><GRETA_DIR>/bin/Player/Data/media/<nom du personnage></code> créez un répertoire nommé "export".
+Dans ``<GRETA_DIR>/bin/Player/Data/media/<nom du personnage>`` créez un répertoire nommé "export".
 Puis dans 3DS Max, Bouton "max"(toujours en haut à gauche)->export/exporter, sélectionnez ce nouveau répertoire. pour le nom du fichier, mettez ce que vous voulez (ça n'a pas d'importance). Par contre, pour le type de fichier, il faut choisir "Ogre Scene (*.SCENE)" qui correspond au plugin cité ci-dessus. Validez.
 Dans le popup "Easy Ogre Exporter" qui apparaît, les options doivent être :
 Sont notées en '''gras''' les valeurs importantes.
@@ -71,7 +71,7 @@ Puis un popup de Warning apparaît : "Warning : Vertex found with more than 4 we
 Enfin, après quelques secondes de moulinette, apparaît le popup "Export done successfully." Fermez le, on en a fini avec 3D studio max.
 
 === Dans NetBeans ===
-Ouvrez le projet '''CorrectionMesh''' (<code><GRETA_DIR>/tools/CorrectionMesh</code>).<br>
+Ouvrez le projet '''CorrectionMesh''' (``<GRETA_DIR>/tools/CorrectionMesh``).<br>
 Editez la classe '''correctionmesh.AutodeskCharacter.java'''. Ce fichier contient un script qui va normaliser ce qui a été exporté précédemment.<br>
 Il y a plusieurs champs String. Ne vous en faites pas, il n'y en a que un ou deux à modifier :<br>
 * <code>static private String characterName = <nome du personnage></code> doit correspondre au répertoire contenant le sous-répertoire "export" de l’étape précédente
@@ -81,7 +81,7 @@ Le script est long car le maillage est gros et non optimisé. Il y a plus d'une 
 
 === Dans Greta ===
 ==== Nettoyage ====
-Une fois l’étape précédente terminée vous pouvez aller dans votre répertoire <code><GRETA_DIR>/bin/Player/Data/media/<nom du personnage></code>.<br>
+Une fois l’étape précédente terminée vous pouvez aller dans votre répertoire ``<GRETA_DIR>/bin/Player/Data/media/<nom du personnage>``.<br>
 Il doit contenir maintenant les fichiers :<br>
 *<type>.material
 *<type>.mesh
@@ -89,13 +89,13 @@ Il doit contenir maintenant les fichiers :<br>
 *et quelques textures
 le répertoire "export" ne sert plus à rien et vous pouvez le supprimer.
 
-Il est ensuite vivement conseillé de copier le contenu du fichier <type>.material sans la première ligne (import machin chose) dans le fichier <code><GRETA_DIR>/bin/Player/Data/media/autodesk.material</code>. Il faut mettre ce fameux contenu avant le dernier material nommé _Eye_trans. la raison est que la transparence est parfois mal gérée si Ogre parse ce dernier matériel avant celui que l'on vient de généré. Dans un tel cas, les yeux apparaissent blanc...<br>
+Il est ensuite vivement conseillé de copier le contenu du fichier <type>.material sans la première ligne (import machin chose) dans le fichier ``<GRETA_DIR>/bin/Player/Data/media/autodesk.material``. Il faut mettre ce fameux contenu avant le dernier material nommé _Eye_trans. la raison est que la transparence est parfois mal gérée si Ogre parse ce dernier matériel avant celui que l'on vient de généré. Dans un tel cas, les yeux apparaissent blanc...<br>
 Il faut aussi faire attention aux doublons. Notamment dans le cas des personnages ayant plusieurs apparences, les cheveux sont dans des matériaux ayant toujours le même nom.
 Le fichier <type>.material ne vous sert plus à rien. Vous pouvez le supprimer.
 
 ==== Ajout dans le système ====
 Maintenant que l'on à notre joli mesh, il faut que Greta puisse l'utiliser.
-Allez dans le fichier <code><GRETA_DIR>/bin/Player/Data/agentList.xml</code>, scrollez tout en bas et ajoutez-y ces quelques lignes :
+Allez dans le fichier ``<GRETA_DIR>/bin/Player/Data/agentList.xml``, scrollez tout en bas et ajoutez-y ces quelques lignes :
 
 <agent name="<aspect>" type="autodesk" scale="1">
 	<all mesh="<nom du personnage>/<type>.mesh" />
