@@ -24,7 +24,7 @@ Make sure that you can run Java programs (needed for running Greta) and that you
 * Open the downloaded project with Unity (in the Unity dialog select the folder where you have downloaded the project)
 
 === Setup Greta ===
-You only need to run Modular and open the configuration file located at: ''<GRETA_DIR>/bin/GretaUnity-Simple.xml''
+You only need to run Modular and open the configuration file located at: <code><GRETA_DIR>/bin/GretaUnity-Simple.xml</code>
 
 == Run the Demo == 
 In order to run the demo you need to follow, in this exact order, the following steps:
@@ -47,7 +47,7 @@ In order to run the demo you need to follow, in this exact order, the following 
 * R: reset camera position
 
 === Demo FMLs ===
-Using the FMLSender in modular you can play the following demo FML files located at ''<GRETA_DIR>/bin/Examples/DemoEN/'':
+Using the FMLSender in modular you can play the following demo FML files located at <code><GRETA_DIR>/bin/Examples/DemoEN/</code>:
 *1-Welcome.xml
 *2-SeeYou.xml
 

@@ -65,7 +65,7 @@ When you click on the Appreciation Generator in the Modular GUI, you can see sev
 An example of a DISCO scenario calling the Appreciation Generator module can be found in the directory <code><GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/DemoAppreciationGenerator</code>. To launch this scenario with Greta, you should first add the required modules as explained above in the Section "Including the Appreciation Generator Module with the Greta Modular GUI". Make sure that you have added the components required for the speech synthesis and the animation of the agent.
 
 Then, proceed with the following steps:
-* configure the Greta.ini file in the <GRETA_DIR>/bin directory such as <code>DISCO_FML_PATH = ./</code>
+* configure the Greta.ini file in the <code><GRETA_DIR>/bin/</code> directory such as <code>DISCO_FML_PATH = ./</code>
 * run Modular, and click on the DiscoPlanner Module in the Greta GUI. You should now see the DiscoPlanner window. It is inserted at the bottom of the GUI Modular window, or displayed as a separate window.
 * choose the DISCO scenario to launch with <code>Ouvrir</code>. Select <code><GRETA_DIR>/bin/Projects/A11/DiscoScenarios/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.xml</code>
 * click on <code>Envoyer</code> to send the scenario files to the DISCO dialogue Manager

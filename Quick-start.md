@@ -55,6 +55,6 @@ If you try to run one of the already existent configuration and the system crush
 
 Once you did these you can try to run again the Modular.jar and open one of the configuration. 
 
-If the platform still crush you can open the file <GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_OpenGL.cfg and comment the line where you have “Plugin=Plugin_CgProgramManager” (to comment the line you just have to put # at the beginning of the row).
+If the platform still crush you can open the file <code><GRETA_DIR>/bin/Player/Lib/External/Win64/Plugins_OpenGL.cfg</code> and comment the line where you have “Plugin=Plugin_CgProgramManager” (to comment the line you just have to put # at the beginning of the row).
 
 TEST

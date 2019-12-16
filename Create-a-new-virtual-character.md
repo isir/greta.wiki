@@ -40,7 +40,7 @@ Include --> Geometry --> select: "Smoothing Grooups"
 </p>
 
 Select "OK" and you will see the agent on 3ds max scene. Go head and export the virtual agent.
-Before export the agent create a folder with the character name in <GRETA_DIR>/bin/Player/Data/media/<agent name>. Inside this folder create a new folder that has to be called "export".
+Before export the agent create a folder with the character name in <code><GRETA_DIR>/bin/Player/Data/media/<agent name></code>. Inside this folder create a new folder that has to be called "export".
 
 Now the agent can be export in the created "export" folder. 
 Make sure that when you export, in the option "Save as type", "OGRE Scene (*.SCENE)" has been selected (see figure below). 
@@ -73,7 +73,7 @@ Inside the folder https://github.com/gretaproject/greta/tree/master/tools there 
 * find the line: `static private String characterName = "francois"` and change the charactername with the name of the folder created at the previous step with inside the export folder;
 * find the line: `static private String baseName = <type>`. When a new character is created, "body" should be used. But when a character can have several appearances (usually different outfits) then the name must be changed to not overwrite other meshes (including "body"). For example for Camille, three meshes were made: a "body" by default, a "football" (in football uniform) and a "patient" (in hospital patient's outfit).
 
-Once these changes have been made the AutodeskCharacter.java class can be Run. When it stop check that in the folder <GRETA_DIR>/bin/Player/Data/media/<agent name> there are: 
+Once these changes have been made the AutodeskCharacter.java class can be Run. When it stop check that in the folder <code><GRETA_DIR>/bin/Player/Data/media/<agent name></code> there are: 
 * <type></type>.material
 * <type></type>.mesh
 * <type></type>.skeleton
@@ -81,22 +81,22 @@ Once these changes have been made the AutodeskCharacter.java class can be Run. W
 
 The folder "export" is not useful anymore so it can be deleted.
 
-It is then strongly recommended to copy the contents of the file .material without the first line in the file <GRETA_DIR>/bin/Player/Data/media/autodesk.material. You have to put the copied content before the last material named _Eye_trans.
+It is then strongly recommended to copy the contents of the file .material without the first line in the file <code><GRETA_DIR>/bin/Player/Data/media/autodesk.material</code>. You have to put the copied content before the last material named _Eye_trans.
 We must also pay attention to duplicates. Especially in the case of characters with multiple appearances, the hair is in materials always having the same name. Also the .material file is no longer useful for you. You can delete it.
 
 The last steps to add successfully the new agent in Greta are:
-* in the Greta.ini file (<GRETA_DIR>/bin/Greta.ini) the Character definition has to be added:
+* in the Greta.ini file (<code><GRETA_DIR>/bin/Greta.ini</code>) the Character definition has to be added:
 
 `<AGENT NAME>= ./Common/Data/characters/<Agent name>.ini` (Example: `CAMILLE = ./Common/Data/characters/Camille.ini` )
-* create the <Agent name>.ini file in the folder <GRETA_DIR>/bin/Common/Data/characters/.
+* create the <Agent name>.ini file in the folder <code><GRETA_DIR>/bin/Common/Data/characters/</code>.
 
- Replace <aspect> (ASPECT = <aspect>) with the folder name you create at the step 2 (<GRETA_DIR>/bin/Player/Data/media/<agent name>).
+ Replace <aspect> (ASPECT = <aspect>) with the folder name you create at the step 2 (<code><GRETA_DIR>/bin/Player/Data/media/<agent name></code>).
 
 <p align="center">
   <img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/58476913-7adb3b00-8152-11e9-9013-d5149d49e18a.png">
 </p>
 
-* in the <GRETA_DIR>/bin/Player/Data/agentList.xml add the following lines: 
+* in the <code><GRETA_DIR>/bin/Player/Data/agentList.xml</code> add the following lines: 
 ```xml
 <agent name="<aspect>" type="autodesk" scale="1">
 	<all mesh="<nom du personnage>/<type>.mesh" />
