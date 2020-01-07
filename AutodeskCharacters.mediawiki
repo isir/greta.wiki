@@ -1,14 +1,14 @@
 Voici la liste des paramètres qui ont servi à la créations des différents personnages.
 ==Paramettres de Generation==
- '''Name''' : Dépend du personnage
- '''Character Heigth''' : Dépend de la taille du personnage
- '''Poly Resolutions''' : Pour Greta il ne faut que la plus haute résolution ('''High''')
- '''Geometry''' : '''Triangles'''
- '''Textures''' : '''Clothes''' c'est le minimum. Les autres ne servent pas encore dans Greta.
- '''Facial Expressions''' : '''Facial bone rig'''
- '''Generate''' : Generic .fbx
- '''Skeleton Resolution ''' : '''High'''
- '''Character Orientation''' : Y-up
+'''Name''' : Dépend du personnage<br>
+'''Character Heigth''' : Dépend de la taille du personnage<br>
+'''Poly Resolutions''' : Pour Greta il ne faut que la plus haute résolution ('''High''')<br>
+'''Geometry''' : '''Triangles'''<br>
+'''Textures''' : '''Clothes''' c'est le minimum. Les autres ne servent pas encore dans Greta.<br>
+'''Facial Expressions''' : '''Facial bone rig'''<br>
+'''Generate''' : Generic .fbx<br>
+'''Skeleton Resolution ''' : '''High'''<br>
+'''Character Orientation''' : Y-up<br>
 
 == Importation dans Greta ==
 Il faut 3D studio max + un plugin d'exportation pour le format Ogre.
@@ -17,8 +17,8 @@ Celui nécessaire ici est
 
 ===Dans 3D studio max===
 ====Importer le fbx généré====
-Bouton "max" en haut à gauche->import/importer et choisir le fichier fbx.
- '''Attention''' dans le popup "FBX Importer" dans la catégorie Include/Inclure->Animation->"Bone creation"/"Création de structure" pour l'option "Bone conversion"/"Conversion de structure" il faut choisir "Leave as bones"/"laisser en tant que structure".
+Bouton "max" en haut à gauche->import/importer et choisir le fichier fbx.<br>
+'''Attention''' dans le popup "FBX Importer" dans la catégorie Include/Inclure->Animation->"Bone creation"/"Création de structure" pour l'option "Bone conversion"/"Conversion de structure" il faut choisir "Leave as bones"/"laisser en tant que structure".
 
 De même, dans la catégorie Include/Inclure->Geometry/Géometrie l'option "Smoothing Grooups"/"Groupe de lissage" doit être cochée.
 
@@ -117,85 +117,85 @@ Et voila, vous pouvez maintenant utiliser ce nouvel aspect dans Greta.
 
 == Camille ==
 ===Visage===
- '''Globalement''' :
+'''Globalement''' :<br>
 {| class="wikitable"
 | Katherine ||<nowiki>| | | - | | | | |</nowiki>|| Jenna
 |}
- '''Spécifiquement''' :
- '''bouche'''
+'''Spécifiquement''' :<br>
+'''bouche''' :<br>
 {| class="wikitable"
 | Katherine ||<nowiki>| - | | | | | | |</nowiki>|| Jenna
 |}
- '''nez''' :
+'''nez''' :<br>
 {| class="wikitable"
 | Katherine ||<nowiki> - | | | | | | | |</nowiki>|| Jenna
 |}
- '''peau''' : Les peaux ne sont pas nommées... Celle utilisée est la 4ème non-premium.
- '''yeux''' : Idem pour les yeux. C'est la 18ème texture (vert, legerement marron autour de la pupille).
- '''cheveux''' : 24ème coiffure, 3ème couleur.
+'''peau''' : Les peaux ne sont pas nommées... Celle utilisée est la 4ème non-premium.<br>
+'''yeux''' : Idem pour les yeux. C'est la 18ème texture (vert, legerement marron autour de la pupille).<br>
+'''cheveux''' : 24ème coiffure, 3ème couleur.<br>
 
 === Corps ===
- '''Globalement''' :
+'''Globalement''' :<br>
 {| class="wikitable"
 | Zoe ||<nowiki>| | | | | | - | |</nowiki>|| Cathy
 |}
- '''Spécifiquement''' : pas de spécificité.
- '''Vétements''' : Peu importe
- '''Taille''' : 1m72
+'''Spécifiquement''' : pas de spécificité.<br>
+'''Vétements''' : Peu importe<br>
+'''Taille''' : 1m72<br>
 
 == Laure ==
 ===Visage===
- '''Globalement''' :
+'''Globalement''' :<br>
 {| class="wikitable"
 | Amy ||<nowiki>| | | | - | | | |</nowiki>|| Morgan
 |}
- '''Spécifiquement''' :
- '''bouche'''
+'''Spécifiquement''' :<br>
+'''bouche''' :<br>
 {| class="wikitable"
 | Amy
 |}
- '''peau''' : Celle utilisée est la 17ème non-premium, 2ème variation.
- '''yeux''' : C'est la 14ème texture (bleu-vert).
- '''cheveux''' : avant dernière coiffure, 5ème couleur.
+'''peau''' : Celle utilisée est la 17ème non-premium, 2ème variation.<br>
+'''yeux''' : C'est la 14ème texture (bleu-vert).<br>
+'''cheveux''' : avant dernière coiffure, 5ème couleur.<br>
 
 ===Corps===
- '''Globalement''' :
+'''Globalement''' :<br>
 {| class="wikitable"
 | Grace ||<nowiki>| | | | - | | | |</nowiki>|| Adrienne
 
 |}
- '''Spécifiquement''' : pas de spécificité.
- '''Vétements''' : Peu importe
- '''Taille''' : 1m72
+'''Spécifiquement''' : pas de spécificité.<br>
+'''Vétements''' : Peu importe<br>
+'''Taille''' : 1m72<br>
 
 == Rodrigue ==
 ===Visage===
- '''Globalement''' :
+'''Globalement''' :<br>
 {| class="wikitable"
 | Sean ||<nowiki>| | | - | | | |</nowiki>|| Amy (Female)
 |}
- '''Spécifiquement''' :
- '''bouche'''
+'''Spécifiquement''' :<br>
+'''bouche''' :<br>
 {| class="wikitable"
 | Sean ||<nowiki>| - | | | | | | |</nowiki>|| Timothy
 |}
- '''menton''' :
+'''menton''' :<br>
 {| class="wikitable"
 | Sean
 |}
- '''peau''' : Celle utilisée est la 22ème non-premium.
- '''yeux''' : C'est la 5ème texture (bleu foncé).
- '''cheveux''' : 2ème coiffure, 2ème couleur.
- '''nez''' :
+'''peau''' : Celle utilisée est la 22ème non-premium.<br>
+'''yeux''' : C'est la 5ème texture (bleu foncé).<br>
+'''cheveux''' : 2ème coiffure, 2ème couleur.<br>
+'''nez''' :<br>
 {| class="wikitable"
 | Sean ||<nowiki>| | | | - | | | |</nowiki>|| Timothy
 |}
 
 ===Corps===
- '''Globalement''' :
+'''Globalement''' :<br>
 {| class="wikitable"
 | Stephan ||<nowiki>| | | | - | | | |</nowiki>|| Biff
 |}
- '''Spécifiquement''' : pas de spécificité.
- '''Vétements''' : Peu importe
- '''Taille''' : 1m83
+'''Spécifiquement''' : pas de spécificité.<br>
+'''Vétements''' : Peu importe<br>
+'''Taille''' : 1m83<br>
