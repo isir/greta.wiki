@@ -4,10 +4,10 @@ This page shows the management of the key frame animation pipeline in Greta Syst
 This system is based on the procedural kinematics method for rigid body deformation and spherical linear interpolation for joint rotation generation.
 
 == pipeline ==
-* '''scatter process''' describes the reception of different signals(different body parts) that arrive in our animation module. 
-* '''gather process''' describes the process that we fill body information with different body parts to create a complet body. 
-* '''kinematics''' describes the process that we use forward kinematics and inverse kinematics to solve the geometrical rotations for skeletal system. 
-* '''iterpolation''' describes the process that we interpolate key frame into frames for the final animation sequence (we use spherical linear interpolation [SLERP]). 
+* '''scatter process''' describes the reception of different signals(different body parts) that arrive in our animation module.
+* '''gather process''' describes the process that we fill body information with different body parts to create a complet body.
+* '''kinematics''' describes the process that we use forward kinematics and inverse kinematics to solve the geometrical rotations for skeletal system.
+* '''iterpolation''' describes the process that we interpolate key frame into frames for the final animation sequence (we use spherical linear interpolation [SLERP]).
 * '''Bap Conversion''' Quaternion --> Bap format (for body joints' rotations).
 
 [[http://greta.isir.upmc.fr/images/3/31/Animationpipeline.png|50%]]
@@ -21,11 +21,11 @@ This system is based on the procedural kinematics method for rigid body deformat
 
 == kinematics ==
 we use our Mass-Spring solution for inverse kinematics (IK).
-Ref: Jing Huang and Catherine Pelachaud. An efficient energy transfer inverse kinematics solution. In Proceedings of Motion In Game 2012, volume 7660, pages 278–289, Berlin, Heidelberg, 2012. LNCS 
+Ref: Jing Huang and Catherine Pelachaud. An efficient energy transfer inverse kinematics solution. In Proceedings of Motion In Game 2012, volume 7660, pages 278–289, Berlin, Heidelberg, 2012. LNCS
 [Fichiers:IKgesture.png]
 
 
 == iterpolation ==
-* SLERP 
+* SLERP
 [[http://greta.isir.upmc.fr/images/9/9c/Slerp.PNG|100%]]
 where t is the interpolation parameter (between 0 and 1), q0 and q1 represent two rotations, Ω is the half angle between them.

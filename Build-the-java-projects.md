@@ -3,7 +3,7 @@ In this page we propose two different ways to build the java projects:
 - via NetBeans
 - via build script
 
-The easiest solution for the general user can be via script, but if you are using the platform and you want to develop other modules I suggest to use NetBeans. 
+The easiest solution for the general user can be via script, but if you are using the platform and you want to develop other modules I suggest to use NetBeans.
 
 - [Build via NetBeans](#heading-1)
 - [Build via script](#heading-1)
@@ -27,7 +27,7 @@ In order to build the projects, open NetBeans and select File --> Project Groups
 Once open all the projects, select all of them and with the right button of the mouse select Build
 
 <p align="center">
-  <img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/52046882-1fa08f80-2548-11e9-96ec-f9b676778f57.png">
+	<img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/52046882-1fa08f80-2548-11e9-96ec-f9b676778f57.png">
 </p>
 
 Now you are ready to run the Modular application.
@@ -45,8 +45,8 @@ You are ready to use ANT! (don't forget to close the existing command line windo
 
 ## Running the ANT Build Scripts
 
-To build from a clean state, open the command prompt, go to the <code><GRETA_DIR>/</code> directory on your pc and run this command: <code>ant build</code>
+To build from a clean state, open the command prompt, go to the `<GRETA_DIR>/` directory on your pc and run this command: `ant build`
 
 ## Running the ANT Clean Scripts
 
-To clean from a compiled state, open the command prompt, go to the <code><GRETA_DIR>/</code> directory on your pc and run this command: <code>ant clean</code>
+To clean from a compiled state, open the command prompt, go to the `<GRETA_DIR>/` directory on your pc and run this command: `ant clean`

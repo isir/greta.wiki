@@ -41,14 +41,14 @@ Here is an example of a task model, for a job interview scenario (Tardis project
 	...
 </t:task>
 
-<agent  id="IntroSelf" text="fml/TardisFirstScenario/introSelf.xml" >
-	<user text="I have been working for the past while as a {user.previousPosition} but now I'm unemployed."/> 
-	<user text="I have been employed as a {user.previousPosition}. I saw your advertisement an looked up your company."/> 
+<agent id="IntroSelf" text="fml/TardisFirstScenario/introSelf.xml" >
+	<user text="I have been working for the past while as a {user.previousPosition} but now I'm unemployed."/>
+	<user text="I have been employed as a {user.previousPosition}. I saw your advertisement an looked up your company."/>
 	<user text="Well, I haven't ever had a job, but I'd like to work for you."/>
 </agent>
 
 <agent id=... text=...>
-    ...
+	...
 </agent>
 </source>
 
@@ -57,13 +57,13 @@ To create a Disco Scenario, you should create an XML file with the <code>d4g.xml
 
 This "Top" task should reflect the global flow of tasks. Then define the dialogue flow for each subtask.
 
-Then, for each end subtask, you should create an <agent> markup with the corresponding subtask Id, and a reference to an FML file which will be the agent utterance. These utterances should be in the <code><GRETA_DIR>/bin/Examples/disco/</code> repository, but then you can use the structure you want.
+Then, for each end subtask, you should create an <code><agent>...</agent></code> markup with the corresponding subtask Id, and a reference to an FML file which will be the agent utterance. These utterances should be in the <code><GRETA_DIR>/bin/Examples/disco/</code> repository, but then you can use the structure you want.
 
-This d4g.xml file should then be transformed into an another xml file (readable by Disco) using the d4g2018.bat executable file in <code><GRETA_DIR>/External/Disco_v1.11/release/bin/</code> directory (for older version of disco: <code><GRETA_DIR>/External/Disco_v1.10/disco/bin/</code> directory) (make sure the required bats and xml files are extracted from the Disco.zip file) in a command window. This executable transforms file <nowiki> <basename>.d4g.xml </nowiki> in D4g format to <nowiki> <basename>.xml </nowiki> in ANSI/CEA-2018 format.  Usage:  <nowiki>d4g2018 <basename> [ <external> ]</nowiki> 
+This d4g.XML file should then be transformed into an another XML file (readable by Disco) using the d4g2018.bat executable file in <code><GRETA_DIR>/External/Disco_v1.11/release/bin/</code> directory (for older version of disco: <code><GRETA_DIR>/External/Disco_v1.10/disco/bin/</code> directory) (make sure the required bats and XML files are extracted from the Disco.zip file) in a command window. This executable transforms file <nowiki> <basename>.d4g.xml </nowiki> in D4g format to <nowiki> <basename>.xml </nowiki> in ANSI/CEA-2018 format. Usage: <nowiki>d4g2018 <basename> [ <external> ]</nowiki>
 
 == To run Disco module for GretaModular ==
-Through NetBeans, import disco project (greta.auxiliary) and compile it. 
-Run greta modular and open testDiscoModular.xml. 
+Through NetBeans, import disco project (greta.auxiliary) and compile it.
+Run greta modular and open testDiscoModular.xml.
 Click on the DiscoPlanner and open <code><GRETA_DIR>/bin/Examples/disco/TardisFirstScenario.xml</code> and send it.
 Select your task.
 

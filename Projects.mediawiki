@@ -1,6 +1,6 @@
 = List of Projects Involving Greta =
 
-== European Projects == 
+== European Projects ==
 * [http://aria-agent.eu ARIA-VALUSPA]
 * [http://www.ilhaire.eu/ ILHAIRE]
 * [http://www.verveconsortium.eu/ VERVE]
@@ -15,7 +15,7 @@
 
 == French Projects ==
 
-=== ANR === 
+=== ANR ===
 * [http://www.rennes.supelec.fr/immemo/ IMMEMO]
 * [http://www.irit.fr/CECIL/ CECIL]
 * [http://www.gvlex.com/ GV-LEx]
@@ -24,10 +24,10 @@
 === Feder ===
 * Anipev
 
-=== CNRS ISCC === 
+=== CNRS ISCC ===
 * [http://www.apogeste.cafewiki.org/ APOGESTE]
 
-=== DGCIS Web2.0 === 
+=== DGCIS Web2.0 ===
 * [[ProjectMyPresentingAvatar|MyPresentingAvatar]]
 
 == Internal Projects ==

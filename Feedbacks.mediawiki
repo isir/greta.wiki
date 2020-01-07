@@ -19,7 +19,7 @@ To do that, it maintains updated four lists of "Animations" (corresponding to In
 The Feedbacks module needs two inputs:
 * from a Callback sender, which get the player callbacks (for instance the callbacks from SEMAINE player), and send to the Feedbacks module
 the ''agent_name'', ''fml id'', ''type'', ''time'' and ''id'' of each the callback:
-  * ''agent_name'' is the name of agent  whom is performing the signals; 
+  * ''agent_name'' is the name of agent whom is performing the signals;
   * ''fml_id'' is the id of the FML file sent to the agent to be performed;
   * ''type'' is a value in ''start'', ''dead'', ''stopped'' and ''end'';
   * ''time'' is absolute time (time of GretaModular) in seconds;
@@ -46,11 +46,11 @@ When a Callback is received,
 Second, if it is a ''start'' Callback,
 * the concerned Animation is removed from the pendingAnimationsList and added to startedAnimationsList,
 * the startTime of its list of sub-animations is updated,
-* the list of sub-animations is observed by the "update" function, to detect their start and end depending  on the parent animation startTime (the sub-animation list startTime), and on their respective relative startTime and endTime,
+* the list of sub-animations is observed by the "update" function, to detect their start and end depending on the parent animation startTime (the sub-animation list startTime), and on their respective relative startTime and endTime,
 
 if it is a ''dead'' Callback,
 * the concerned Animation is removed from pendingAnimationsList and added to deadAnimationsList,
-* the deadTime of its list of sub-animations is updated,  
+* the deadTime of its list of sub-animations is updated,
 if it is a ''stopped'' Callback,
 * the concerned Animation is removed from the startedAnimationsList and added to stoppedAnimationsList,
 * the stoppedTime of its list of sub-animations is updated,

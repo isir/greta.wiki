@@ -12,35 +12,35 @@ We distinguish two types of head movement: '''Head Gesture''' and '''Head postur
 
 <source>
 #!xml
-	<!-- SHAKES -->
-	<head id="ShakeRightLeft" lexeme="SHAKE">
-		<KeyPoint type="strokeStart">
-			<VerticalTurn direction="Right" min="0.02" max="0.5"/>
-		</KeyPoint>
-	
-		<KeyPoint type="strokeEnd">
-			<VerticalTurn direction="Left" min="0.02" max="0.5"/>
-		</KeyPoint>
-	</head>
-	<head id="ShakeLeftRight" lexeme="SHAKE">
-		<KeyPoint type="strokeStart">
-			<VerticalTurn direction="Left" min="0.02" max="0.5"/>
-		</KeyPoint>
-	
-		<KeyPoint type="strokeEnd">
-			<VerticalTurn direction="Right" min="0.02" max="0.5"/>
-		</KeyPoint>
-	</head>
+<!-- SHAKES -->
+<head id="ShakeRightLeft" lexeme="SHAKE">
+	<KeyPoint type="strokeStart">
+		<VerticalTurn direction="Right" min="0.02" max="0.5"/>
+	</KeyPoint>
+
+	<KeyPoint type="strokeEnd">
+		<VerticalTurn direction="Left" min="0.02" max="0.5"/>
+	</KeyPoint>
+</head>
+<head id="ShakeLeftRight" lexeme="SHAKE">
+	<KeyPoint type="strokeStart">
+		<VerticalTurn direction="Left" min="0.02" max="0.5"/>
+	</KeyPoint>
+
+	<KeyPoint type="strokeEnd">
+		<VerticalTurn direction="Right" min="0.02" max="0.5"/>
+	</KeyPoint>
+</head>
 </source>
 
 <source>
 #!xml
-	<!--LeftTurnUpward-->
-	<headDirectionShift id="LeftTurnUpward">
-		<VerticalTurn direction="Left" min="0.0" max="0.5"></VerticalTurn>
-		<SagittalTilt direction="Upward" min="0.0" max="0.5"></SagittalTilt>
-	</headDirectionShift>
+<!--LeftTurnUpward-->
+<headDirectionShift id="LeftTurnUpward">
+	<VerticalTurn direction="Left" min="0.0" max="0.5"></VerticalTurn>
+	<SagittalTilt direction="Upward" min="0.0" max="0.5"></SagittalTilt>
+</headDirectionShift>
 </source>
 
 
-Additional information about head gestures are presented in the xml files ''HeadGestures'' and ''HeadAmount''. The former defines the proposed (but not the final) set of head postures and gestures, while the latter defines the real values of maximal head gesture amount (in degree) with respect to the human anatomy.
+Additional information about head gestures are presented in the XML files ''HeadGestures'' and ''HeadAmount''. The former defines the proposed (but not the final) set of head postures and gestures, while the latter defines the real values of maximal head gesture amount (in degree) with respect to the human anatomy.

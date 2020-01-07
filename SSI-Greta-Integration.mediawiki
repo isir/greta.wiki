@@ -14,7 +14,7 @@ In this document you can find information about:
 * [[#SSITranslator Documentation]]: the documentaion of the SSITranslator module and associated classes/types in order to use the produced SSIFrames in your own project.
 * [[#SSISender Documentation]]: SSISender is an helper module that can be used to test an SSI-XML input without running SSI by using the SSISender module in modular.
 
-== Setup Modular == 
+== Setup Modular ==
 === Using the pre-existing modular configuration ===
 There is a modular configuration that already includes the SSITranslator for testing purposes.
 You can open this configuration from modular, it is located in: <code><GRETA_DIR>/bin/SSITest.xml</code>
@@ -32,13 +32,13 @@ An ''SSISender'' module is also included in this configuration. See [[#SSISender
 
 '''OPTIONAL''': you can add an ''SSIFilter'' to selectively parse the SSI-XML file received via ActiveMQ.
 
-In order to add this module select: 
+In order to add this module select:
 
 ''Add->NetwrokConnections->ActiveMQ->Receivers->SSI XML Filter''
 
 Then connect it to the SSITranslator component in modular. In the options you can choose which part of the XML file you want to get parsed among the following options: All | Prosody Only | Head Only | Body Only
 
-== SSITranslator Documentation == 
+== SSITranslator Documentation ==
 
 In order to use the output of the ''SSITranslator'' module, your module must implement the interface ''SSIFramePerfomer''. In this way your module can receive the [wiki:SSIFrame SSIFrame]s emitted by the ''SSITranslator'' module.
 
@@ -46,7 +46,7 @@ Once your module is ready, you need to connect (in modular) the ''SSITranslator'
 
 The following snippet shows an example of implementation of the interface SSIFramePerfomer.
 
-There is also an example of access to an SSI feature. 
+There is also an example of access to an SSI feature.
 
 The '''complete list''' of available features, their types, value ranges and access modes are documented in '''SSITypes'''.
 
@@ -54,28 +54,28 @@ In the '''SSIFrame''' class the methods to access the provided SSI features (in 
 
 
 <source>
-    public void performSSIFrames(List<SSIFrame> ssi_frames_list, ID requestId) {
-        for (SSIFrame ssf : ssi_frames_list) {
-            performSSIFrame(ssf, requestId);
-        }
-    }
-    
-    // In this method a single SSIFrame is performed (i.e. accessed and used)
-    public void performSSIFrame(SSIFrame ssi_frame, ID requestId) {
-        
-         // Example of access to an integer feature
-         int pulsesNumber = ssi_frame.getIntValue(SSITypes.SSIFeatureNames.prosody_praat_pulses_number);
+public void performSSIFrames(List<SSIFrame> ssi_frames_list, ID requestId) {
+	for (SSIFrame ssf : ssi_frames_list) {
+		performSSIFrame(ssf, requestId);
+	}
+}
 
-         // Example of access to a double feature
-         double bodyPostureLean= ssi_frame.getDoubleValue(SSITypes.SSIFeatureNames.body_posture_lean);
+// In this method a single SSIFrame is performed (i.e. accessed and used)
+public void performSSIFrame(SSIFrame ssi_frame, ID requestId) {
 
-        // Example of access to a string feature
-        String keyword = ssi_frame.getStringValue(SSITypes.SSIFeatureNames.prosody_msspeech_keyword);
+	 // Example of access to an integer feature
+	 int pulsesNumber = ssi_frame.getIntValue(SSITypes.SSIFeatureNames.prosody_praat_pulses_number);
 
-    }
+	 // Example of access to a double feature
+	 double bodyPostureLean= ssi_frame.getDoubleValue(SSITypes.SSIFeatureNames.body_posture_lean);
+
+	// Example of access to a string feature
+	String keyword = ssi_frame.getStringValue(SSITypes.SSIFeatureNames.prosody_msspeech_keyword);
+
+}
 </source>
 
-== SSISender Documentation == 
+== SSISender Documentation ==
 
 This module emulates an instance of SSI running and allows the developer to run tests without lunching SSI.
 
@@ -85,7 +85,7 @@ If not already loaded in your modular configuration, an SSISender module can be 
 
 ''Add->NetworkConnections->ActiveMQ->Senders->SSISender''
 
-There is no need to connect this component in modular with any other component. 
+There is no need to connect this component in modular with any other component.
 However, you need to have an SSITranslator module loaded, and you need to make sure in the options that the same host, port and destination topic as in SSITranslator are set.
 
 In order to test SSI-XML files you need to add another module named TextEditor and connect it to the SSISender module.
@@ -144,7 +144,7 @@ The file has 3 main parts that are: '''prosody''', '''head''' and '''body'''.
 The prosody part has several sub-parts (e.g. voice, praat, opensmile, etc...).
 
 === Naming Conventions ===
-Therefore, a feature name has the following naming convention: 
+Therefore, a feature name has the following naming convention:
 
 <code><XML Main Part>_<XML Sub Part>_<Feature>_<Suffix></code>
 
@@ -181,7 +181,7 @@ The following constants are used when, respectively, an int, double or String va
 * '''double''': INVALID_OR_EMPTY_INTEGER_FEATURE_VALUE = -1;
 * '''String''': INVALID_OR_EMPTY_STRING_FEATURE_VALUE = "N/D";
 
-== Special Value Types == 
+== Special Value Types ==
 There are 3 SSI features that yield special values. These features are:
 * '''Pitch''': ''prosody_opensmile_pitch_cat''
 * '''Pitch Direction''': ''prosody_opensmile_pitch_direction_cat''
@@ -205,78 +205,77 @@ System.out.println(" +
 These are the features currently defined in the enum ''SSIFeatureNames'' in the ''SSITypes'' class.
 
 <source>
-        null_ssi,                                                   // This is a dummy value used when no feature is found (see method getFeatureName below)
-        prosody_voice_activity, // 1                                // Integer, 0 = false, 1 = true
-        prosody_voice_systemtime,                                   // Integer, not used at the moment
-        prosody_voice_duration,                                     // Integer, not used at the moment
-        prosody_voice_speech_prob,                                  // Double, probability voice activity is speech [0-1]
-        prosody_voice_laughter_prob, // 5                           // Double, probability voice activity is laughter (1 – speech)
-        prosody_praat_pitch_median_hz,                              // Double
-        prosody_praat_pitch_mean_hz,                                // Double
-        prosody_praat_pitch_sd_hz,                                  // Double
-        prosody_praat_pitch_min_hz,                                 // Double
-        prosody_praat_pitch_max_hz, // 10                           // Double
-        prosody_praat_pulses_number,                                // Integer
-        prosody_praat_pulses_per_sec,                               // Double
-        prosody_praat_periods_number,                               // Integer
-        prosody_praat_period_mean_sec,                              // Double
-        prosody_praat_period_sd_sec, // 15                          // Double
-        prosody_praat_fraction_locally_unvoiced_frames_100,         // Double (%)
-        prosody_praat_voice_breaks_number,                          // Integer
-        prosody_praat_voice_breaks_degree_100,                      // Double (%)
-        prosody_praat_jitter_local_100,                             // Double(%)
-        prosody_praat_jitter_local_abs_sec, // 20                   // Double
-        prosody_praat_jitter_rap_100,                               // Double (%)
-        prosody_praat_jitter_ppq5_100,                              // Double (%)
-        prosody_praat_jitter_ddp_100,                               // Double (%)
-        prosody_praat_shimmer_local_100,                            // Double (%)
-        prosody_praat_shimmer_local_db, // 25                       // Double
-        prosody_praat_shimmer_apq3_100,                             // Double (%)
-        prosody_praat_shimmer_apq5_100,                             // Double (%)
-        prosody_praat_shimmer_apq11_100,                            // Double (%)
-        prosody_praat_shimmer_dda_100,                              // Double (%)
-        prosody_praat_harmonicity_mean_autocor, // 30               // Double
-        prosody_praat_harmonicity_mean_noise_harmonics_ratio,       // Double
-        prosody_praat_harmonicity_mean_harmonics_noise_ratio_db,    // Double
-        prosody_praat_speechrate_duration_sec,                      // Double
-        prosody_praat_speechrate_voiced_count,                      // Integer
-        prosody_praat_speechrate_syllables_per_sec, // 35           // Double
-        prosody_praat_intensity_minimum_db,                         // Double
-        prosody_praat_intensity_maximum_db,                         // Double
-        prosody_praat_intensity_median_db,                          // Double
-        prosody_praat_intensity_average_db,                         // Double
-        prosody_opensmile_pitch_cat, // 40                          // Integer, returns an item of the type SSIPitchValues (see below), use the method getPitchValueName to convert from int to enum value
-        prosody_opensmile_pitch_direction_cat,                      // Integer, returns an item of the type SSIPitchDirectionValues (see below), use the method getPitchDirectionValueName to convert from int to enum value
-        prosody_opensmile_energy_cat,                               // Integer, returns an item of the type SSIVoiceEnergyValues (see below), use the method getVoiceEnergyValueName to convert from int to enum value
-        prosody_geneva_F0semitoneFrom55Hz_sma3nz_a_mean,            // Double
-        prosody_geneva_F0semitoneFrom55Hz_sma3nz_stddevNorm,        // Double
-        prosody_geneva_F0semitoneFrom55Hz_sma3nz_percentile20, //45 // Double
-        prosody_geneva_F0semitoneFrom55Hz_sma3nz_percentile50,      // Double
-        prosody_geneva_F0semitoneFrom55Hz_sma3nz_percentile80,      // Double
-        prosody_geneva_F0semitoneFrom55Hz_sma3nz_pctlrange0_2,      // Double
-        prosody_geneva_UnvoicedSegmentLength_stddev,                // Double
-        prosody_msspeech_keyword, // 50                             // String, the keyword (i.e. communicative function) recognized as defined in the SSI grammar for the language set in the options of SSI
-                                                                    // NOTE: use applyStringValue and getStringValue to store/retrive this feature
-        prosody_msspeech_confidence,                                // Double, [0..1] representing the recognition confidence (if "semantics_prolog" option is used in SSI), otherwise -1 (if option "keyword" is used in SSI). 
-        head_position_x,                                            // Double, coordinates in relation to camera
-        head_position_y,                                            // Double, coordinates in relation to camera
-        head_orientation_roll,                                      // Double, coordinates from Kinect SDK [-90,90] -91 = invalid value
-        head_orientation_pitch, // 55                               // Double, coordinates from Kinect SDK [-90,90] -91 = invalid value
-        head_orientation_yaw,                                       // Double, coordinates from Kinect SDK [-90,90] -91 = invalid value
-        head_focus,                                                 // Double [0..1] where 1 = focused head position (centered), 0 = looking away, .. between values possible
-        head_tilt,                                                  // Double [0..1] where 1 = tilted head, 0 = straight head, .. between values possible
-        head_nod_cat,                                               // Integer, 1 = yes head nod, 0 = no head nod
-        head_shake_cat, // 60                                       // Integer, 1 = yes head shake, 0 = no head shake
-        head_smile,                                                 // Double, values 0 - ~100
-        body_posture_lean,                                          // Double, [0..1] where 1 = front, 0.5 = center, 0 = back
-        body_arms_openness,                                         // Double [0..1] where 1  = open, 0 = closed, .. between values possible
-        body_overall_activity,                                      // Double, [0..50?] where the movement is in 30 second timespan
-        body_hands_energy, // 65                                    // Double, [0..1?] where it represents the energy of hand movement
-        body_gesture_arms_open,                                     // Integer, where 1 = present, 0 = not present
-        body_gesture_arms_crossed,                                  // Integer, where 1 = present, 0 = not present
-        body_gesture_left_hand_head_touch,                          // Integer, where 1 = present, 0 = not present
-        body_gesture_right_hand_head_touch,                         // Integer, where 1 = present, 0 = not present
-        body_gesture_lean_front, // 70                              // Integer, where 1 = present, 0 = not present
-        body_gesture_lean_back; // 71                               // Integer, where 1 = present, 0 = not present
+null_ssi,                                                   // This is a dummy value used when no feature is found (see method getFeatureName below)
+prosody_voice_activity, // 1                                // Integer, 0 = false, 1 = true
+prosody_voice_systemtime,                                   // Integer, not used at the moment
+prosody_voice_duration,                                     // Integer, not used at the moment
+prosody_voice_speech_prob,                                  // Double, probability voice activity is speech [0-1]
+prosody_voice_laughter_prob, // 5                           // Double, probability voice activity is laughter (1 – speech)
+prosody_praat_pitch_median_hz,                              // Double
+prosody_praat_pitch_mean_hz,                                // Double
+prosody_praat_pitch_sd_hz,                                  // Double
+prosody_praat_pitch_min_hz,                                 // Double
+prosody_praat_pitch_max_hz, // 10                           // Double
+prosody_praat_pulses_number,                                // Integer
+prosody_praat_pulses_per_sec,                               // Double
+prosody_praat_periods_number,                               // Integer
+prosody_praat_period_mean_sec,                              // Double
+prosody_praat_period_sd_sec, // 15                          // Double
+prosody_praat_fraction_locally_unvoiced_frames_100,         // Double (%)
+prosody_praat_voice_breaks_number,                          // Integer
+prosody_praat_voice_breaks_degree_100,                      // Double (%)
+prosody_praat_jitter_local_100,                             // Double(%)
+prosody_praat_jitter_local_abs_sec, // 20                   // Double
+prosody_praat_jitter_rap_100,                               // Double (%)
+prosody_praat_jitter_ppq5_100,                              // Double (%)
+prosody_praat_jitter_ddp_100,                               // Double (%)
+prosody_praat_shimmer_local_100,                            // Double (%)
+prosody_praat_shimmer_local_db, // 25                       // Double
+prosody_praat_shimmer_apq3_100,                             // Double (%)
+prosody_praat_shimmer_apq5_100,                             // Double (%)
+prosody_praat_shimmer_apq11_100,                            // Double (%)
+prosody_praat_shimmer_dda_100,                              // Double (%)
+prosody_praat_harmonicity_mean_autocor, // 30               // Double
+prosody_praat_harmonicity_mean_noise_harmonics_ratio,       // Double
+prosody_praat_harmonicity_mean_harmonics_noise_ratio_db,    // Double
+prosody_praat_speechrate_duration_sec,                      // Double
+prosody_praat_speechrate_voiced_count,                      // Integer
+prosody_praat_speechrate_syllables_per_sec, // 35           // Double
+prosody_praat_intensity_minimum_db,                         // Double
+prosody_praat_intensity_maximum_db,                         // Double
+prosody_praat_intensity_median_db,                          // Double
+prosody_praat_intensity_average_db,                         // Double
+prosody_opensmile_pitch_cat, // 40                          // Integer, returns an item of the type SSIPitchValues (see below), use the method getPitchValueName to convert from int to enum value
+prosody_opensmile_pitch_direction_cat,                      // Integer, returns an item of the type SSIPitchDirectionValues (see below), use the method getPitchDirectionValueName to convert from int to enum value
+prosody_opensmile_energy_cat,                               // Integer, returns an item of the type SSIVoiceEnergyValues (see below), use the method getVoiceEnergyValueName to convert from int to enum value
+prosody_geneva_F0semitoneFrom55Hz_sma3nz_a_mean,            // Double
+prosody_geneva_F0semitoneFrom55Hz_sma3nz_stddevNorm,        // Double
+prosody_geneva_F0semitoneFrom55Hz_sma3nz_percentile20, //45 // Double
+prosody_geneva_F0semitoneFrom55Hz_sma3nz_percentile50,      // Double
+prosody_geneva_F0semitoneFrom55Hz_sma3nz_percentile80,      // Double
+prosody_geneva_F0semitoneFrom55Hz_sma3nz_pctlrange0_2,      // Double
+prosody_geneva_UnvoicedSegmentLength_stddev,                // Double
+prosody_msspeech_keyword, // 50                             // String, the keyword (i.e. communicative function) recognized as defined in the SSI grammar for the language set in the options of SSI
+															// NOTE: use applyStringValue and getStringValue to store/retrive this feature
+prosody_msspeech_confidence,                                // Double, [0..1] representing the recognition confidence (if "semantics_prolog" option is used in SSI), otherwise -1 (if option "keyword" is used in SSI).
+head_position_x,                                            // Double, coordinates in relation to camera
+head_position_y,                                            // Double, coordinates in relation to camera
+head_orientation_roll,                                      // Double, coordinates from Kinect SDK [-90,90] -91 = invalid value
+head_orientation_pitch, // 55                               // Double, coordinates from Kinect SDK [-90,90] -91 = invalid value
+head_orientation_yaw,                                       // Double, coordinates from Kinect SDK [-90,90] -91 = invalid value
+head_focus,                                                 // Double [0..1] where 1 = focused head position (centered), 0 = looking away, .. between values possible
+head_tilt,                                                  // Double [0..1] where 1 = tilted head, 0 = straight head, .. between values possible
+head_nod_cat,                                               // Integer, 1 = yes head nod, 0 = no head nod
+head_shake_cat, // 60                                       // Integer, 1 = yes head shake, 0 = no head shake
+head_smile,                                                 // Double, values 0 - ~100
+body_posture_lean,                                          // Double, [0..1] where 1 = front, 0.5 = center, 0 = back
+body_arms_openness,                                         // Double [0..1] where 1 = open, 0 = closed, .. between values possible
+body_overall_activity,                                      // Double, [0..50?] where the movement is in 30 second timespan
+body_hands_energy, // 65                                    // Double, [0..1?] where it represents the energy of hand movement
+body_gesture_arms_open,                                     // Integer, where 1 = present, 0 = not present
+body_gesture_arms_crossed,                                  // Integer, where 1 = present, 0 = not present
+body_gesture_left_hand_head_touch,                          // Integer, where 1 = present, 0 = not present
+body_gesture_right_hand_head_touch,                         // Integer, where 1 = present, 0 = not present
+body_gesture_lean_front, // 70                              // Integer, where 1 = present, 0 = not present
+body_gesture_lean_back; // 71                               // Integer, where 1 = present, 0 = not present
 </source>
-

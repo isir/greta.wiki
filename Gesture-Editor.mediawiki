@@ -6,7 +6,7 @@ It is used to build your proper Gestures (then defining in XML file).<br>
 ==Structure==
 *'''Arm position''' defines the gesture arm position by Symbolic value in gesture space.
 *'''Hand Shape''' defines the hand shape key frame which is already defined in library.
-*'''Hand Orientation''' defines the hand orientation by using different combination of directions. 
+*'''Hand Orientation''' defines the hand orientation by using different combination of directions.
 *'''Curve Trajectory''' defines the trajectory for arm gesture by adding new key frames on the path.
 *'''Expressive parameter''' defines the expressivity that can influence the variation of a whole gesture.
 
@@ -28,5 +28,5 @@ We group these parameters into 3 sets:
 **'''Power''' uses various easing in-out functions
 [[http://greta.isir.upmc.fr/images/b/b1/Easeinout.PNG]]
 *'''Power Variation allows''' us to further control the dynamism of these movements.
-**'''Power''' also changes the postures.  It means that a larger value of power influences more body parts.
+**'''Power''' also changes the postures. It means that a larger value of power influences more body parts.
 [[http://greta.isir.upmc.fr/images/3/32/GestureVariation.PNG]]

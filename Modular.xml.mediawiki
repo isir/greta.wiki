@@ -5,20 +5,20 @@ All menus, modules, connectors and styles are defined in an XML file named greta
 The base content of this file is (in any order) :
 <source lang="xml">
 <greta_modular>
-    <!-- menu gives access to modules from the GUI -->
-    <menus/>
+	<!-- menu gives access to modules from the GUI -->
+	<menus/>
 
-    <!-- list of all modules that can be used -->
-    <modules/>
+	<!-- list of all modules that can be used -->
+	<modules/>
 
-    <!-- list of libraries and their dependencies -->
-    <libs/>
+	<!-- list of libraries and their dependencies -->
+	<libs/>
 
-    <!-- list of how to connect and disconnect modules -->
-    <connectors/>
-    
-    <!-- list of styles -->
-    <styles/>
+	<!-- list of how to connect and disconnect modules -->
+	<connectors/>
+
+	<!-- list of styles -->
+	<styles/>
 </greta_modular>
 </source>
 
@@ -37,7 +37,7 @@ Only one attribut :
 ''exemple :''
 <source lang="xml">
 <lib id="greta_intentions" path="./Common/Lib/Internal/Intentions.jar" >
-    <depends lib_id="greta_util" />
+	<depends lib_id="greta_util" />
 </lib>
 </source>
 
@@ -77,7 +77,7 @@ A module is defined inside <code><modules></code> by a markup <code><module></co
 ''exemple 1 :''
 <source lang="xml">
 <module name="LogPrinter" style="DEFAULT" restrict="1" >
-    <object class="greta.core.util.log.LogPrinter" lib_id="greta_modular" />
+	<object class="greta.core.util.log.LogPrinter" lib_id="greta_modular" />
 </module>
 </source>
 This module, named <code>LogPrinter</code> can be instanciated only once (<code>restrict="1"</code>). When it is instancated, two objects are created :
@@ -88,14 +88,14 @@ No frame and no parameter are used with this module.
 ''exemple 2 :''
 <source lang="xml">
 <module name="LogFrame" style="DEFAULT" >
-    <description>Displays the logs in a window.</description>
-    <object class="greta.application.modular.controls.DocOutput" lib_id="greta_modular" />
-    <frame type="frame" class="greta.application.modular.controls.DocOutputFrame" lib_id="greta_modular">
-        <link method="setDocOutput" on="frame" />
-    </frame>
-    <parameter type="boolean" name="blackBackground" default="false"
-        set_on="frame" set_method="setBlack"
-        get_on="frame" get_method="isBlack" />
+	<description>Displays the logs in a window.</description>
+	<object class="greta.application.modular.controls.DocOutput" lib_id="greta_modular" />
+	<frame type="frame" class="greta.application.modular.controls.DocOutputFrame" lib_id="greta_modular">
+		<link method="setDocOutput" on="frame" />
+	</frame>
+	<parameter type="boolean" name="blackBackground" default="false"
+		set_on="frame" set_method="setBlack"
+		get_on="frame" get_method="isBlack" />
 </module>
 </source>
 This module, named <code>LogFrame</code> can be instanciated as many times as it is desired (implicit <code>restrict="0"</code>). When it is instancated, three objects are created :
@@ -145,10 +145,10 @@ They must be added in <code><connectors></code> by the markup <code><connector><
 ''exemple :''
 <source lang="xml">
 <connector id="addLogOutput" >
-    <input class="greta.application.modular.controls.LogsController" lib_id="greta_modular" />
-    <output class="greta.core.util.log.LogOutput" lib_id="greta_util" />
-    <connect from="input" method="addLogOutput" to="output" />
-    <disconnect from="input" method="removeLogOutput" to="output" />
+	<input class="greta.application.modular.controls.LogsController" lib_id="greta_modular" />
+	<output class="greta.core.util.log.LogOutput" lib_id="greta_util" />
+	<connect from="input" method="addLogOutput" to="output" />
+	<disconnect from="input" method="removeLogOutput" to="output" />
 </connector>
 </source>
 In this exemple, if you try to connect a module <code>module1</code> that extends <code>greta.application.modular.controls.LogsController</code> with an other module <code>module2</code> that extends <code>greta.core.util.log.LogOutput</code> the program will call :
@@ -175,12 +175,12 @@ If the identifier is wrong or if the module is not loaded (missing library, erro
 ''exemple of menu :''
 <source lang="xml">
 <menu name="Add">
-    <menu name="Logs">
-        <item module="Logs" name="Controller" />
-        <item module="LogPrinter" name="Log Printer" />
-        <item module="LogFile" name="Log File" />
-    </menu>
-    <item module="BehaviorPlanner" name="Behavior Planner" />
+	<menu name="Logs">
+		<item module="Logs" name="Controller" />
+		<item module="LogPrinter" name="Log Printer" />
+		<item module="LogFile" name="Log File" />
+	</menu>
+	<item module="BehaviorPlanner" name="Behavior Planner" />
 </menu>
 </source>
 
@@ -211,7 +211,7 @@ This file is used by [[GretaModular]].
 	<xs:complexType name="libdependent" >
 		<xs:attribute name="lib_id" type="xs:string" use="required"/>
 	</xs:complexType>
-	
+
 	<xs:complexType name="objecttype">
 		<xs:complexContent>
 			<xs:extension base="libdependent">
@@ -219,14 +219,14 @@ This file is used by [[GretaModular]].
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	
+
 	<xs:element name="style">
 		<xs:complexType>
 			<xs:attribute name="name" type="xs:string" use="required"/>
 			<xs:attribute name="color" type="xs:string" default="0xFDFDFD" />
 		</xs:complexType>
 	</xs:element>
-	
+
 	<xs:element name="menu">
 		<xs:complexType>
 			<xs:sequence>
@@ -243,7 +243,7 @@ This file is used by [[GretaModular]].
 			<xs:attribute name="name" type="xs:string" use="required"/>
 		</xs:complexType>
 	</xs:element>
-	
+
 	<xs:simpleType name="fromto">
 		<xs:restriction base="xs:string">
 			<xs:enumeration value="null"/>
@@ -251,20 +251,20 @@ This file is used by [[GretaModular]].
 			<xs:enumeration value="output"/>
 		</xs:restriction>
 	</xs:simpleType>
-	
+
 	<xs:simpleType name="setongeton">
 		<xs:restriction base="xs:string">
 			<xs:enumeration value="object"/>
 			<xs:enumeration value="frame"/>
 		</xs:restriction>
 	</xs:simpleType>
-	
+
 	<xs:complexType name="connectionmethodtype" >
 		<xs:attribute name="from" type="fromto" use="required"/>
 		<xs:attribute name="to" type="fromto" use="required"/>
 		<xs:attribute name="method" type="method_name" use="required"/>
 	</xs:complexType>
-	
+
 	<xs:simpleType name="parametertype">
 		<xs:restriction base="xs:string">
 			<xs:enumeration value="boolean"/>
@@ -277,7 +277,7 @@ This file is used by [[GretaModular]].
 			<xs:enumeration value="string"/>
 		</xs:restriction>
 	</xs:simpleType>
-	
+
 	<xs:simpleType name="frametype">
 		<xs:restriction base="xs:string">
 			<xs:enumeration value="object"/>
@@ -285,19 +285,19 @@ This file is used by [[GretaModular]].
 			<xs:enumeration value="noFrame"/>
 		</xs:restriction>
 	</xs:simpleType>
-	
+
 	<xs:simpleType name="method_name" >
 		<xs:restriction base="xs:string">
 			<xs:pattern value="([a-zA-Z_$]([0-9])*)*"/>
 		</xs:restriction>
 	</xs:simpleType>
-	
+
 	<xs:simpleType name="class_name" >
 		<xs:restriction base="xs:string">
 			<xs:pattern value="([a-zA-Z_$]([0-9])*)+([.]([a-zA-Z_$]([0-9])*)+)*"/>
 		</xs:restriction>
 	</xs:simpleType>
-	
+
 	<xs:element name="greta_modular">
 		<xs:complexType>
 			<xs:all>
@@ -435,7 +435,7 @@ This file is used by [[GretaModular]].
 			<xs:field xpath="@style"/>
 		</xs:keyref>
 	</xs:element>
-	
+
 	<xs:element name="greta_modulated">
 		<xs:complexType>
 			<xs:all>

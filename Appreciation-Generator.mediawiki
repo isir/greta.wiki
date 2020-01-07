@@ -52,7 +52,7 @@ When you click on the Appreciation Generator in the Modular GUI, you can see sev
 
 [[http://greta.isir.upmc.fr/images/5/5a/AppreciationGeneratorOptions.png|100%]]
 
-* '''Computation method for user's engagement''': the Appreciation Generator computes user's engagement level (low, high) with the length of user's speaking turns. You can choose between two methods for the computation of user's engagement level:  either a statistical method, or a threshold-based method. More details on these methods can be found in [[AppreciationGenerator#References|Campano et al., 2015]].
+* '''Computation method for user's engagement''': the Appreciation Generator computes user's engagement level (low, high) with the length of user's speaking turns. You can choose between two methods for the computation of user's engagement level: either a statistical method, or a threshold-based method. More details on these methods can be found in [[AppreciationGenerator#References|Campano et al., 2015]].
 * '''Policy for the generation of agent's sentences''': the Appreciation Generator is able to generate appreciation sentences about topics. You can choose between appreciation sentences with other-repetition, appreciation sentences without other-repetitions, or no appreciation sentence at all. In the last case, a default sentence will be played. You can specify the default sentence in the DISCO scenario.
 * '''Show user's engagement statistics''': when this box is checked, it displays a window giving information in real-time about the length of user's speaking turns, and the engagement level which is computed.
 * '''Enable the detection of user's appreciations (WOZ)''': this option displays a window allowing an expert for detecting appreciations in user's speech (Wizard-Of-Oz). The expert can click on two buttons: one when a negative appreciation is detected, and one when a positive appreciation is detected. This input is used by the Appreciation Generator Module to control agent's behaviours when it is in listener mode.
@@ -78,12 +78,12 @@ Then, proceed with the following steps:
 == Configure the database ==
 
 Two types of database files are needed for the Appreciation Generator Module:
-* '''object description file''': an xml file containing the description of the different objects discussed in the dialogue scenario, on which an appreciation task could be triggered. This file should be formatted as the file you can find in <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/objectsAndCharactersDescription.xml</code>.
-* '''agent's preferences file''': an xml file containing agent's preferences for objects. This file should be formatted as the file you can find in <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/agentPreferencesForObjects.xml</code>. An object referenced in the '''agent's preference file''' should be included in the '''object description file'''.
+* '''object description file''': an XML file containing the description of the different objects discussed in the dialogue scenario, on which an appreciation task could be triggered. This file should be formatted as the file you can find in <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/objectsAndCharactersDescription.xml</code>.
+* '''agent's preferences file''': an XML file containing agent's preferences for objects. This file should be formatted as the file you can find in <code><GRETA_DIR>/bin/Projects/A11/ParameterFiles/agentPreferencesForObjects.xml</code>. An object referenced in the '''agent's preference file''' should be included in the '''object description file'''.
 
 == Writing a DISCO scenario that uses the Appreciation Generator ==
 
-The Appreciation Generator is tightly coupled with the DISCO Dialogue Manager. When you write a DISCO scenario file (.d4g.xml) that you want to use with the Appreciation Generator Module, you have to write specific information in that file. In order to help you to write your own scenario, open these two example files in a text editor: 
+The Appreciation Generator is tightly coupled with the DISCO Dialogue Manager. When you write a DISCO scenario file (.d4g.xml) that you want to use with the Appreciation Generator Module, you have to write specific information in that file. In order to help you to write your own scenario, open these two example files in a text editor:
 * <code><GRETA_DIR>/bin/Common/Data/DiscoScenarios/A11Project/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.d4g.xml</code>
 * <code><GRETA_DIR>/bin/Common/Data/DiscoScenarios/A11Project/D4G/DemoAppreciationGenerator/DemoAppreciationGenerator.properties</code>
 
@@ -93,31 +93,31 @@ Copy/paste the following code in your dialogue scenario:
 
 <source>
 #!xml
-<!-- MODIFY WITH CAUTION. 
+<!-- MODIFY WITH CAUTION.
 Appreciation task. -->
 
-<agent  id="AppreciationTask" text="{inputPath}{currentAppreciationQuestion}" eval ="currentTarget = discoPlanner.sendCommand_String('getCurrentTopic')" >
-	 
+<agent id="AppreciationTask" text="{inputPath}{currentAppreciationQuestion}" eval ="currentTarget = discoPlanner.sendCommand_String('getCurrentTopic')" >
+
 	<user text="aime">
-		<agent text="{discoPlanner.sendCommandWithString_String('generateAppreciation', 
+		<agent text="{discoPlanner.sendCommandWithString_String('generateAppreciation',
 					'aime', inputPath + currentDefaultSentence,
 					'POSITIVE', currentTarget, 'aimer', 'VERB')}"/>
-	</user>	
+	</user>
 	<user text="aime pas">
-		<agent text="{discoPlanner.sendCommandWithString_String('generateAppreciation', 
+		<agent text="{discoPlanner.sendCommandWithString_String('generateAppreciation',
 					'aime pas', inputPath + currentDefaultSentence,
 					'NEGATIVE', currentTarget, 'aimer', 'VERB')}"/>
-	</user>	
+	</user>
 	<user text="ne sais pas">
-		<agent text="{discoPlanner.sendCommandWithString_String('generateAppreciation', 
+		<agent text="{discoPlanner.sendCommandWithString_String('generateAppreciation',
 					currentTarget, inputPath + currentDefaultSentence)}"/>
 	</user>
-	
+
 </agent>
 </source>
 
-This task is composed of 4 speaking turns. The 4th speaking turn is a user turn automatically added by DISCO, so you don't need to write it. The 3rd speaking turn corresponds to an agent's speaking turn, and it is generated by the Appreciation Generator Module. It calls the method <code>generateAppreciation</code> in the Appreciation Generator Module, that takes several parameters in argument and returns agent's sentence (a FML xml file path).
- 
+This task is composed of 4 speaking turns. The 4th speaking turn is a user turn automatically added by DISCO, so you don't need to write it. The 3rd speaking turn corresponds to an agent's speaking turn, and it is generated by the Appreciation Generator Module. It calls the method <code>generateAppreciation</code> in the Appreciation Generator Module, that takes several parameters in argument and returns agent's sentence (a FML file path).
+
 You can modify this task in order to change user's possible answers. In this case, be sure to:
 * pass the correct parameters to the <code>generateAppreciation</code> method (see Javadoc for details)
 * add the appreciation words in the lexicon of appreciation words <code>appreciationWordsLexicon.xml</code>, located in the source code of the Appreciation Generator Module (<code><GRETA_DIR>/auxiliary/AppreciationGenerator/src/greta/auxiliary/apprgenerator/database/appreciationWordsLexicon.xml</code>).
@@ -128,7 +128,7 @@ Copy/paste the following code in your dialogue scenario::
 
 <source>
 #!xml
-<!-- DO NOT MODIFY. 
+<!-- DO NOT MODIFY.
 Tasks required with DISCO to test whether an appreciation task should be triggered. If so, call the appreciation task. -->
 
 <t:task id="AppreciationProcess">
@@ -136,15 +136,15 @@ Tasks required with DISCO to test whether an appreciation task should be trigger
 		<t:step name="appreciationDecision" task="AppreciationDecision"/>
 		<t:step name="appreciationTrigger" task="AppreciationTrigger"/>
 	</t:subtasks>
-</t:task> 
+</t:task>
 
 <t:task id="AppreciationDecision">
-	
+
 	<t:script>
 		appreciationTrigger = discoPlanner.sendCommand_Boolean('getAppreciationDecision', false);
 	</t:script>
-	
-</t:task> 
+
+</t:task>
 
 <t:task id="AppreciationTrigger" >
 	<t:subtasks id="subAppreciationTrigger1" >
@@ -153,13 +153,13 @@ Tasks required with DISCO to test whether an appreciation task should be trigger
 	</t:subtasks>
 	<t:subtasks id="subAppreciationTrigger2" >
 		<t:step name="noAppreciation" task="NoAppreciation"/>
-		<t:applicable> appreciationTrigger == false  </t:applicable>
+		<t:applicable> appreciationTrigger == false </t:applicable>
 	</t:subtasks>
-</t:task> 
+</t:task>
 
 <t:task id="NoAppreciation">
 	<t:script> appreciationTrigger = appreciationTrigger; </t:script>
-</t:task> 
+</t:task>
 
 </source>
 
@@ -175,8 +175,8 @@ Copy/paste the following lines in your scenario:
 <source>
 #!xml
 
-<!-- Initialization script. -->  
-<t:script init="true"> 
+<!-- Initialization script. -->
+<t:script init="true">
 
 	var discoPlanner = Packages.greta.auxiliary.disco.DiscoPlanner
 	<!-- Path where the FML files for this scenario are stored. -->
@@ -189,18 +189,18 @@ Copy/paste the following lines in your scenario:
 	var currentDefaultSentence = "";
 	<!-- Question that asks user's appreciation (1st turn of an appreciation task). -->
 	var currentAppreciationQuestion ="";
-	
+
 </t:script>
 
 </source>
 
-Update the value of the variable <code>inputPath</code> so as it is set to the directory where you store the FML xml files for your scenario.
+Update the value of the variable <code>inputPath</code> so as it is set to the directory where you store the FML files for your scenario.
 
 === Step 4: initialization tasks for the Appreciation Generator Module. ===
 
 Before the Appreciation Module could trigger an appreciation task, it needs some information related to this task. You need to provide:
-* '''the default sentence''' (in FML xml format) that will be said by the ECA in the 3rd turn of a an appreciation task. This sentence is used only if the model is used in the "no appreciation" mode (see the different options above), or if the agent has no preference for the target.
-* '''the appreciation question''' (in FML xml format) that will be said by the ECA in the 1st turn of a an appreciation task (ex: Do you like this statue ?).
+* '''the default sentence''' (in FML format) that will be said by the ECA in the 3rd turn of a an appreciation task. This sentence is used only if the model is used in the "no appreciation" mode (see the different options above), or if the agent has no preference for the target.
+* '''the appreciation question''' (in FML format) that will be said by the ECA in the 1st turn of a an appreciation task (ex: Do you like this statue ?).
 * '''the name of the dialogue topic'''. The current topic is used as a target for the appreciation task. The topic name must be included in the database scenario file containing all scenario objects. You have to call a method belonging to the Appreciation Generator Module to set the current topic (see example below).
 
 The file <code>DemoAppreciationGenerator.d4g.xml</code> provides different examples on how to write an initialization task. An initialization task should look like this:
@@ -209,13 +209,13 @@ The file <code>DemoAppreciationGenerator.d4g.xml</code> provides different examp
 #!xml
 
 <t:task id="InitTopicObjetSoldat">
-	
+
 	<t:script>
-		currentDefaultSentence = "soldat_sculptureBronze.xml"; 
+		currentDefaultSentence = "soldat_sculptureBronze.xml";
 		currentAppreciationQuestion = "soldat_questionAppreciation.xml";
-		discoPlanner.sendCommandWithString_String('setCurrentTopic', "le style baroque"); 
+		discoPlanner.sendCommandWithString_String('setCurrentTopic', "le style baroque");
 	</t:script>
-	
+
 </t:task>
 
 </source>
@@ -239,7 +239,7 @@ Examples are provided in the scenario file <code>DemoAppreciationGenerator.d4g.x
 	<t:subtasks id="subObjetSoldat">
 		<t:step name="vuSoldat" task="VuSoldat" />
 		<t:step name="appreciationProcess1" task="AppreciationProcess"/>
-		<t:step name="periodeSoldat" task="PeriodeSoldat"/> 
+		<t:step name="periodeSoldat" task="PeriodeSoldat"/>
 		<t:step name="appreciationProcess2" task="AppreciationProcess"/>
 		<t:step name="questionStyleStatue" task="QuestionStyleStatue"/>
 		<t:step name="appreciationProcess3" task="AppreciationProcess"/>
@@ -256,7 +256,7 @@ In this example you can observe 4 locations where an appreciation task could be 
 For each initialization task in your dialogue scenario with an id <code>InitializationTaskId</code>, write:
 <source>
 #!xml
-Propose.Should(InitializationTaskId)@generate  = false
+Propose.Should(InitializationTaskId)@generate = false
 </source>
 
 This will prevent DISCO from generating this task outside of your dialogue scenario.
@@ -272,11 +272,11 @@ For example, the file <code>DemoAppreciationGenerator.properties</code> contains
 
 <source>
 #!xml
-Propose.Should(InitTopicObjetSoldat)@generate  = false
-Propose.Should(InitTopicObjetBaiserDeKlimt)@generate  = false
-Propose.Should(InitTopicObjetLeconAnatomie)@generate  = false
-Propose.Should(InitTopicObjetChienBallon)@generate  = false
-Propose.Should(InitTopicObjetCompositionA)@generate  = false
+Propose.Should(InitTopicObjetSoldat)@generate = false
+Propose.Should(InitTopicObjetBaiserDeKlimt)@generate = false
+Propose.Should(InitTopicObjetLeconAnatomie)@generate = false
+Propose.Should(InitTopicObjetChienBallon)@generate = false
+Propose.Should(InitTopicObjetCompositionA)@generate = false
 Ok@format = réponse libre (optionnel)
 </source>
 

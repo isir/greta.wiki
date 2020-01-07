@@ -1,6 +1,6 @@
 = Greta: Embodied Conversational Agent =
 
-[[http://greta.isir.upmc.fr/images/2/22/Greta_hello.png|right|200px]] 
+[[http://greta.isir.upmc.fr/images/2/22/Greta_hello.png|right|200px]]
 
 '''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
 
@@ -20,7 +20,7 @@ You can find the [http://www.tsi.enst.fr/~pelachau/Greta/files/form.php installe
 == Content of the wiki pages ==
 The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see in the sidebar at right the wiki is divided in 4 areas:
 * '''''Getting started with Greta''''': here you will find tutorials about how install the platform and getting start with it. It will give you a guide in the installation's steps and also examples to how use the platform, generate gestures, facial expressions, hand shapes and instances for interacion;
-* '''''Overview''''': in this section you will have more details about the main modules of the platform, what are thier functionalities and how to use them; 
+* '''''Overview''''': in this section you will have more details about the main modules of the platform, what are thier functionalities and how to use them;
 * '''''Projects''''': to have an idea of which project Greta is involved in;
 * '''''Others''''': you will find information about others modules
 
@@ -28,4 +28,3 @@ Note that the '''''code''''' in the github is divided in '''''3 branches''''':
 * '''''master''''': is the main version that contain all the latest modifications (Download this);
 * '''''gaze''''': containes the main platform + the gaze model(not the lastest version);
 * '''''multi-character''''': containes the multi-agent model and the latest version of gaze model;
-   

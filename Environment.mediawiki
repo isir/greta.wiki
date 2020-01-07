@@ -4,18 +4,18 @@ The Environment module is used to add characters and objects into a scene. This 
 
 TreeNode :
 <source>
-    /**
-    * @param XYZ for the direction, scale, rotation
-    */
-    public TreeNode(float x, float y, float z,
-                    float ox, float oy, float oz, float ow,
-                    float sx, float sy, float sz
-                    ) {
-        this.children = new ArrayList<Node>();
-        position = new Vec3f(x, y, z);
-        orientation = new Quaternion(ox, oy,  oz, ow);
-        scale = new Vec3f(sx, sy , sz);
-    }
+/**
+* @param XYZ for the direction, scale, rotation
+*/
+public TreeNode(float x, float y, float z,
+				float ox, float oy, float oz, float ow,
+				float sx, float sy, float sz
+				) {
+	this.children = new ArrayList<Node>();
+	position = new Vec3f(x, y, z);
+	orientation = new Quaternion(ox, oy, oz, ow);
+	scale = new Vec3f(sx, sy , sz);
+}
 </source>
 
 Class diagram

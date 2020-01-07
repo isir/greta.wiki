@@ -18,4 +18,3 @@ This interface describes an object that can receive a list of Signals.
 Typicaly, the Signals are provided by SignalEmitters.
 
 The SignalPerformer can use the transmitted Signals as it wants. But it must consider that other SignalPerformers can use the same Signals.
-
