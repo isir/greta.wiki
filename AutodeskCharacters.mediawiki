@@ -1,24 +1,24 @@
 Voici la liste des paramètres qui ont servi à la créations des différents personnages.
 ==Paramettres de Generation==
-'''Name''' : Dépend du personnage
-'''Character Heigth''' : Dépend de la taille du personnage
-'''Poly Resolutions''' : Pour Greta il ne faut que la plus haute résolution ('''High''')
-'''Geometry''' : '''Triangles'''
-'''Textures''' : '''Clothes''' c'est le minimum. Les autres ne servent pas encore dans Greta.
-'''Facial Expressions''' : '''Facial bone rig'''
-'''Generate''' : Generic .fbx
-'''Skeleton Resolution ''' : '''High'''
-'''Character Orientation''' : Y-up
+ '''Name''' : Dépend du personnage
+ '''Character Heigth''' : Dépend de la taille du personnage
+ '''Poly Resolutions''' : Pour Greta il ne faut que la plus haute résolution ('''High''')
+ '''Geometry''' : '''Triangles'''
+ '''Textures''' : '''Clothes''' c'est le minimum. Les autres ne servent pas encore dans Greta.
+ '''Facial Expressions''' : '''Facial bone rig'''
+ '''Generate''' : Generic .fbx
+ '''Skeleton Resolution ''' : '''High'''
+ '''Character Orientation''' : Y-up
 
 == Importation dans Greta ==
 Il faut 3D studio max + un plugin d'exportation pour le format Ogre.
 Celui nécessaire ici est
-[http://www.ogre3d.org/tikiwiki/tiki-index.php?page=Easy+Ogre+Exporter|Easy Ogre Exporter]
+[http://wiki.ogre3d.org/tiki-index.php?page=Easy%20Ogre%20Exporter|Easy Ogre Exporter]
 
 ===Dans 3D studio max===
 ====Importer le fbx généré====
 Bouton "max" en haut à gauche->import/importer et choisir le fichier fbx.
-'''Attention''' dans le popup "FBX Importer" dans la catégorie Include/Inclure->Animation->"Bone creation"/"Création de structure" pour l'option "Bone conversion"/"Conversion de structure" il faut choisir "Leave as bones"/"laisser en tant que structure".
+ '''Attention''' dans le popup "FBX Importer" dans la catégorie Include/Inclure->Animation->"Bone creation"/"Création de structure" pour l'option "Bone conversion"/"Conversion de structure" il faut choisir "Leave as bones"/"laisser en tant que structure".
 
 De même, dans la catégorie Include/Inclure->Geometry/Géometrie l'option "Smoothing Grooups"/"Groupe de lissage" doit être cochée.
 
@@ -26,10 +26,12 @@ Puis cliquer sur "OK". Le personnage apparait dans la scène de 3D studio max et
 
 ==== Expoter au format Ogre pour traitement. ====
 Ce qui sera exporté ne pourra pas être utilisable directement dans Greta. On exporte, dans un premier temps, une premier version :
+
 Dans <code><GRETA_DIR>/bin/Player/Data/media/<nom du personnage></code> créez un répertoire nommé "export".
-Puis dans 3DS Max, Bouton "max"(toujours en haut à gauche)->export/exporter, sélectionnez ce nouveau répertoire. pour le nom du fichier, mettez ce que vous voulez (ça n'a pas d'importance). Par contre, pour le type de fichier, il faut choisir "Ogre Scene (*.SCENE)" qui correspond au plugin cité ci-dessus. Validez.
-Dans le popup "Easy Ogre Exporter" qui apparait, les options doivent être :
-Sont notées en '''gras''' les valeurs importantes.
+
+Puis dans 3DS Max, Bouton "max"(toujours en haut à gauche)->export/exporter, sélectionnez ce nouveau répertoire. Pour le nom du fichier, mettez ce que vous voulez (ça n'a pas d'importance). Par contre, pour le type de fichier, il faut choisir "Ogre Scene (*.SCENE)" qui correspond au plugin cité ci-dessus. Validez.
+
+Dans le popup "Easy Ogre Exporter" qui apparait, les options doivent être (sont notées en '''gras''' les valeurs importantes) :
 {| class="wikitable"
 | Ogre version
 | '''Ogre 1.7'''
@@ -67,11 +69,14 @@ Sont notées en '''gras''' les valeurs importantes.
 |}
 
 Cliquer sur "OK". Si un de vos répertoire contient des accents, il se peut que des erreurs s'affichent. Ignorez les.
-Puis un popup de Warning apparait : "Warning : Vertex found with more than 4 weights on : ....." Fermez se popup, ce n'est pas grave.
+
+Puis un popup de Warning apparait : "Warning : Vertex found with more than 4 weights on : .....". Fermez ce popup, ce n'est pas grave.
+
 Enfin, après quelques secondes de moulinette, apparait le popup "Export done successfully." Fermez le, on en a fini avec 3D studio max.
 
 === Dans NetBeans ===
 Ouvrez le projet '''CorrectionMesh''' (<code><GRETA_DIR>/tools/CorrectionMesh</code>).
+
 Editez la classe '''correctionmesh.AutodeskCharacter.java'''. Ce fichier contient un script qui va normaliser ce qui a été exporté précédemment.
 Il y a plusieurs champs String. Ne vous en faites pas, il n'y en a que un ou deux à modifier :
 * <code>static private String characterName = <nome du personnage></code> doit correspondre au répertoire contenant le sous-répertoire "export" de l’étape précédente
@@ -97,11 +102,11 @@ Le fichier <code><type>.material</code> ne vous sert plus à rien. Vous pouvez l
 Maintenant que l'on à notre joli mesh, il faut que Greta puisse l'utiliser.
 Allez dans le fichier <code><GRETA_DIR>/bin/Player/Data/agentList.xml</code>, scrollez tout en bas et ajoutez-y ces quelques lignes :
 
-<code>
+<source>
 <agent name="<aspect>" type="autodesk" scale="1">
 	<all mesh="<nom du personnage>/<type>.mesh" />
 </agent>
-</code>
+</source>
 
 Où <code><aspect></code> correspond au paramètre ASPECT dans les fichier .ini du personnage.
 La norme devrait-être <code><nom du personnage></code> pour une valeur par défaut, ou <code><nom du personnage>.<type></code> pour les apparences supplémentaire d'un même perso. ex : "camille" pour l’apparence par défaut de camille, "camille.patient" pour sa tenue de patiente d’hôpital.
@@ -112,85 +117,85 @@ Et voila, vous pouvez maintenant utiliser ce nouvel aspect dans Greta.
 
 == Camille ==
 ===Visage===
-'''Globalement''' :
+ '''Globalement''' :
 {| class="wikitable"
 | Katherine ||<nowiki>| | | - | | | | |</nowiki>|| Jenna
 |}
-'''Spécifiquement''' : 
-'''bouche'''
+ '''Spécifiquement''' :
+ '''bouche'''
 {| class="wikitable"
 | Katherine ||<nowiki>| - | | | | | | |</nowiki>|| Jenna
 |}
-'''nez''' :
+ '''nez''' :
 {| class="wikitable"
 | Katherine ||<nowiki> - | | | | | | | |</nowiki>|| Jenna
 |}
-'''peau''' : Les peaux ne sont pas nommées... Celle utilisée est la 4ème non-premium.
-'''yeux''' : Idem pour les yeux. C'est la 18ème texture (vert, legerement marron autour de la pupille).
-'''cheveux''' : 24ème coiffure, 3ème couleur.
+ '''peau''' : Les peaux ne sont pas nommées... Celle utilisée est la 4ème non-premium.
+ '''yeux''' : Idem pour les yeux. C'est la 18ème texture (vert, legerement marron autour de la pupille).
+ '''cheveux''' : 24ème coiffure, 3ème couleur.
 
 === Corps ===
-'''Globalement''' :
+ '''Globalement''' :
 {| class="wikitable"
 | Zoe ||<nowiki>| | | | | | - | |</nowiki>|| Cathy
 |}
-'''Spécifiquement''' : pas de spécificité.
-'''Vétements''' : Peu importe
-'''Taille''' : 1m72
+ '''Spécifiquement''' : pas de spécificité.
+ '''Vétements''' : Peu importe
+ '''Taille''' : 1m72
 
 == Laure ==
 ===Visage===
-'''Globalement''' :
+ '''Globalement''' :
 {| class="wikitable"
 | Amy ||<nowiki>| | | | - | | | |</nowiki>|| Morgan
 |}
-'''Spécifiquement''' : 
-'''bouche'''
+ '''Spécifiquement''' :
+ '''bouche'''
 {| class="wikitable"
 | Amy
 |}
-'''peau''' : Celle utilisée est la 17ème non-premium, 2ème variation.
-'''yeux''' : C'est la 14ème texture (bleu-vert).
-'''cheveux''' : avant dernière coiffure, 5ème couleur.
+ '''peau''' : Celle utilisée est la 17ème non-premium, 2ème variation.
+ '''yeux''' : C'est la 14ème texture (bleu-vert).
+ '''cheveux''' : avant dernière coiffure, 5ème couleur.
 
 ===Corps===
-'''Globalement''' :
+ '''Globalement''' :
 {| class="wikitable"
 | Grace ||<nowiki>| | | | - | | | |</nowiki>|| Adrienne
 
 |}
-'''Spécifiquement''' : pas de spécificité.
-'''Vétements''' : Peu importe
-'''Taille''' : 1m72
+ '''Spécifiquement''' : pas de spécificité.
+ '''Vétements''' : Peu importe
+ '''Taille''' : 1m72
 
 == Rodrigue ==
 ===Visage===
-'''Globalement''' :
+ '''Globalement''' :
 {| class="wikitable"
 | Sean ||<nowiki>| | | - | | | |</nowiki>|| Amy (Female)
 |}
-'''Spécifiquement''' : 
-'''bouche'''
+ '''Spécifiquement''' :
+ '''bouche'''
 {| class="wikitable"
 | Sean ||<nowiki>| - | | | | | | |</nowiki>|| Timothy
 |}
-'''menton''' :
+ '''menton''' :
 {| class="wikitable"
 | Sean
 |}
-'''peau''' : Celle utilisée est la 22ème non-premium.
-'''yeux''' : C'est la 5ème texture (bleu foncé).
-'''cheveux''' : 2ème coiffure, 2ème couleur.
-'''nez''' :
+ '''peau''' : Celle utilisée est la 22ème non-premium.
+ '''yeux''' : C'est la 5ème texture (bleu foncé).
+ '''cheveux''' : 2ème coiffure, 2ème couleur.
+ '''nez''' :
 {| class="wikitable"
 | Sean ||<nowiki>| | | | - | | | |</nowiki>|| Timothy
 |}
 
 ===Corps===
-'''Globalement''' :
+ '''Globalement''' :
 {| class="wikitable"
 | Stephan ||<nowiki>| | | | - | | | |</nowiki>|| Biff
 |}
-'''Spécifiquement''' : pas de spécificité.
-'''Vétements''' : Peu importe
-'''Taille''' : 1m83
+ '''Spécifiquement''' : pas de spécificité.
+ '''Vétements''' : Peu importe
+ '''Taille''' : 1m83
