@@ -36,7 +36,7 @@
   - [[FaceLibraryViewer]]
   - [[Gaze]]
     - [[Gaze behavior in a group]]
-  - [[Head, Shoulder & Torso]]
+  - [[Head, Shoulder and Torso]]
   - [[Noise]]
 
 * [[Back Channels]]
