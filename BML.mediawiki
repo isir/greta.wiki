@@ -12,8 +12,7 @@
 |}
 
 The lexeme attribute is usefull when no references are given. Greta will thus match the first signal in the library using the given lexeme.
-<source lang="xml" line>
-<head end="2" id="p1_0" lexeme="nod" start="0">
+<source lang="xml">
 	<description priority="1" type="gretabml">
 		<reference>Nod_Big</reference>
 		<intensity>1.000</intensity>
@@ -25,7 +24,6 @@ The lexeme attribute is usefull when no references are given. Greta will thus ma
 		<OPN.value>0.000</OPN.value>
 		<TEN.value>0.000</TEN.value>
 	</description>
-</head>
 </source>
 
 ==Gesture==
