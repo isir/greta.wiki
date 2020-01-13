@@ -29,9 +29,7 @@ This class can be found in the FaceLibraryViewer project (in the tools folder). 
 
 The first one sends a list of AUs. These AUs are send whenever a slider value is modified, thus the result of the facial expression can be viewed "in real time" on the player.
 
-<source>
-#!java
-
+<source lang="java">
 public void sendAUAPFrame(AUAPFrame auapAnimation, String requestId) {
 	ArrayList<AUAPFrame> list = new ArrayList<AUAPFrame>();
 	list.add(auapAnimation);
@@ -43,9 +41,7 @@ public void sendAUAPFrame(AUAPFrame auapAnimation, String requestId) {
 
 This one adds the corresponding AU to the list whenever a slider value is modified (with its intensity and side, if asymmetric). It then call the sendAUAPFrame function described above.
 
-<source>
-#!java
-
+<source lang="java">
 private void SliderAU39LeftStateChanged(javax.swing.event.ChangeEvent evt) {
 	int slider_value1 = SliderAU39Left.getValue();
 	double temp_intensity = slider_value1 / 100.0;
@@ -60,9 +56,7 @@ private void SliderAU39LeftStateChanged(javax.swing.event.ChangeEvent evt) {
 
 The last one is related to the "show modifications" option in the menu. It displays the facial expression settings, as used in the facelibrary.xml. Once displayed, you have to copy/paste it in the XML file.
 
-<source>
-#!java
-
+<source lang="java">
 private void jMenuItem1ActionPerformed(java.awt.event.ActionEvent evt) {
 	// TODO add the code for saving FAP file in XML format
 

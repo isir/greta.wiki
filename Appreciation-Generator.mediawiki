@@ -91,8 +91,7 @@ The Appreciation Generator is tightly coupled with the DISCO Dialogue Manager. W
 
 Copy/paste the following code in your dialogue scenario:
 
-<source>
-#!xml
+<source lang="xml">
 <!-- MODIFY WITH CAUTION.
 Appreciation task. -->
 
@@ -126,8 +125,7 @@ You can modify this task in order to change user's possible answers. In this cas
 
 Copy/paste the following code in your dialogue scenario::
 
-<source>
-#!xml
+<source lang="xml">
 <!-- DO NOT MODIFY.
 Tasks required with DISCO to test whether an appreciation task should be triggered. If so, call the appreciation task. -->
 
@@ -160,7 +158,6 @@ Tasks required with DISCO to test whether an appreciation task should be trigger
 <t:task id="NoAppreciation">
 	<t:script> appreciationTrigger = appreciationTrigger; </t:script>
 </t:task>
-
 </source>
 
 These tasks are required to decide whether an appreciation task should be triggered or not given the current values of model parameters. Do not modify these tasks.
@@ -172,9 +169,7 @@ The initialization script includes the declaration and the initialization of the
 Copy/paste the following lines in your scenario:
 
 
-<source>
-#!xml
-
+<source lang="xml">
 <!-- Initialization script. -->
 <t:script init="true">
 
@@ -191,7 +186,6 @@ Copy/paste the following lines in your scenario:
 	var currentAppreciationQuestion ="";
 
 </t:script>
-
 </source>
 
 Update the value of the variable <code>inputPath</code> so as it is set to the directory where you store the FML files for your scenario.
@@ -205,9 +199,7 @@ Before the Appreciation Module could trigger an appreciation task, it needs some
 
 The file <code>DemoAppreciationGenerator.d4g.xml</code> provides different examples on how to write an initialization task. An initialization task should look like this:
 
-<source>
-#!xml
-
+<source lang="xml">
 <t:task id="InitTopicObjetSoldat">
 
 	<t:script>
@@ -217,7 +209,6 @@ The file <code>DemoAppreciationGenerator.d4g.xml</code> provides different examp
 	</t:script>
 
 </t:task>
-
 </source>
 
 An initialization task for a topic should be written before the agent and the user start the discussion of the topic. The file <code>DemoAppreciationGenerator.d4g.xml</code> provides examples on where initialization tasks should be placed in the scenario.
@@ -226,15 +217,13 @@ An initialization task for a topic should be written before the agent and the us
 
 You don't want the ECA to trigger an appreciation task anywhere in the dialogue, because it can lead to some odd dialogue transitions. For this reason, you have indicate the location where an appreciation task could be launched. To do that, write a task step at the chosen location in the following form:
 
-<source>
-#!xml
+<source lang="xml">
 <t:step name="appreciationProcess" task="AppreciationProcess"/>
 </source>
 
 Examples are provided in the scenario file <code>DemoAppreciationGenerator.d4g.xml</code>, such as this one:
 
-<source>
-#!xml
+<source lang="xml">
 <t:task id="ObjetSoldat">
 	<t:subtasks id="subObjetSoldat">
 		<t:step name="vuSoldat" task="VuSoldat" />
@@ -254,8 +243,7 @@ In this example you can observe 4 locations where an appreciation task could be 
 === Step 6: write the properties file of the DISCO dialogue scenario. ===
 
 For each initialization task in your dialogue scenario with an id <code>InitializationTaskId</code>, write:
-<source>
-#!xml
+<source lang="xml">
 Propose.Should(InitializationTaskId)@generate = false
 </source>
 
@@ -263,15 +251,13 @@ This will prevent DISCO from generating this task outside of your dialogue scena
 
 The 4th speaking turn of an appreciation task will be automatically added by DISCO, because it adds a user's turn after an agent's turn if a user's turn was not specified in the dialogue scenario. The default sentence for this user's turn is "ok". In an appreciation task, it should "free answer (optional)" instead of "ok". To replace "ok" by "free answer (optional)", write:
 
-<source>
-#!xml
+<source lang="xml">
 Ok@format = free answer (optional)
 </source>
 
 For example, the file <code>DemoAppreciationGenerator.properties</code> contains:
 
-<source>
-#!xml
+<source lang="xml">
 Propose.Should(InitTopicObjetSoldat)@generate = false
 Propose.Should(InitTopicObjetBaiserDeKlimt)@generate = false
 Propose.Should(InitTopicObjetLeconAnatomie)@generate = false

@@ -53,7 +53,7 @@ The '''complete list''' of available features, their types, value ranges and acc
 In the '''SSIFrame''' class the methods to access the provided SSI features (in the SSIFrame) depending on the feature type (i.e. integer, double or string) are described.
 
 
-<source>
+<source lang="java">
 public void performSSIFrames(List<SSIFrame> ssi_frames_list, ID requestId) {
 	for (SSIFrame ssf : ssi_frames_list) {
 		performSSIFrame(ssf, requestId);
@@ -117,12 +117,12 @@ In case a value needs to be set (or updated) in a frame, these are the respectiv
 * '''String''': <code>public void applyValue(SSIFeatureNames which, String value)</code>
 
 This is an example usage of a getter:
-<source>
+<source lang="java">
 int headNod = ssi_frame.getIntValue(SSITypes.SSIFeatureNames.head_nod_cat);
 </source>
 
 This is an example usage of a setter:
-<source>
+<source lang="java">
 SSIFrame frame = new SSIFrame();
 double confidence = 0.5d;
 frame.applyValue(SSIFeatureNames.prosody_msspeech_confidence, confidence);
@@ -161,7 +161,7 @@ The suffix of a feature name contains information about the stored value. These 
 
 == Helper Methods ==
 The interface ''SSITypes'' offers two helper methods:
-<source>
+<source lang="java">
 public static SSIFeatureNames getFeatureName(int ordinal)
 public static boolean isStringFeature(int ordinal)
 </source>
@@ -170,7 +170,7 @@ public static boolean isStringFeature(int ordinal)
 * '''isStringFeature''': Takes in input the ordinal corrensponding to a certain feature listed in the enum and returns '''true''' if that feature has a String value, '''false''' otherwise.
 
 Example:
-<source>
+<source lang="java">
 SSITypes.SSIFeatureNames.isStringFeature(SSIFeatureNames.prosody_msspeech_keyword.ordinal()
 </source>
 
@@ -192,7 +192,7 @@ Although the type of these feature is int, it represents a categorical value. Yo
 * '''SSIVoiceEnergyValues getVoiceEnergyValueName(int cat)''': Takes the categorical value in input and returns the corrensponding category among: ''none'' | ''low'' | ''medium'' | ''high''
 
 Examples
-<source>
+<source lang="java">
 // assuming that frame is the SSIFrame containing the values that we want to print
 
 System.out.println(" +
@@ -204,7 +204,7 @@ System.out.println(" +
 == Complete List of Feature Names ==
 These are the features currently defined in the enum ''SSIFeatureNames'' in the ''SSITypes'' class.
 
-<source>
+<source lang="java">
 null_ssi,                                                   // This is a dummy value used when no feature is found (see method getFeatureName below)
 prosody_voice_activity, // 1                                // Integer, 0 = false, 1 = true
 prosody_voice_systemtime,                                   // Integer, not used at the moment

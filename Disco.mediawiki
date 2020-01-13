@@ -12,7 +12,7 @@ A scenario for Disco consists of a task model and dialogue trees. The task model
 
 Here is an example of a task model, for a job interview scenario (Tardis project, file can be found in <code><GRETA_DIR>/bin/Examples/disco/TardisFirstScenario.d4g.xml</code>):
 
-<source>
+<source lang="xml">
 <t:task id="Top">
 	<t:subtasks id="interviewSteps">
 		<t:step name="welcome" task="Welcome"/>

@@ -1,6 +1,5 @@
 = Gestures =
-<source>
-#!access
+<source lang="access">
 #allow(WIKI_CREATE)
 </source>
 
@@ -11,8 +10,7 @@ In GretaModular, gestures are the movements executed with the arms.
 
 These gestures follow Kendon description of gestures when describing their phases. When executing a gesture, we have a preparation phase, a stroke and a retraction phase.
 
-<source>
-#!access
+<source lang="access">
 #allow(WIKI_CREATE)
 </source>
 
@@ -36,21 +34,19 @@ The category is a single word, like ''performative'' or ''iconic'' for instance.
 * If it uses one or both hands
 * An (optional) adjective to differentiate similar gestures
 
-<source>
-#!xml
+<source lang="xml">
 <gesture category="<categoryName>" id="<actualName>_<Ges/Pos>_<B/R/L>%_<adjective>%">
 </gesture>
 </source>
 
 Examples:
 
-<source>
-#!xml
+<source lang="xml">
 <gesture category="performative" id="accept_Ges_L">
 </gesture>
 </source>
-<source>
-#!xml
+
+<source lang="xml">
 <gesture category="deictic" id="you_Ges_R_High">
 </gesture>
 </source>
@@ -82,8 +78,7 @@ A phase is referenced with a type :
 * STROKE for every phase between STROKE_START and STROKE-END
 
 Examples :
-<source>
-#!xml
+<source lang="xml">
 <gesture category="deictic" id="you_Ges_R_High">
 	<phase type="STROKE-START">
 	</phase>
@@ -91,8 +86,8 @@ Examples :
 	</phase>
 </gesture>
 </source>
-<source>
-#!xml
+
+<source lang="xml">
 <gesture category="iconic" id="count_Ges_R">
 	<phase type="STROKE-START">
 	</phase>
@@ -118,8 +113,7 @@ The hand orientation is described by defining the orientation of the palm and th
 
 Examples :
 
-<source>
-#!xml
+<source lang="xml">
 <phase type="STROKE">
 	<hand distanceFixed="true" fingersOrientationRatio="1.0"
 		handShapeFixed="true" horizontalFixed="true"
@@ -179,8 +173,7 @@ New gestures can be added or edited directly by changing the ''gestuary.xml'' fi
 The GestureEditor actually edit the same ''gestuary.xml'' file.
 
 Examples of complete gestures :
-<source>
-#!xml
+<source lang="xml">
 <gesture category="adjectival" id="large_Ges_B">
 	<phase type="STROKE-START">
 		<hand distanceFixed="true" fingersOrientationRatio="0.5"
@@ -245,7 +238,7 @@ The TouchPosition allows to reference a particular point described in the touchp
 
 In the ''.ini'' file of a character, the following line can be added :
 
-<source>
+<source lang="ini">
 TOUCHPOINT=./BehaviorRealizer/Skeleton/poppy_touchpoint.xml
 </source>
 
@@ -263,8 +256,7 @@ Example :
 In the following example, the touch point is a point situated on the left-bottom part of the head.
 It references the ''skullbase'' bone from the skeleton.
 
-<source>
-#!xml
+<source lang="xml">
 <touchpoints>
 	<touchpoint id="skullbase_L" type="bone" reference="skullbase">
 		<posOffset x="3" y="-3" z="4"/>
@@ -274,8 +266,7 @@ It references the ''skullbase'' bone from the skeleton.
 </source>
 
 This point can then be used in the description of a gesture :
-<source>
-#!xml
+<source lang="xml">
 <gesture category="adaptor" id="head_Pos_L">
 	<phase type="STROKE-START">
 		<hand fingersOrientationRatio="0.5" handShapeFixed="true"

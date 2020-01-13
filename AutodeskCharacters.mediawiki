@@ -102,7 +102,7 @@ Le fichier <code><type>.material</code> ne vous sert plus à rien. Vous pouvez l
 Maintenant que l'on à notre joli mesh, il faut que Greta puisse l'utiliser.
 Allez dans le fichier <code><GRETA_DIR>/bin/Player/Data/agentList.xml</code>, scrollez tout en bas et ajoutez-y ces quelques lignes :
 
-<source>
+<source lang="xml">
 <agent name="<aspect>" type="autodesk" scale="1">
 	<all mesh="<nom du personnage>/<type>.mesh" />
 </agent>
