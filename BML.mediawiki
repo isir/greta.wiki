@@ -12,7 +12,6 @@
 |}
 
 The lexeme attribute is usefull when no references are given. Greta will thus match the first signal in the library using the given lexeme.
-<code>
 <source lang="xml">
 <head end="2" id="p1_0" lexeme="nod" start="0">
 	<description priority="1" type="gretabml">
@@ -28,7 +27,6 @@ The lexeme attribute is usefull when no references are given. Greta will thus ma
 	</description>
 </head>
 </source>
-</code>
 
 ==Gesture==
 The gestures have been extended in Greta with expressivity parameters. Therefore, when using a gesture in Greta, we are using the following extended BML description.
