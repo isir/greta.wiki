@@ -12,7 +12,8 @@
 |}
 
 The lexeme attribute is usefull when no references are given. Greta will thus match the first signal in the library using the given lexeme.
-<source lang="xml">
+<source>
+#!xml
 <head end="2" id="p1_0" lexeme="nod" start="0">
 	<description priority="1" type="gretabml">
 		<reference>Nod_Big</reference>
@@ -30,7 +31,8 @@ The lexeme attribute is usefull when no references are given. Greta will thus ma
 
 ==Gesture==
 The gestures have been extended in Greta with expressivity parameters. Therefore, when using a gesture in Greta, we are using the following extended BML description.
-<source lang="xml">
+<source>
+#!xml
 <gesture id="g01" lexeme="performative=refuse_Ges_L" start="2" end="5">
 	<description priority="1" type="gretabml">
 		<reference>performative=refuse_Ges_L</reference>
@@ -47,7 +49,8 @@ The gestures have been extended in Greta with expressivity parameters. Therefore
 </source>
 
 ==Torso==
-<source lang="xml">
+<source>
+#!xml
 <greta:torso xmlns:greta="gretaNameSpace" end="10" id="torso1"
 	lexeme="BackwardSagittalRightLateral" start="0.000">
 	<description priority="1" type="gretabml">
@@ -85,7 +88,8 @@ The shoulders movement can defined along two axes.
 |none
 |}
 
-<source lang="xml">
+<source>
+#!xml
 <bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" xmlns:ext="http://www.bml-initiative.org/bml/coreextensions-1.0" xmlns:greta="http://perso.telecom-paristech.fr/~pelachau/Greta/" character="Greta" id="bml1">
 	<shoulder id="sh1" start="1.0" end="3.0" lexeme="up" side="both" amount="1">
 	</shoulder>
