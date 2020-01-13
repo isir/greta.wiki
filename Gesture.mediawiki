@@ -1,7 +1,7 @@
 = Gestures =
-<source lang="access">
+```access
 #allow(WIKI_CREATE)
-</source>
+```
 
 [[http://greta.isir.upmc.fr/images/a/a2/Arm_hand.jpg]]
 
@@ -10,9 +10,9 @@ In GretaModular, gestures are the movements executed with the arms.
 
 These gestures follow Kendon description of gestures when describing their phases. When executing a gesture, we have a preparation phase, a stroke and a retraction phase.
 
-<source lang="access">
+```access
 #allow(WIKI_CREATE)
-</source>
+```
 
 [[http://greta.isir.upmc.fr/images/5/51/Gestureskendon.jpg]]
 
@@ -34,22 +34,22 @@ The category is a single word, like ''performative'' or ''iconic'' for instance.
 * If it uses one or both hands
 * An (optional) adjective to differentiate similar gestures
 
-<source lang="xml">
+```xml
 <gesture category="<categoryName>" id="<actualName>_<Ges/Pos>_<B/R/L>%_<adjective>%">
 </gesture>
-</source>
+```
 
 Examples:
 
-<source lang="xml">
+```xml
 <gesture category="performative" id="accept_Ges_L">
 </gesture>
-</source>
+```
 
-<source lang="xml">
+```xml
 <gesture category="deictic" id="you_Ges_R_High">
 </gesture>
-</source>
+```
 
 ==Naming Rules==
 ===Category===
@@ -78,16 +78,16 @@ A phase is referenced with a type :
 * STROKE for every phase between STROKE_START and STROKE-END
 
 Examples :
-<source lang="xml">
+```xml
 <gesture category="deictic" id="you_Ges_R_High">
 	<phase type="STROKE-START">
 	</phase>
 	<phase type="STROKE-END">
 	</phase>
 </gesture>
-</source>
+```
 
-<source lang="xml">
+```xml
 <gesture category="iconic" id="count_Ges_R">
 	<phase type="STROKE-START">
 	</phase>
@@ -100,7 +100,7 @@ Examples :
 	<phase type="STROKE-END">
 	</phase>
 </gesture>
-</source>
+```
 
 
 == Hand configurations ==
@@ -113,7 +113,7 @@ The hand orientation is described by defining the orientation of the palm and th
 
 Examples :
 
-<source lang="xml">
+```xml
 <phase type="STROKE">
 	<hand distanceFixed="true" fingersOrientationRatio="1.0"
 		handShapeFixed="true" horizontalFixed="true"
@@ -167,13 +167,13 @@ Examples :
 		<fingersOrientationSupplementary>INWARD</fingersOrientationSupplementary>
 	</hand>
 </phase>
-</source>
+```
 
 New gestures can be added or edited directly by changing the ''gestuary.xml'' file, or by using the GestureEditor tool.
 The GestureEditor actually edit the same ''gestuary.xml'' file.
 
 Examples of complete gestures :
-<source lang="xml">
+```xml
 <gesture category="adjectival" id="large_Ges_B">
 	<phase type="STROKE-START">
 		<hand distanceFixed="true" fingersOrientationRatio="0.5"
@@ -228,7 +228,7 @@ Examples of complete gestures :
 		</hand>
 	</phase>
 </gesture>
-</source>
+```
 
 == TouchPosition ==
 
@@ -238,9 +238,9 @@ The TouchPosition allows to reference a particular point described in the touchp
 
 In the ''.ini'' file of a character, the following line can be added :
 
-<source lang="ini">
+```ini
 TOUCHPOINT=./BehaviorRealizer/Skeleton/poppy_touchpoint.xml
-</source>
+```
 
 This will allow the character to use the touch points described in ''poppy_touchpoint.xml''.
 
@@ -256,17 +256,17 @@ Example :
 In the following example, the touch point is a point situated on the left-bottom part of the head.
 It references the ''skullbase'' bone from the skeleton.
 
-<source lang="xml">
+```xml
 <touchpoints>
 	<touchpoint id="skullbase_L" type="bone" reference="skullbase">
 		<posOffset x="3" y="-3" z="4"/>
 		<rotOffset x="0" y="0" z="-1"/>
 	</touchpoint>
 </touchpoints>
-</source>
+```
 
 This point can then be used in the description of a gesture :
-<source lang="xml">
+```xml
 <gesture category="adaptor" id="head_Pos_L">
 	<phase type="STROKE-START">
 		<hand fingersOrientationRatio="0.5" handShapeFixed="true"
@@ -280,7 +280,7 @@ This point can then be used in the description of a gesture :
 		</hand>
 	</phase>
 </gesture>
-</source>
+```
 
 == Symbolic Positions==
 To keep the gesture description in abstraction level, the possible values of gesture attributes are symbolically setup. For instance the symbolical values for wrist locations (vertical, horizontal, frontal) are adopted from the concentric gestural space of McNeill (2002). The abbreviations are used like C as Center, CC as Center-Center, P as Periphery, EP as Extreme Periphery,and Opp as Opposite Side.

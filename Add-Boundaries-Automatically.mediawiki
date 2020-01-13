@@ -16,7 +16,7 @@ This is the common method to format '''FML-APML''' documents for Greta. The <cod
 
 You can find the python script : addBoundaries.py
 
-<source lang="python">
+```python
 #!/usr/bin/env python
 
 """addBoundaries.py: this script automatically adds boundary elements according to punctuation marks in a fml-apml document type."""
@@ -203,13 +203,13 @@ def processFile(inputFile, outputFile):
 
 if __name__ == "__main__":
 	main(sys.argv[1:])
-</source>
+```
 
 == Usage ==
 
-<source lang="default">
+```
 python addBoundaries.py –r myInputPath myOutputDir
-</source>
+```
 
 Inputs
 * '''myInputPath''': a file name, or an input directory containing the files to process (ex: '''sayHello.xml''' or '''FMLDirectory''') .
@@ -224,7 +224,7 @@ Output
 == Example ==
 
 Input file:
-<source lang="xml">
+```xml
 <?xml version="1.0" encoding="ISO-8859-1" ?>
 <fml-apml>
 	<bml id="04c7bd0b-f447-4111-889e-cb823c5eadc9" agent="Greta">
@@ -245,15 +245,15 @@ Input file:
 		<performative id="p2" type="inform" end="s1:tm4" start="s1:tm3" importance="1"/>
 	</fml>
 </fml-apml>
-</source>
+```
 
 Command:
-<source lang="default">
+```
 python addBoundaries.py –r reverie.xml Results
-</source>
+```
 
 Output file written in the '''Results''' directory :
-<source lang="xml">
+```xml
 <?xml version="1.0" ?>
 <fml-apml>
 	<bml agent="Greta" id="04c7bd0b-f447-4111-889e-cb823c5eadc9">
@@ -276,7 +276,7 @@ Output file written in the '''Results''' directory :
 		<performative end="s1:tm4" id="p2" importance="1" start="s1:tm3" type="inform"/>
 	</fml>
 </fml-apml>
-</source>
+```
 
 == Table of correspondences ==
 

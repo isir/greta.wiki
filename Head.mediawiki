@@ -10,7 +10,7 @@ The Head movement is defined along three directional dimensions: Vertical, Sagit
 
 We distinguish two types of head movement: '''Head Gesture''' and '''Head posture'''. For each type of head movement we can use one, two or three directional dimensions. For example Head Shake gesture is defined along the vertical dimension starting from the right (or the left) direction to the left (or right) direction. Left upward head posture uses Vertical and Sagittal dimension with Left direction for the first dimension and Upward direction for the second dimension
 
-<source lang="xml">
+```xml
 <!-- SHAKES -->
 <head id="ShakeRightLeft" lexeme="SHAKE">
 	<KeyPoint type="strokeStart">
@@ -30,15 +30,15 @@ We distinguish two types of head movement: '''Head Gesture''' and '''Head postur
 		<VerticalTurn direction="Right" min="0.02" max="0.5"/>
 	</KeyPoint>
 </head>
-</source>
+```
 
-<source lang="xml">
+```xml
 <!--LeftTurnUpward-->
 <headDirectionShift id="LeftTurnUpward">
 	<VerticalTurn direction="Left" min="0.0" max="0.5"></VerticalTurn>
 	<SagittalTilt direction="Upward" min="0.0" max="0.5"></SagittalTilt>
 </headDirectionShift>
-</source>
+```
 
 
 Additional information about head gestures are presented in the XML files ''HeadGestures'' and ''HeadAmount''. The former defines the proposed (but not the final) set of head postures and gestures, while the latter defines the real values of maximal head gesture amount (in degree) with respect to the human anatomy.

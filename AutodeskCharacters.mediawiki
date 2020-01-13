@@ -102,11 +102,11 @@ Le fichier <code><type>.material</code> ne vous sert plus à rien. Vous pouvez l
 Maintenant que l'on à notre joli mesh, il faut que Greta puisse l'utiliser.
 Allez dans le fichier <code><GRETA_DIR>/bin/Player/Data/agentList.xml</code>, scrollez tout en bas et ajoutez-y ces quelques lignes :
 
-<source lang="xml">
+```xml
 <agent name="<aspect>" type="autodesk" scale="1">
 	<all mesh="<nom du personnage>/<type>.mesh" />
 </agent>
-</source>
+```
 
 Où <code><aspect></code> correspond au paramètre ASPECT dans les fichier .ini du personnage.
 La norme devrait-être <code><nom du personnage></code> pour une valeur par défaut, ou <code><nom du personnage>.<type></code> pour les apparences supplémentaire d'un même perso. ex : "camille" pour l’apparence par défaut de camille, "camille.patient" pour sa tenue de patiente d’hôpital.

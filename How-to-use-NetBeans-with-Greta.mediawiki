@@ -38,17 +38,17 @@ If you don't do it, you will have some (benign) error when creating a new class.
 # create a new project with NetBeans, and choose "Java Class Library" then choose a good name and path
 # edit the file <code><myProject>/build.xml</code> :<br>insert (and check relative path !) :<br><code><import file="../../nbbuild.xml"/></code><br>/!\ it must be added before the line : <br><code><import file="nbproject/build-impl.xml"/></code>
 # edit the file <code><myProject>/nbproject/project.properties</code> :<br>add lines :
-<source lang="ini">
+```ini
 compile.on.save=true
 project.license=greta
-</source>
+```
 : change the values (and check relative path!):
-<source lang="ini">
+```ini
 application.vendor=Catherine Pelachaud
 dist.dir=../../bin/Common/Lib/Internal
 javac.source=1.8
 javac.target=1.8
-</source>
+```
 : first: because it's Catherine's. second : set the final destination of the jar<br>if your version of NetBeans is lower than 7.x, you must add the line : <code>mkdist.disabled=true</code>
 : 4. save the two files
 : 5. shut down NetBeans and restart it
@@ -58,18 +58,18 @@ javac.target=1.8
 # create a new project with NetBeans, and choose "Java Application" then choose a good name and path
 # edit the file <code><myProject>/build.xml</code>:<br>insert (and check relative path !) :<br><code><import file="../../nbbuild.xml"/></code><br>/!\ it must be added before the line :<br><code><import file="nbproject/build-impl.xml"/></code>
 # edit the file <code><myProject>/nbproject/project.properties</code>:<br>add lines :
-<source lang="ini">
+```ini
 compile.on.save=true
 work.dir=../../bin
 project.license=greta
-</source>
+```
 change the values (and check relative path !):
-<source lang="ini">
+```ini
 application.vendor=Catherine Pelachaud
 dist.dir=../../bin
 javac.source=1.8
 javac.target=1.8
-</source>
+```
 : first: because it's Catherine's. second : set the final destination of the jar
 : 4. save the two files
 : 5. shut down NetBeans and restart it

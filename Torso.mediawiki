@@ -7,7 +7,7 @@ The Torso movement is defined along four directional dimensions: Vertical, Colla
 
 We distinguish two types of Torso movement: '''Torso Gesture''' and '''Torso posture'''. As mentioned in the description of Head Gesture, we can use one, two or three directional dimensions for torso gestures as well as for torso postures. Below are two examples of torso movement (including torso gesture and torso posture).
 
-<source lang="xml">
+```xml
 <torso id="LinearRLLateralSwing" lexeme="LateralSwing" trajectory="Linear" speed="0.5" repetition="2" amount="0.5" start="0" >
 	<KeyPoint type="strokeStart">
 		<LateralLean direction="Right" min="0.0" max="1.0"><!--amount*max--></LateralLean>
@@ -17,13 +17,13 @@ We distinguish two types of Torso movement: '''Torso Gesture''' and '''Torso pos
 		<LateralLean direction="Left" min="0.0" max="1.0"><!--amount*max--></LateralLean>
 	</KeyPoint>
 </torso>
-</source>
+```
 
-<source lang="xml">
+```xml
 <torsoDirectionShift id="RightVerticalForward" >
 	<VerticalTurn direction="Right" amount="0.5" min="0.0" max="1.0"></VerticalTurn>
 	<SagittalLean direction="Forward" amount="0.5" min="0.0" max="1.0"></SagittalLean>
 </torsoDirectionShift>
-</source>
+```
 
 Similarly to the head gestures, the proposed set of torso movements and the maximal real values of torso movements are presented respectively in ''TorsoGesture'' and ''TorsoAmount'' XML files.

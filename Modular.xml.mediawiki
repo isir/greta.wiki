@@ -3,7 +3,7 @@ Greta Modular is a program which implements an agent without coding, but graphic
 =Configuration=
 All menus, modules, connectors and styles are defined in an XML file named gretaModular.xml (defined by this [[GretaModular/XSD|XSD]]).<br>
 The base content of this file is (in any order) :
-<source lang="xml">
+```xml
 <greta_modular>
 	<!-- menu gives access to modules from the GUI -->
 	<menus/>
@@ -20,7 +20,7 @@ The base content of this file is (in any order) :
 	<!-- list of styles -->
 	<styles/>
 </greta_modular>
-</source>
+```
 
 ==Add a library==
 Simply add a new markup <code><lib></code> in <code><libs></code>.<br>
@@ -28,18 +28,18 @@ This markup needs 2 attributes :
 * '''''id''''' : an unique identifier inside <code><libs></code>
 * '''''path''''' : the relative path of the library from gretaModular
 ''exemple :''
-<source lang="xml">
+```xml
 <lib id="greta_util" path="./Common/Lib/Internal/Util.jar" />
-</source>
+```
 In case your library has one or more dependency on another library, you must add one or more <code><depends></code> markup in <code><lib></code>.<br>
 Only one attribut :
 * '''''lib_id''''' : the identifier of the library that it depends
 ''exemple :''
-<source lang="xml">
+```xml
 <lib id="greta_intentions" path="./Common/Lib/Internal/Intentions.jar" >
 	<depends lib_id="greta_util" />
 </lib>
-</source>
+```
 
 A library and its dependencies are loaded only if a module or a connector needs it.
 
@@ -75,18 +75,18 @@ A module is defined inside <code><modules></code> by a markup <code><module></co
 * '''''get_method''''' : the name of the method by which the parameter is get.
 * '''''get_on''''' : the object on which the <code>get</code> method is called. Values are <code>object</code> or <code>frame</code>.
 ''exemple 1 :''
-<source lang="xml">
+```xml
 <module name="LogPrinter" style="DEFAULT" restrict="1" >
 	<object class="greta.core.util.log.LogPrinter" lib_id="greta_modular" />
 </module>
-</source>
+```
 This module, named <code>LogPrinter</code> can be instanciated only once (<code>restrict="1"</code>). When it is instancated, two objects are created :
 * an instance of the class <code>greta.core.util.log.LogPrinter</code> defined in the library called <code>greta_modular</code>.
 * a cell in the graph with the style called <code>DEFAULT</code>.
 No frame and no parameter are used with this module.
 
 ''exemple 2 :''
-<source lang="xml">
+```xml
 <module name="LogFrame" style="DEFAULT" >
 	<description>Displays the logs in a window.</description>
 	<object class="greta.application.modular.controls.DocOutput" lib_id="greta_modular" />
@@ -97,24 +97,24 @@ No frame and no parameter are used with this module.
 		set_on="frame" set_method="setBlack"
 		get_on="frame" get_method="isBlack" />
 </module>
-</source>
+```
 This module, named <code>LogFrame</code> can be instanciated as many times as it is desired (implicit <code>restrict="0"</code>). When it is instancated, three objects are created :
 * an instance of the class <code>greta.application.modular.controls.DocOutput</code> defined in the library called <code>greta_modular</code>. Used as the main object.
 * an instance of the class <code>greta.application.modular.controls.DocOutputFrame</code> defined in the library called <code>greta_modular</code>. Used as a frame.
 * a cell in the graph with the style called <code>DEFAULT</code>.
 After instanciations, the program will execute the equivalent of this code:
-<source lang="java">
+```java
 frame.setDocOutput(object);
 boolean blackBackground = false;
 
 // blackBackground is modified by a saved value, if there is
 
 frame.setBlack(blackBackground);
-</source>
+```
 And when you save, the value of <code>blackBackground</code> is get like that:
-<source lang="java">
+```java
 boolean blackBackground = frame.isBlack();
-</source>
+```
 
 '''Limitations :'''
 * The object and the frame must have a constructor without argue.
@@ -143,18 +143,18 @@ They must be added in <code><connectors></code> by the markup <code><connector><
 * '''''from''''' : the object where the method is called. Permitted values are <code>input</code>, <code>output</code> and <code>null</code> (the method will not be called in this case).
 * '''''to''''' : the object passed in method parameter. Permitted values are <code>input</code>, <code>output</code> and <code>null</code>.
 ''exemple :''
-<source lang="xml">
+```xml
 <connector id="addLogOutput" >
 	<input class="greta.application.modular.controls.LogsController" lib_id="greta_modular" />
 	<output class="greta.core.util.log.LogOutput" lib_id="greta_util" />
 	<connect from="input" method="addLogOutput" to="output" />
 	<disconnect from="input" method="removeLogOutput" to="output" />
 </connector>
-</source>
+```
 In this exemple, if you try to connect a module <code>module1</code> that extends <code>greta.application.modular.controls.LogsController</code> with an other module <code>module2</code> that extends <code>greta.core.util.log.LogOutput</code> the program will call :
-<source lang="java">
+```java
 module1.addLogOutput(module2);
-</source>
+```
 
 '''Limitation''' : the two methods must have one parameter, no more no less.
 
@@ -173,7 +173,7 @@ Click on this item in !GretaModular will create an instance of the module.<br>
 If the identifier is wrong or if the module is not loaded (missing library, error in module definition etc.) this item will be disable.
 
 ''exemple of menu :''
-<source lang="xml">
+```xml
 <menu name="Add">
 	<menu name="Logs">
 		<item module="Logs" name="Controller" />
@@ -182,29 +182,29 @@ If the identifier is wrong or if the module is not loaded (missing library, erro
 	</menu>
 	<item module="BehaviorPlanner" name="Behavior Planner" />
 </menu>
-</source>
+```
 
 ==Add a style==
 Styles are the color of the cell represening a module. They are all stored in <code><styles></code>.<br>
 The default style is define in the markup <code><default></code>.
 * '''''color''''' : ''Optional''. the color in hexadecimal. the default value is <code>0xFDFDFD</code>.
 ''exemple :''
-<source lang="xml">
+```xml
 <default color="0xFFFFFF" />
-</source>
+```
 
 You can add an other style adding a markup <code><style></code> in <code><styles></code>.
 2 attributs :
 * '''''name''''' : an unique identifier inside <code><styles></code>. The value <code>default</code> is not permited (used by the style <code><default></code>).
 * '''''color''''' : ''Optional''. the color in hexadecimal. the default value is <code>0xFDFDFD</code>.
 ''exemple :''
-<source lang="xml">
+```xml
 <style name="DEFAULT" color="0xCCCCFF" />
-</source>
+```
 
 = gretaModular.xsd =
 This file is used by [[GretaModular]].
-<source lang="xml">
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
 
@@ -502,4 +502,4 @@ This file is used by [[GretaModular]].
 		</xs:keyref>
 	</xs:element>
 </xs:schema>
-</source>
+```

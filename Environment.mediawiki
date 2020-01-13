@@ -3,7 +3,7 @@
 The Environment module is used to add characters and objects into a scene. This module creates a tree of the scene, where characters and objects are leaves. Each leaf contains 3 nodes for direction, rotation and scale. Because this tree is compatible with computer graphics standards, this environment can be used in different graphic engines like Ogre3D or Unity3D.
 
 TreeNode :
-<source lang="java">
+```java
 /**
 * @param XYZ for the direction, scale, rotation
 */
@@ -16,7 +16,7 @@ public TreeNode(float x, float y, float z,
 	orientation = new Quaternion(ox, oy, oz, ow);
 	scale = new Vec3f(sx, sy , sz);
 }
-</source>
+```
 
 Class diagram
 

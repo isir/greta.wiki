@@ -12,7 +12,7 @@ A scenario for Disco consists of a task model and dialogue trees. The task model
 
 Here is an example of a task model, for a job interview scenario (Tardis project, file can be found in <code><GRETA_DIR>/bin/Examples/disco/TardisFirstScenario.d4g.xml</code>):
 
-<source lang="xml">
+```xml
 <t:task id="Top">
 	<t:subtasks id="interviewSteps">
 		<t:step name="welcome" task="Welcome"/>
@@ -50,7 +50,7 @@ Here is an example of a task model, for a job interview scenario (Tardis project
 <agent id=... text=...>
 	...
 </agent>
-</source>
+```
 
 == Creation of a simple Disco scenario ==
 To create a Disco Scenario, you should create an XML file with the <code>d4g.xml</code> extension in the <code><GRETA_DIR>/bin/Examples/disco/</code> repository. Follow the above example's structure.
