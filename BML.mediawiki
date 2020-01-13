@@ -11,9 +11,8 @@
 |id, lexeme (Shake, Nod or Tilt), repetition
 |}
 
-
 The lexeme attribute is usefull when no references are given. Greta will thus match the first signal in the library using the given lexeme.
-<code>
+<source>
 <head end="2" id="p1_0" lexeme="nod" start="0">
 	<description priority="1" type="gretabml">
 		<reference>Nod_Big</reference>
@@ -27,12 +26,11 @@ The lexeme attribute is usefull when no references are given. Greta will thus ma
 		<TEN.value>0.000</TEN.value>
 	</description>
 </head>
-</code>
+</source>
 
 ==Gesture==
-
 The gestures have been extended in Greta with expressivity parameters. Therefore, when using a gesture in Greta, we are using the following extended BML description.
-<code>
+<source>
 <gesture id="g01" lexeme="performative=refuse_Ges_L" start="2" end="5">
 	<description priority="1" type="gretabml">
 		<reference>performative=refuse_Ges_L</reference>
@@ -46,10 +44,10 @@ The gestures have been extended in Greta with expressivity parameters. Therefore
 		<TEN.value>0.000</TEN.value>
 	</description>
 </gesture>
-</code>
+</source>
 
 ==Torso==
-<code>
+<source>
 <greta:torso xmlns:greta="gretaNameSpace" end="10" id="torso1"
 	lexeme="BackwardSagittalRightLateral" start="0.000">
 	<description priority="1" type="gretabml">
@@ -64,9 +62,9 @@ The gestures have been extended in Greta with expressivity parameters. Therefore
 		<TEN.value>0.000</TEN.value>
 	</description>
 </greta:torso>
-</code>
-==Shoulders==
+</source>
 
+==Shoulders==
 Standard BML does not allow for defining shoulders movements. For this reason the tag ''shoulders'' has been added.
 The shoulders movement can defined along two axes.
 
@@ -87,13 +85,12 @@ The shoulders movement can defined along two axes.
 |none
 |}
 
-
-<code>
+<source>
 <bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" xmlns:ext="http://www.bml-initiative.org/bml/coreextensions-1.0" xmlns:greta="http://perso.telecom-paristech.fr/~pelachau/Greta/" character="Greta" id="bml1">
 	<shoulder id="sh1" start="1.0" end="3.0" lexeme="up" side="both" amount="1">
 	</shoulder>
 </bml>
-</code>
+</source>
 Example: Raise both arms for 2 seconds.
 
 Attribute Details:
