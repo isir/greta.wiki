@@ -33,6 +33,7 @@
 * [[Signal]]
   - [[Gesture]]
     - [[Gesture Editor]]
+    - [[Rest Pose]]
   - [[FaceLibraryViewer]]
   - [[Gaze]]
     - [[Gaze behavior in a group]]
