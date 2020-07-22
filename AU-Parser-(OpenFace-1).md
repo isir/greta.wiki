@@ -1,6 +1,6 @@
 ## AUParserFileReader
 
-To reproduce the facial expressions and head movements extracted via OpenFace, it is possible use the **AUParserFileReader** module. It takes as input a csv file containing the timestamp, the values of all AUs, gaze, head pose and head rotation. The output is a video that reproduce frame by frame the values contained in the csv file (example csv: https://github.com/gretaproject/greta/blob/multiCharacters/bin/Examples/AUParser/AUParser_example.csv).
+To reproduce the facial expressions and head movements extracted via OpenFace 1, it is possible use the **AUParserFileReader** module. It takes as input a csv file containing the timestamp, the values of all AUs, gaze, head pose and head rotation. The output is a video that reproduce frame by frame the values contained in the csv file (example csv: https://github.com/gretaproject/greta/blob/multiCharacters/bin/Examples/AUParser/AUParser_example.csv).
 
 **Modules Connections**
 
