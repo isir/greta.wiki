@@ -44,7 +44,8 @@
 
 * [[Feedbacks]]
 
-* [[AU Parser]]
+* AU Parser
+ - [[AU Parser]] - OpenFace 1
 
 * [[Automatic gestures (MeaningMiner)]]
 
