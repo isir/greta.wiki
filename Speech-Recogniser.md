@@ -1,0 +1,1 @@
+The Speech Recogniser component identifies words in real-time or full phrase in the spoken language as a person is speaking, and converts them into machine readable format.
