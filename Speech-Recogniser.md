@@ -64,3 +64,4 @@ Request Topic : GRETA/ASR/REQUEST
 
 Response Topic : GRETA/ASR/RESPONSE
 
+Thus, any module that wants to listen to the output of the speech recogniser, must subscribe to the port 61616 with the input topic GRETA/ASR/RESPONSE.
