@@ -32,7 +32,7 @@ The activeMQ broker service can be launched through moduler by adding NetworkCon
 Once the speech recogniser component is launched, the Chrome web browser will start automatically with the URL https://localhost:8686. 
 It will then ask for the permission to use microphone and it must be granted.
 
-![ASR](https://user-images.githubusercontent.com/318607/88524201-53535d00-cff9-11ea-9a2b-cdbe6c248b02.png)
+![ASR](https://user-images.githubusercontent.com/318607/88529051-bba53d00-cfff-11ea-93ae-a726f5f664bc.png)
 
 BY default the module recognises English(UK) language.  It is possible to change the speech recognition language directly in the Browser. For the moment, the currently
 available options are English (UK), English (US) and French languages. 
