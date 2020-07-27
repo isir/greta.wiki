@@ -41,7 +41,6 @@ available options are English (UK), English (US) and French languages.
 The speech recogniser produces the output in json string format. 
 
 jsonString = {
-
              NumWords: transcript.trim().split(/\s+/).length,                           //Number of words
 
 	     inputDuration: input_dur,                                                  //input duration 
