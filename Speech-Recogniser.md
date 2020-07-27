@@ -21,4 +21,14 @@ The following command can be used to create the certificate. When asked for
   
 Once the certificate is generated,  it is required to get Chrome to accept the certificate.
    
-# Configuration
+# Configuration and Running
+
+This component communicates with other modules using ActiveMQ messaging.
+The activeMQ broker service must be running befor the speech recognition component is instantiated.
+The activeMQ broker service can be launched through moduler by adding NetworkConnections->ActiveMQ->Broker. 
+ 
+Once the speech recogniser component is launched, the Chrome web browser will start automatically with the URL https://localhost:8686. 
+It will then ask for the permission to use microphone and it must be granted.
+
+BY default the module recognises English(UK) langudage.  It is possible to change the speech recognition langudage directly in the Browser. For the moment, the currently
+available options are English (UK), English (US) and French languages. 
