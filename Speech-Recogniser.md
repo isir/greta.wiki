@@ -41,15 +41,26 @@ available options are English (UK), English (US) and French languages.
 The speech recogniser produces the output in json string format. 
 
 jsonString = {
+
              NumWords: transcript.trim().split(/\s+/).length,                           //Number of words
+
 	     inputDuration: input_dur,                                                  //input duration 
+
 	     inputStartTime: 0,                                                         //input start time (default)
+
 	     inputEndTime: input_dur,                                                   //input End time
+
 	     TRANSCRIPT: transcript.toUpperCase()                                        //transcript in upper case letters
+
 	     };                                                                          
 
 This module communicates with activeMQ server with the following default configuration:
+
 Host : localhost
+
 Port : 61616
+
 Request Topic : GRETA/ASR/REQUEST
+
 Response Topic : GRETA/ASR/RESPONSE
+
