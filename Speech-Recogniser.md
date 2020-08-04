@@ -1,7 +1,7 @@
-# Speech Recogniser
+# Speech Recognizer
 This page contains the instructions to setup and run speech recognition module in Greta.
 
-The Speech Recogniser component identifies full phrase in the spoken language as a person is speaking, and converts them into machine readable format.
+The Speech Recognizer component identifies full phrase in the spoken language as a person is speaking, and converts them into machine readable format.
 This module  mainly uses the google automatic speech recognition and rely on  selenium.WebDriver which follows the W3C Recommendation  https://www.w3.org/TR/webdriver1/ .
 
 The module can send the recognized utterance to other modules using ActiveMQ messages.
@@ -29,16 +29,16 @@ This component communicates with other modules using ActiveMQ messaging.
 The activeMQ broker service must be running befor the speech recognition component is instantiated.
 The activeMQ broker service can be launched through moduler by adding NetworkConnections->ActiveMQ->Broker. 
  
-Once the speech recogniser component is launched, the Chrome web browser will start automatically with the URL https://localhost:8686. 
+Once the speech recognizer component is launched, the Chrome web browser will start automatically with the URL https://localhost:8686. 
 It will then ask for the permission to use microphone and it must be granted.
 
 ![ASR](https://user-images.githubusercontent.com/318607/88529051-bba53d00-cfff-11ea-93ae-a726f5f664bc.png)
 
-BY default the module recognises English(UK) language.  It is possible to change the speech recognition language directly in the Browser. For the moment, the currently
+BY default the module recognizes English(UK) language.  It is possible to change the speech recognition language directly in the Browser. For the moment, the currently
 available options are English (UK), English (US) and French languages. 
 
 #Output Format
-The speech recogniser produces the output in json string format. 
+The speech recognizer produces the output in JSON string format. 
 
    jsonString = {
 
@@ -64,4 +64,4 @@ Request Topic : GRETA/ASR/REQUEST
 
 Response Topic : GRETA/ASR/RESPONSE
 
-Thus, any module that wants to listen to the output of the speech recogniser, must subscribe to the port 61616 with the input topic GRETA/ASR/RESPONSE.
+Thus, any module that wants to listen to the output of the speech recognizer, must subscribe to the port 61616 with the input topic GRETA/ASR/RESPONSE.
