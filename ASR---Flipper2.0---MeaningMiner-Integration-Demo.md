@@ -12,6 +12,30 @@ Flipper2.0 (Flipper) is a dialogue engine that aims to help developers of embodi
 Meaning Miner focuses on representational gestures which are gestures used to accompany and illustrate the content of the speech. In particular, this component automatically produces metaphoric gestures that are aligned with the speech of the agent in terms of timing and meaning.
 
 
+# Implementation of integration 
+### Class Diagram 
+
+![flipper Demo Class diagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
+
+### ASR configuration in Greta 
+
+![speechReco config](https://user-images.githubusercontent.com/318607/97477297-bbdf0c80-194f-11eb-81ba-983a1aca6698.png)
+
+### Flipper2.0 Configuration in Greta
+
+![flipperDemoConfig](https://user-images.githubusercontent.com/318607/97476020-3d359f80-194e-11eb-9d4b-6ce16424dd06.png)
+
+### Meaning Miner Configuration 
+
+![MeaningMinerConfig](https://user-images.githubusercontent.com/318607/97477588-1710ff00-1950-11eb-9bcb-61ca9af1d523.png)
+
+
+
+
+
+
+
+
 ## Adapting Flipper2.0 for Greta 
 The original Flipper uses the absolute path of the ClassLoader to read the specified files (e.g., templates, behaviors etc.). It results in an issue to use this as a library (jar) inside Greta. 
 Thus we have modified the original Flipper code a little bit in order to replace the absolute path of the classLoader, with the relative path using fileInputStream. 
