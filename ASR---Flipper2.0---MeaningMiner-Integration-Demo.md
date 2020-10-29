@@ -14,8 +14,8 @@ Meaning Miner focuses on representational gestures which are gestures used to ac
 
 # Integration Demo
 Asr-Flipper2.0-MeaningMiner demo can be launched using <code>"Greta - ASR Flipper2 and Meaning Miner.xml"</code> configuration file.
-
-The interaction between different components (FlipperDemo, SpeechRecognizer and MeaningMiner) communicat with each other using ActiveMQ messages listening to the port `61616` at localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
+Flipper receives the input from speech recognizer, evaluates its templates, finds appropriate rules to fire, executes chosen rule, update information state, and finally sends generated FML messages (FML-APML message) to MeaningMiner component to be played with Greta. 
+The interaction between different components (FlipperDemo, SpeechRecognizer, and MeaningMiner) happen using ActiveMQ messages at the port `61616` at localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
 
 ### Flipper2.0 Configuration in Greta
 
@@ -26,11 +26,9 @@ The interaction between different components (FlipperDemo, SpeechRecognizer and 
 ![speechReco config](https://user-images.githubusercontent.com/318607/97531566-ba93fb00-19b4-11eb-9c96-e99ecec2f037.png)
 
 
-
 ### Meaning Miner Configuration 
 
 ![MeaningMinerConfig](https://user-images.githubusercontent.com/318607/97530973-81a75680-19b3-11eb-8267-86c182b3ef3c.png)
-
 
 
 
