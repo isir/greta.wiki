@@ -217,7 +217,6 @@ When integrating this system into your own project, the following steps have to 
  > * 	Create a new TemplateController properties (.properties) file, give it the names of the Template-files.
  > *    Initalseze  `FlipperLauncherThread` from `hmi.flipper2.launcher.FlipperLauncherThread;` using by passing property file (.properties) path.
  > * 	Create an Information State.
-
 *     Write the functions (javascript) you specified in the Templates. 
 *     These functions may include some computation logic and the logic to update the information state.
 
