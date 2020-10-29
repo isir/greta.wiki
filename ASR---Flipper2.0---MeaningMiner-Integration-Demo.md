@@ -34,7 +34,7 @@ The interaction between different components (FlipperDemo, SpeechRecognizer, and
 
 ![MeaningMinerConfig](https://user-images.githubusercontent.com/318607/97530973-81a75680-19b3-11eb-8267-86c182b3ef3c.png)
 
-*Fig 3: Meaing Miner configuration specifying ActiveMQ configuration to receive input from Flipper*
+*Fig 3: Meaning Miner configuration specifying ActiveMQ configuration to receive input from Flipper*
 
 
 ### Class Diagram 
@@ -47,7 +47,34 @@ The configuration parameters include the path for the <code>property file (.prop
 
 ![classDiagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
 
-*Fig 4 : Class Diagram for ASR-Flipper-MeaningMiner demo*
+*Fig 4: Class Diagram for ASR-Flipper-MeaningMiner demo*
+
+
+Flipper instantiates the information state that stores information about the current state of the interaction. 
+
+       <is name="example">
+        {
+            "init" : {},
+            "input" : {
+                "speech" : ""
+            },
+            "core" : {
+                "uIntent" : "",
+                "aIntent" : ""
+            },
+            "output" : {
+                "speech" : ""
+            },
+	      "agent": {
+	       	     "log": "",
+		     "fileName": "",
+		     "fml": {
+			   "template": "",
+			   "parameters": {}
+			}
+	          }
+        }
+    </is>
 
 Flipper initializes ASRInputManager and FMLGenerator as it executes the <code>initializeModules </code> template.
 
@@ -70,6 +97,60 @@ Flipper initializes ASRInputManager and FMLGenerator as it executes the <code>in
             </method>
         </initeffects>
     </template>
+
+ASRInputManager recognizes the user's speech input and publishes the transcribed text. 
+Flipper receives the user input, calculates suitable user intent, and updates the information state.
+
+    <!-- Set user intent when speech -->
+    <template id="setUserIntent">
+        <preconditions>
+            <condition>is.example.input.speech !== ""</condition>
+        </preconditions>
+        <effects>
+            <assign is="is.example.core.uIntent">getUserIntent(is.example.input.speech)</assign>
+            <assign is="is.example.input.speech">""</assign>
+        </effects>
+    </template>
+ 
+Based on the user's input intent, the flipper computes the agent intent and chooses the corresponding FML output file name and list of fml parameters.
+<!-- Set agent speech based on agent intent -->
+    <template id="setAgentSpeech">
+        <preconditions>
+            <condition>is.example.core.aIntent !== ""</condition>
+        </preconditions>
+        <effects>
+            <assign is="is.example.output.speech">setAgentSpeech(is.example.core.aIntent)</assign>
+			<assign is="is.example.agent.fml.template">setAgentSpeech(is.example.core.aIntent)</assign>
+		        <assign is="is.example.agent.fml.parameters['emotion.e1.type']">"joy"</assign>
+            <assign is="is.example.core.aIntent">""</assign>
+        </effects>
+    </template>
+
+
+
+<code>FMLGenerator</code> class uses the <FMLManger> that retrieves the content of the specified FML file and replace the fml Parameters. 
+The newly modified content (FML-APML) is sent to <code>MeaningMiner</code> component in order to play and dynamically generate the metaphoric gestures automatically.
+
+   <!-- Say agent speech -->
+	
+	 <template id="executeFMLTemplate" >
+        <preconditions>
+				<condition>is.example.agent.fml.template !== ""</condition>
+        </preconditions>
+        <effects>
+            <behaviour name="executeTemplate">
+                <object class="greta.FlipperDemo.dm.managers.FMLGenerator" persistent="fmlGenerator"></object>
+                <arguments>
+                    <value class="String" is="is.example.agent.fml" is_type="JSONString"/>
+					
+                </arguments>
+            </behaviour>
+            <assign is="is.example.agent.fml.template">""</assign>
+			<assign is="is.example.output.speech">""</assign>
+ 
+        </effects>
+    </template>
+
 
 ## Adapting Flipper2.0 for Greta 
 The original Flipper uses the absolute path of the ClassLoader to read the specified files (e.g., templates, behaviors etc.). It results in an issue to use this as a library (jar) inside Greta. 
