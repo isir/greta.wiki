@@ -1,5 +1,3 @@
-##  (Under construction)
-(#flipperDemoConfig)
 
 This page explains the integration of [ASR](https://github.com/isir/greta/wiki/Speech-Recognizer),  [Flipper2.0](https://github.com/hmi-utwente/Flipper-2.0)  and [Meaning Miner](https://github.com/isir/greta/wiki/Automatic-gestures-(MeaningMiner)) inside Greta.
 
@@ -7,7 +5,7 @@ This page explains the integration of [ASR](https://github.com/isir/greta/wiki/S
 The Automatic Speech Recognizer (ASR) component identifies full phrase in the spoken language as a person is speaking, and converts them into machine-readable format.
 
 ### Flipper2.0 
-Flipper2.0 (Flipper) is a dialogue engine that aims to help developers of embodied conversational agents (ECAs) to quickly and flexibly create dialogues. Flipper provides a technically stable and robust dialogue management system to integrate with other components of ECAs such as behaviour realisers.
+Flipper2.0 (Flipper) is a dialogue engine that aims to help developers of embodied conversational agents (ECAs) to quickly and flexibly create dialogues. Flipper provides a technically stable and robust dialogue management system to integrate with other components of ECAs such as behavior realizers.
 
 ### Meaning Miner
 Meaning Miner focuses on representational gestures which are gestures used to accompany and illustrate the content of the speech. In particular, this component automatically produces metaphoric gestures that are aligned with the speech of the agent in terms of timing and meaning.
@@ -18,9 +16,9 @@ Asr-Flipper2.0-MeaningMiner demo can be launched using <code>"Greta - ASR Flippe
 Flipper receives the input from speech recognizer, evaluates its templates, finds appropriate rules to fire, executes chosen rule, update information state, and finally sends generated FML messages (FML-APML message) to MeaningMiner component to be played with Greta. 
 
 This Demo uses the predefined set of FML templates. One of the FML templates can be chosen by the flipper depending upon the template rules and the user input.
-One of the important aspects of this demonstration is that the  Fml parameters of these templates  can be dynamically modified during the execution time. That is the same template can be used to express different expression of the agent depending upon the application logic and user input.
+One of the important aspects of this demonstration is that the  Fml parameters of these templates can be dynamically modified during the execution time. That is the same template can be used to express different expressions of the agent depending upon the application logic and user input.
 
-The interaction between different components (FlipperDemo, SpeechRecognizer, and MeaningMiner) happen using ActiveMQ messages at the port `61616` at localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
+The interaction between different components (FlipperDemo, SpeechRecognizer, and MeaningMiner) happen using ActiveMQ messages at the port `61616` at the localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
 
 ### Flipper2.0 Configuration in Greta
 
@@ -195,7 +193,7 @@ Different functionalities and an example to explain how the flipper templates wo
          series = {IVA '18}
          }
 ```
-The Flipper2.0 enables the user to specify XML-Templates which, based on an Information State (IS) of the current situation, can modify this Information State and execute behaviour. The Templates specify what to do and when.
+The Flipper2.0 enables the user to specify XML-Templates which, based on an Information State (IS) of the current situation, can modify this Information State and execute behavior. The Templates specify what to do and when.
 
 The documentation about flipper templates can be found at: https://github.com/ARIA-VALUSPA/Flipper/wiki/manual 
 
@@ -210,15 +208,15 @@ The most important task of the Flipper is to select the templates to execute. Th
 *	No behavior is executed at this moment.
 *	If there are multiple Behaviours with the highest quality-value, then 1 is chosen randomly.
 
-# Using Flipper in New Greta Application 
+# Using Flipper in the New Greta Application 
 When integrating this system into your own project, the following steps have to be taken:
 * 	Write your templates in XML, and put those files in the 'templates' directory. 
 *	Write FML-APML templates corresponding to your application need, and place them in FMLTemplates directory.
 *       In your project:
  > * 	Write BehaviourClasses in your project that perform the behaviors you specified in the Templates.
  > * 	Create a new TemplateController properties (.properties) file, give it the names of the Template-files.
- > *    Initalseze  `FlipperLauncherThread` from `hmi.flipper2.launcher.FlipperLauncherThread;` using by passing property file path.
- > * 	Create an Information State (IS).
+ > *    Initalseze  `FlipperLauncherThread` from `hmi.flipper2.launcher.FlipperLauncherThread;` using by passing property file (.properties) path.
+ > * 	Create an Information State.
 
 *     Write the functions (javascript) you specified in the Templates. 
 *     These functions may include some computation logic and the logic to update the information state.
