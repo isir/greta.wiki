@@ -1,6 +1,7 @@
 ##  (Under construction)
+(#flipperDemoConfig)
 
-This page explains the integration of [ASR](https://github.com/isir/greta/wiki/Speech-Recognizer),  [Flipper2](https://github.com/hmi-utwente/Flipper-2.0)  and [Meaning Miner](https://github.com/isir/greta/wiki/Automatic-gestures-(MeaningMiner)) inside Greta.
+This page explains the integration of [ASR](https://github.com/isir/greta/wiki/Speech-Recognizer),  [Flipper2.0](https://github.com/hmi-utwente/Flipper-2.0)  and [Meaning Miner](https://github.com/isir/greta/wiki/Automatic-gestures-(MeaningMiner)) inside Greta.
 
 ### ASR
 The Automatic Speech Recognizer (ASR) component identifies full phrase in the spoken language as a person is speaking, and converts them into machine-readable format.
@@ -21,25 +22,54 @@ The interaction between different components (FlipperDemo, SpeechRecognizer, and
 
 ![flipperDemoConfig](https://user-images.githubusercontent.com/318607/97530671-ec0bc700-19b2-11eb-8567-1446d0504bef.png)
 
-### ASR configuration in Greta 
+*Fig 1: FlipperDemo GUI frame configuration specifying ActiveMQ configuration and Flipper Configuration*
+
+### ASR configuration in Greta  
 
 ![speechReco config](https://user-images.githubusercontent.com/318607/97531566-ba93fb00-19b4-11eb-9c96-e99ecec2f037.png)
 
+*Fig 2: ASR configuration specifying ActiveMQ configuration*
 
 ### Meaning Miner Configuration 
 
 ![MeaningMinerConfig](https://user-images.githubusercontent.com/318607/97530973-81a75680-19b3-11eb-8267-86c182b3ef3c.png)
 
+*Fig 3: Meaing Miner configuration specifying ActiveMQ configuration to receive input from Flipper*
 
 
 ### Class Diagram 
+The following section illustrates the architecture of the demo.
+The <code>FlipperDemoGUIFrame class </code> collects activeMQ parameters and Flipper configuration specifications as shown in [fig1](#MeaningMinerConfig)
+This class instantiates <code>FlipperLauncherMain class </code> and initalizes flipper with the configuration parameters.
+The configuration parameters include the path for the <code>property file (.properties)</code> and the repository for the FML templates.
 
-![flipper Demo Class diagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
+<code>flipperDemo.properties </code> file contains the input specifications for the <code>TemplateController</code> of Flipper. This property file mainly includes the list of <code>templates</code> used by flipper.
 
+![classDiagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
 
+*Fig 4 : Class Diagram for ASR-Flipper-MeaningMiner demo*
 
+Flipper initializes ASRInputManager and FMLGenerator as it executes the <code>initializeModules </code> template.
 
-
+    <!-- Initialize the modules -->
+    <template id="initializeModules" name="initializeModules">
+        <preconditions>
+            <condition>is.example.init === "{}"</condition>
+            <condition>helpPrint("initializing")</condition>
+        </preconditions>
+        <initeffects>
+            <method name="init" is="is.example.init.ASR">
+                <object persistent="asr" class="greta.FlipperDemo.input.ASRInputManager">
+                    <constructors/>
+                </object>
+            </method>
+	    <method name="init" is="is.example.init.agent">
+                <object persistent="fmlGenerator" class="greta.FlipperDemo.dm.managers.FMLGenerator">
+                    <constructors/>
+                </object>
+            </method>
+        </initeffects>
+    </template>
 
 ## Adapting Flipper2.0 for Greta 
 The original Flipper uses the absolute path of the ClassLoader to read the specified files (e.g., templates, behaviors etc.). It results in an issue to use this as a library (jar) inside Greta. 
