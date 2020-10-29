@@ -16,6 +16,8 @@ Meaning Miner focuses on representational gestures which are gestures used to ac
 # Integration Demo
 Asr-Flipper2.0-MeaningMiner demo can be launched using <code>"Greta - ASR Flipper2 and Meaning Miner.xml"</code> configuration file.
 Flipper receives the input from speech recognizer, evaluates its templates, finds appropriate rules to fire, executes chosen rule, update information state, and finally sends generated FML messages (FML-APML message) to MeaningMiner component to be played with Greta. 
+
+
 The interaction between different components (FlipperDemo, SpeechRecognizer, and MeaningMiner) happen using ActiveMQ messages at the port `61616` at localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
 
 ### Flipper2.0 Configuration in Greta
@@ -37,17 +39,19 @@ The interaction between different components (FlipperDemo, SpeechRecognizer, and
 *Fig 3: Meaning Miner configuration specifying ActiveMQ configuration to receive input from Flipper*
 
 
-### Class Diagram 
-The following section illustrates the architecture of the demo.
-The <code>FlipperDemoGUIFrame class </code> collects activeMQ parameters and Flipper configuration specifications as shown in [fig1](#MeaningMinerConfig)
+### Working Pipeline between different Components
+The following section illustrates the pipeline of the architecture for the demo. The class diagram of architecture is shown in [Fig4](#classDiagram).
+
+![classDiagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
+
+*Fig 4: Class Diagram for ASR-Flipper-MeaningMiner demo*
+
+The <code>FlipperDemoGUIFrame class </code> collects activeMQ parameters and Flipper configuration specifications as shown in [Fig1](#MeaningMinerConfig).
 This class instantiates <code>FlipperLauncherMain class </code> and initalizes flipper with the configuration parameters.
 The configuration parameters include the path for the <code>property file (.properties)</code> and the repository for the FML templates.
 
 <code>flipperDemo.properties </code> file contains the input specifications for the <code>TemplateController</code> of Flipper. This property file mainly includes the list of <code>templates</code> used by flipper.
 
-![classDiagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
-
-*Fig 4: Class Diagram for ASR-Flipper-MeaningMiner demo*
 
 
 Flipper instantiates the information state that stores information about the current state of the interaction. 
@@ -127,8 +131,7 @@ Based on the user's input intent, the flipper computes the agent intent and choo
     </template>
 
 
-
-<code>FMLGenerator</code> class uses the <FMLManger> that retrieves the content of the specified FML file and replace the fml Parameters. 
+Flipper now executes the template <code>executeFMLTemplate</code> which actually launches the <code>executeTemplate</code> behavior of the <code>FMLGenerator</code> class. This class uses the <FMLManger> that retrieves the content of the specified FML file and replace the fml Parameters. 
 The newly modified content (FML-APML) is sent to <code>MeaningMiner</code> component in order to play and dynamically generate the metaphoric gestures automatically.
 
    <!-- Say agent speech -->
@@ -152,7 +155,7 @@ The newly modified content (FML-APML) is sent to <code>MeaningMiner</code> compo
     </template>
 
 
-## Adapting Flipper2.0 for Greta 
+# Adapting Flipper2.0 for Greta 
 The original Flipper uses the absolute path of the ClassLoader to read the specified files (e.g., templates, behaviors etc.). It results in an issue to use this as a library (jar) inside Greta. 
 Thus we have modified the original Flipper code a little bit in order to replace the absolute path of the classLoader, with the relative path using fileInputStream. 
 
