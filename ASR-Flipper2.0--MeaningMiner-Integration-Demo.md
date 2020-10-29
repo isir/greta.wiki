@@ -20,19 +20,19 @@ One of the important aspects of this demonstration is that the  Fml parameters o
 
 The interaction between different components (FlipperDemo, SpeechRecognizer, and MeaningMiner) happen using ActiveMQ messages at the port `61616` at the localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
 
-### Flipper2.0 Configuration in Greta
+### Flipper2.0 Configuration in Integration Demo
 
 ![flipperDemoConfig](https://user-images.githubusercontent.com/318607/97530671-ec0bc700-19b2-11eb-8567-1446d0504bef.png)
 
 *Fig 1: FlipperDemo GUI frame configuration specifying ActiveMQ configuration and Flipper Configuration*
 
-### ASR configuration in Greta  
+### ASR configuration in Integration Demo  
 
 ![speechReco config](https://user-images.githubusercontent.com/318607/97531566-ba93fb00-19b4-11eb-9c96-e99ecec2f037.png)
 
 *Fig 2: ASR configuration specifying ActiveMQ configuration*
 
-### Meaning Miner Configuration 
+### Meaning Miner Configuration in Integration Demo
 
 ![MeaningMinerConfig](https://user-images.githubusercontent.com/318607/97530973-81a75680-19b3-11eb-8267-86c182b3ef3c.png)
 
