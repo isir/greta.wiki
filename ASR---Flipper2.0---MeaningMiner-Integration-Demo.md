@@ -1,13 +1,13 @@
 
 This page explains the integration of [ASR](https://github.com/isir/greta/wiki/Speech-Recognizer),  [Flipper2.0](https://github.com/hmi-utwente/Flipper-2.0)  and [Meaning Miner](https://github.com/isir/greta/wiki/Automatic-gestures-(MeaningMiner)) inside Greta.
 
-### ASR
+### [ASR](https://github.com/isir/greta/wiki/Speech-Recognizer)
 The Automatic Speech Recognizer (ASR) component identifies full phrase in the spoken language as a person is speaking, and converts them into machine-readable format.
 
-### Flipper2.0 
+### [Flipper2.0](https://github.com/hmi-utwente/Flipper-2.0)
 Flipper2.0 (Flipper) is a dialogue engine that aims to help developers of embodied conversational agents (ECAs) to quickly and flexibly create dialogues. Flipper provides a technically stable and robust dialogue management system to integrate with other components of ECAs such as behavior realizers.
 
-### Meaning Miner
+### [Meaning Miner](https://github.com/isir/greta/wiki/Automatic-gestures-(MeaningMiner))
 Meaning Miner focuses on representational gestures which are gestures used to accompany and illustrate the content of the speech. In particular, this component automatically produces metaphoric gestures that are aligned with the speech of the agent in terms of timing and meaning.
 
 
