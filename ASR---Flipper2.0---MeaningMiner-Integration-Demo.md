@@ -17,6 +17,8 @@ Meaning Miner focuses on representational gestures which are gestures used to ac
 Asr-Flipper2.0-MeaningMiner demo can be launched using <code>"Greta - ASR Flipper2 and Meaning Miner.xml"</code> configuration file.
 Flipper receives the input from speech recognizer, evaluates its templates, finds appropriate rules to fire, executes chosen rule, update information state, and finally sends generated FML messages (FML-APML message) to MeaningMiner component to be played with Greta. 
 
+This Demo uses the predefined set of FML templates. One of the FML templates can be chosen by the flipper depending upon the template rules and the user input.
+One of the important aspects of this demonstration is that the  Fml parameters of these templates  can be dynamically modified during the execution time. That is the same template can be used to express different expression of the agent depending upon the application logic and user input.
 
 The interaction between different components (FlipperDemo, SpeechRecognizer, and MeaningMiner) happen using ActiveMQ messages at the port `61616` at localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
 
@@ -176,7 +178,7 @@ is replaced by
 This change is affected in the following flipper source files: `TemplateController.java` and `Database.java`.
 The newly generated Flipper2  jar library is compatible to be used as a library.
 
-## More about Flipper2.0 Dialogue Manager		
+# More about Flipper2.0 Dialogue Manager		
 
 Different functionalities and an example to explain how the flipper templates work is described in the following paper.
 
@@ -202,16 +204,18 @@ This document first describes the structure of the Templates, and how to create 
 The most important task of the Flipper is to select the templates to execute. This selection is done each time the Templates are evaluated. How often this is done depends on the user. When evaluating the Templates, the flipper will take the Information State and check the preconditions of all stored Templates. Based on the results, it will take the following actions:
 *	Templates without a Behaviour element (which only update the IS) are always executed.
 *	If there are 0 Templates with a Behaviour:
-*	Templates with a Behaviour that fulfill all preconditions except a trigger will be prepared.
-*	No behaviour is executed at this moment.
+*	Templates with a Behaviour that fulfills all preconditions except a trigger will be prepared.
+*	No behavior is executed at this moment.
 *	If there are multiple Behaviours with the highest quality-value, then 1 is chosen randomly.
 
-### Integrating the system
+# Using Flipper in New Greta Application 
 When integrating this system into your own project, the following steps have to be taken:
-* 	Write your templates in XML, and put those files in the 'templates' directory.
-*	Write the functions you specified in the Templates. 
+* 	Write your templates in XML, and put those files in the 'templates' directory. 
 	
-### 	In your project:
-*	Write BehaviourClasses in your project that perform the behaviours you specified in the Templates
-*	Create a new TemplateController, give it the names of the Template-files
-*	Create an InformationState and keep it up-to-date.
+*       In your project:
+**	Write BehaviourClasses in your project that perform the behaviors you specified in the Templates
+**	Create a new TemplateController, give it the names of the Template-files
+**	Create an InformationState and keep it up-to-date.
+
+*     Write the functions (<code>javascript </code>) you specified in the Templates.
+*     These functions may include some computation logic and the logic to update information state.
