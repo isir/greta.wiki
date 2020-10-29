@@ -57,88 +57,91 @@ The configuration parameters include the path for the <code>property file (.prop
 
 
 Flipper instantiates the information state that stores information about the current state of the interaction. 
-
-       <is name="example">
-        {
-            "init" : {},
-            "input" : {
-                "speech" : ""
-            },
-            "core" : {
-                "uIntent" : "",
-                "aIntent" : ""
-            },
-            "output" : {
-                "speech" : ""
-            },
-	      "agent": {
-	       	     "log": "",
-		     "fileName": "",
-		     "fml": {
-			   "template": "",
-			   "parameters": {}
-			}
-	          }
-        }
-    </is>
+```
+        <is name="example">
+         {
+             "init" : {},
+             "input" : {
+                 "speech" : ""
+             },
+             "core" : {
+                 "uIntent" : "",
+                 "aIntent" : ""
+             },
+             "output" : {
+                 "speech" : ""
+             },
+ 	      "agent": {
+ 	       	     "log": "",
+ 		     "fileName": "",
+ 		     "fml": {
+ 			   "template": "",
+ 			   "parameters": {}
+ 			}
+ 	          }
+         }
+     </is>
+```
 
 Flipper initializes ASRInputManager and FMLGenerator as it executes the <code>initializeModules </code> template.
-
-    <!-- Initialize the modules -->
-    <template id="initializeModules" name="initializeModules">
-        <preconditions>
-            <condition>is.example.init === "{}"</condition>
-            <condition>helpPrint("initializing")</condition>
-        </preconditions>
-        <initeffects>
-            <method name="init" is="is.example.init.ASR">
-                <object persistent="asr" class="greta.FlipperDemo.input.ASRInputManager">
-                    <constructors/>
-                </object>
-            </method>
-	    <method name="init" is="is.example.init.agent">
-                <object persistent="fmlGenerator" class="greta.FlipperDemo.dm.managers.FMLGenerator">
-                    <constructors/>
-                </object>
-            </method>
-        </initeffects>
-    </template>
+```
+     <!-- Initialize the modules -->
+     <template id="initializeModules" name="initializeModules">
+         <preconditions>
+             <condition>is.example.init === "{}"</condition>
+             <condition>helpPrint("initializing")</condition>
+         </preconditions>
+         <initeffects>
+             <method name="init" is="is.example.init.ASR">
+                 <object persistent="asr" class="greta.FlipperDemo.input.ASRInputManager">
+                     <constructors/>
+                 </object>
+             </method>
+ 	        <method name="init" is="is.example.init.agent">
+                 <object persistent="fmlGenerator" class="greta.FlipperDemo.dm.managers.FMLGenerator">
+                     <constructors/>
+                 </object>
+             </method>
+         </initeffects>
+     </template>
+```
 
 ASRInputManager recognizes the user's speech input and publishes the transcribed text. 
 Flipper receives the user input, calculates suitable user intent, and updates the information state.
-
-    <!-- Set user intent when speech -->
-    <template id="setUserIntent">
-        <preconditions>
-            <condition>is.example.input.speech !== ""</condition>
-        </preconditions>
-        <effects>
-            <assign is="is.example.core.uIntent">getUserIntent(is.example.input.speech)</assign>
-            <assign is="is.example.input.speech">""</assign>
-        </effects>
-    </template>
- 
+```
+  <!-- Set user intent when speech -->
+     <template id="setUserIntent">
+         <preconditions>
+             <condition>is.example.input.speech !== ""</condition>
+         </preconditions>
+         <effects>
+             <assign is="is.example.core.uIntent">getUserIntent(is.example.input.speech)</assign>
+             <assign is="is.example.input.speech">""</assign>
+         </effects>
+     </template>
+ ```
 Based on the user's input intent, the flipper computes the agent intent and chooses the corresponding FML output file name and list of fml parameters.
-<!-- Set agent speech based on agent intent -->
-    <template id="setAgentSpeech">
-        <preconditions>
-            <condition>is.example.core.aIntent !== ""</condition>
-        </preconditions>
-        <effects>
-            <assign is="is.example.output.speech">setAgentSpeech(is.example.core.aIntent)</assign>
-			<assign is="is.example.agent.fml.template">setAgentSpeech(is.example.core.aIntent)</assign>
-		        <assign is="is.example.agent.fml.parameters['emotion.e1.type']">"joy"</assign>
-            <assign is="is.example.core.aIntent">""</assign>
-        </effects>
-    </template>
+```
+ <!-- Set agent speech based on agent intent -->
 
+     <template id="setAgentSpeech">
+         <preconditions>
+             <condition>is.example.core.aIntent !== ""</condition>
+         </preconditions>
+         <effects>
+             <assign is="is.example.output.speech">setAgentSpeech(is.example.core.aIntent)</assign>
+ 			<assign is="is.example.agent.fml.template">setAgentSpeech(is.example.core.aIntent)</assign>
+ 		        <assign is="is.example.agent.fml.parameters['emotion.e1.type']">"joy"</assign>
+             <assign is="is.example.core.aIntent">""</assign>
+         </effects>
+     </template>
+```
 
 Flipper now executes the template <code>executeFMLTemplate</code> which actually launches the <code>executeTemplate</code> behavior of the <code>FMLGenerator</code> class. This class uses the <FMLManger> that retrieves the content of the specified FML file and replace the fml Parameters. 
 The newly modified content (FML-APML) is sent to <code>MeaningMiner</code> component in order to play and dynamically generate the metaphoric gestures automatically.
-
-   <!-- Say agent speech -->
-	
-	 <template id="executeFMLTemplate" >
+```
+     <!-- Say agent speech -->
+    <template id="executeFMLTemplate" >
         <preconditions>
 				<condition>is.example.agent.fml.template !== ""</condition>
         </preconditions>
@@ -147,52 +150,51 @@ The newly modified content (FML-APML) is sent to <code>MeaningMiner</code> compo
                 <object class="greta.FlipperDemo.dm.managers.FMLGenerator" persistent="fmlGenerator"></object>
                 <arguments>
                     <value class="String" is="is.example.agent.fml" is_type="JSONString"/>
-					
                 </arguments>
             </behaviour>
             <assign is="is.example.agent.fml.template">""</assign>
 			<assign is="is.example.output.speech">""</assign>
- 
         </effects>
     </template>
+```
 
 
 # Adapting Flipper2.0 for Greta 
-The original Flipper uses the absolute path of the ClassLoader to read the specified files (e.g., templates, behaviors etc.). It results in an issue to use this as a library (jar) inside Greta. 
-Thus we have modified the original Flipper code a little bit in order to replace the absolute path of the classLoader, with the relative path using fileInputStream. 
+The original Flipper uses the absolute path of the ClassLoader to read the specified files (e.g., templates, behaviors etc.). It results in an issue to use this as a library (.jar) inside Greta. 
+Thus, we have modified the original Flipper code a little bit in order to replace the absolute path of the classLoader, with the relative path using fileInputStream. 
 
 For example, 
-
-	InputStream libStream  = this.getClass().getClassLoader().getResourceAsStream(libPath);
-
+```
+	 InputStream libStream  = this.getClass().getClassLoader().getResourceAsStream(libPath);
+```
 is replaced by 
+```
+          InputStream libStream = null;
+          try {
+                 libStream = new FileInputStream(libPath);
+          } catch (FileNotFoundException ex) {
+                 Logger.getLogger(TemplateController.class.getName()).log(Level.SEVERE, null, ex);
+          }
 
-         InputStream libStream = null;
-                    try {
-                        libStream = new FileInputStream(libPath);
-                    } catch (FileNotFoundException ex) {
-                        Logger.getLogger(TemplateController.class.getName()).log(Level.SEVERE, null, ex);
-                    }
-
-
+```
 This change is affected in the following flipper source files: `TemplateController.java` and `Database.java`.
 The newly generated Flipper2  jar library is compatible to be used as a library.
 
 # More about Flipper2.0 Dialogue Manager		
 
 Different functionalities and an example to explain how the flipper templates work is described in the following paper.
-
-       @inproceedings{flipper2_IVA18_VanEtAl, 
-        author = {van Waterschoot, Jelte and Bruijnes, Merijn and Flokstra, Jan and Reidsma, Dennis and Davison, Daniel and Theune, Mari\"{e}t and Heylen, Dirk},
-        title = {Flipper 2.0: A Pragmatic Dialogue Engine for Embodied Conversational Agents},
-        year = {2018},
-        publisher = {Association for Computing Machinery},
-        doi = {10.1145/3267851.3267882},
-        pages = {43–50},
-        numpages = {8},
-        series = {IVA '18}
-        }
-
+```
+        @inproceedings{flipper2_IVA18_VanEtAl, 
+         author = {van Waterschoot, Jelte and Bruijnes, Merijn and Flokstra, Jan and Reidsma, Dennis and Davison, Daniel and Theune, Mari\"{e}t and Heylen, Dirk},
+         title = {Flipper 2.0: A Pragmatic Dialogue Engine for Embodied Conversational Agents},
+         year = {2018},
+         publisher = {Association for Computing Machinery},
+         doi = {10.1145/3267851.3267882},
+         pages = {43–50},
+         numpages = {8},
+         series = {IVA '18}
+         }
+```
 The Flipper2.0 enables the user to specify XML-Templates which, based on an Information State (IS) of the current situation, can modify this Information State and execute behaviour. The Templates specify what to do and when.
 
 The documentation about flipper templates can be found at: https://github.com/ARIA-VALUSPA/Flipper/wiki/manual 
@@ -211,11 +213,13 @@ The most important task of the Flipper is to select the templates to execute. Th
 # Using Flipper in New Greta Application 
 When integrating this system into your own project, the following steps have to be taken:
 * 	Write your templates in XML, and put those files in the 'templates' directory. 
-	
+*	Write FML-APML templates corresponding to your application need, and place them in FMLTemplates directory.
 *       In your project:
-**	Write BehaviourClasses in your project that perform the behaviors you specified in the Templates
-**	Create a new TemplateController, give it the names of the Template-files
-**	Create an InformationState and keep it up-to-date.
+ > * 	Write BehaviourClasses in your project that perform the behaviors you specified in the Templates.
+ > * 	Create a new TemplateController properties (.properties) file, give it the names of the Template-files.
+ > *    Initalseze  `FlipperLauncherThread` from `hmi.flipper2.launcher.FlipperLauncherThread;` using by passing property file path.
+ > * 	Create an Information State (IS).
 
-*     Write the functions (<code>javascript </code>) you specified in the Templates.
-*     These functions may include some computation logic and the logic to update information state.
+*     Write the functions (javascript) you specified in the Templates. 
+*     These functions may include some computation logic and the logic to update the information state.
+
