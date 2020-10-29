@@ -12,24 +12,31 @@ Flipper2.0 (Flipper) is a dialogue engine that aims to help developers of embodi
 Meaning Miner focuses on representational gestures which are gestures used to accompany and illustrate the content of the speech. In particular, this component automatically produces metaphoric gestures that are aligned with the speech of the agent in terms of timing and meaning.
 
 
-# Implementation of integration 
-### Class Diagram 
+# Integration Demo
+Asr-Flipper2.0-MeaningMiner demo can be launched using <code>"Greta - ASR Flipper2 and Meaning Miner.xml"</code> configuration file.
 
-![flipper Demo Class diagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
-
-### ASR configuration in Greta 
-
-![speechReco config](https://user-images.githubusercontent.com/318607/97477297-bbdf0c80-194f-11eb-81ba-983a1aca6698.png)
+The interaction between different components (FlipperDemo, SpeechRecognizer and MeaningMiner) communicat with each other using ActiveMQ messages listening to the port `61616` at localhost. These modules subscribe to or publish the messages using ActiveMQ topic as shown in the following three figures.
 
 ### Flipper2.0 Configuration in Greta
 
-![flipperDemoConfig](https://user-images.githubusercontent.com/318607/97476020-3d359f80-194e-11eb-9d4b-6ce16424dd06.png)
+![flipperDemoConfig](https://user-images.githubusercontent.com/318607/97530671-ec0bc700-19b2-11eb-8567-1446d0504bef.png)
+
+### ASR configuration in Greta 
+
+![speechReco config](https://user-images.githubusercontent.com/318607/97531566-ba93fb00-19b4-11eb-9c96-e99ecec2f037.png)
+
+
 
 ### Meaning Miner Configuration 
 
-![MeaningMinerConfig](https://user-images.githubusercontent.com/318607/97477588-1710ff00-1950-11eb-9bcb-61ca9af1d523.png)
+![MeaningMinerConfig](https://user-images.githubusercontent.com/318607/97530973-81a75680-19b3-11eb-8267-86c182b3ef3c.png)
 
 
+
+
+### Class Diagram 
+
+![flipper Demo Class diagram](https://user-images.githubusercontent.com/318607/97475378-77eb0800-194d-11eb-9854-f9f4a3d5818c.png)
 
 
 
