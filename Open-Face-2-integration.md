@@ -18,7 +18,7 @@ It can either :
 
 ![image](https://user-images.githubusercontent.com/16133942/98126357-c94b4800-1eb5-11eb-9b6c-24bf8d3ad8e8.png)
 
-In Greata use "OpenFace2 Output Stream Reader" module to listen to OpenFace inputs : OpenFace2 Output Stream Reader and connect them to the specific Greta modules handling AUs and headpose.
+In Greata use "[OpenFace2 Output Stream Reader](https://github.com/isir/greta/tree/OpenFace2_intregration+filter)" module to listen to OpenFace inputs and connect them to the specific Greta modules handling AUs and headpose.
 
 ![image](https://user-images.githubusercontent.com/16133942/98126601-10393d80-1eb6-11eb-8fea-75c6a66e8925.png)
 
@@ -61,6 +61,3 @@ Demonstration videos :
 * [AU4 - brow Lowerer](https://cloud.isir.upmc.fr/owncloud/index.php/s/mawOTdo7JgWmgym)
 * [AU2 - outer brow raiser](https://cloud.isir.upmc.fr/owncloud/index.php/s/JKIsFWU4g1zer4e)
 * [AU26 - jaw drop](https://cloud.isir.upmc.fr/owncloud/index.php/s/yWE3OrSDdi68yHt)
-
-
-
