@@ -4,11 +4,11 @@
 
 '''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
 
-Two standard XML languages [http://originalwiki.mindmakers.org/projects:fml:main FML] and [http://www.mindmakers.org/projects/bml-1-0/wiki BML] allows the user to define her communicative intentions and behaviours based on standard [http://www.mindmakers.org/projects/saiba/wiki SAIBA] architecture.
+Two standard XML languages [https://www.ru.is/kennarar/hannes/publications/IVA2008-FML.pdf FML] and [ https://www.techfak.uni-bielefeld.de/~skopp/download/BML.pdf BML] allows the user to define her communicative intentions and behaviours based on standard [http://www.mauriziomancini.org/downloads/978-3-540-74996-7.pdf SAIBA] architecture.
 
 Greta can be used with different external TTS softwares. Currently she can speak various languages: English, Italian, French, German, Swedish and Polish.
 
-Greta is used in various European projects: [http://aria-agent.eu ARIA-VALUSPA], [http://www.ilhaire.eu/ ILHAIRE], [http://www.verveconsortium.eu/ VERVE], [http://www.reveriefp7.eu/ REVERIE], [http://tardis.lip6.fr/ TARDIS], [http://sspnet.eu/ SSPNet] and national French projects: Feder Anipev, [http://www.rennes.supelec.fr/immemo/ ANR IMMEMO], [http://www.irit.fr/CECIL/ ANR CECIL], [http://www.gvlex.com/ GV-LEx].
+Greta is used in various European projects: [https://www.animatas.eu ANIMATAS], [https://aria-agent.eu ARIA-VALUSPA], [https://council-of-coaches.eu Council-of-Coaches], [https://cordis.europa.eu/project/id/270780/results/fr ILHAIRE], [https://cordis.europa.eu/project/id/287723/fr REVERIE], [https://cordis.europa.eu/project/id/231287/fr SSPNet], [https://cordis.europa.eu/project/id/288578 TARDIS], [http://gv2.scss.tcd.ie/VERVE/ VERVE],  and national French projects: A1:1, [http://www2.lpl-aix.fr/~acorformed/ Acorformed], Anipev, CECIL,IMMEMO, GV-LEX, [https://anr.fr/Projet-ANR-15-CE23-0023 Impressions], [https://anr.fr/Projet-ANR-12-CORD-0019 MOCA], [https://socialtouch.hds.utc.fr/ Social-touch], [https://anr.fr/Projet-ANR-19-JSTS-0001 TAPAS]. It is integrated in several open-source architectures for human-agent interaction: [https://github.com/ ARIA-VALUSPA/AVP Aria-Valuspa], [https://github.com/SEMAINE SEMAINE], and lately in the [https://www.agents-united.org/ Agents United Plateform].
 
 
 
