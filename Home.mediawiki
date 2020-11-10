@@ -14,7 +14,7 @@ Greta is used in various European projects: [https://www.animatas.eu ANIMATAS], 
 
 == System demonstrator ==
 
-You can find the [http://www.tsi.enst.fr/~pelachau/Greta/files/form.php installer] of the public version of Greta System ([http://www.mindmakers.org/projects/Psyclone/ Psyclone] version), the [http://sourceforge.net/projects/semaine/ installer] of the [http://activemq.apache.org/ ActiveMQ] version for the SEMAINE project and some demo [http://www.tsi.enst.fr/~pelachau/Greta/clips/public/ videos].
+You can find the [http://www.tsi.enst.fr/~pelachau/Greta/files/form.php installer] of the public version of Greta System ([http://www.mindmakers.org/projects/Psyclone/ Psyclone] version), the [http://sourceforge.net/projects/semaine/ installer] of the [http://activemq.apache.org/ ActiveMQ] version for the SEMAINE project and some demo [https://cloud.isir.upmc.fr/owncloud/index.php/s/EeFUbzKwBgeWAo1 videos].
 
 
 == Content of the wiki pages ==
