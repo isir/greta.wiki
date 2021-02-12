@@ -4,7 +4,7 @@ Torso Editor Interface:
 
 To visualize a predefined torso movement:
 
-1- Open Greta
+- Open Greta
 - Open a configuration -> File->Open->Greta configurations : Basic configuration or others
 - Click on Character Manager
 - Click on Ajouter->Tools->Torso Editor
