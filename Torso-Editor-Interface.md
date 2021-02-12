@@ -4,13 +4,21 @@ Torso Editor Interface:
 
 To visualize a predefined torso movement:
 1)Open Greta
+
 2)Open a configuration -> File->Open->Greta configurations : Basic configuration or others
+
 3)Click on Character Manager
+
 4)Click on Ajouter->Tools->Torso Editor
+
 4.1) Connect Torso Editor with Behavior Realizer and MPEG4 Animatable
+
 5)Click Reload on the Torso Editor Interface
+
 6)To visualize a Torso Movement :
+
 6.1) Select from the scroll menu one predefined Torso movement
+
 6.2) Click on sendTorso
 
 
