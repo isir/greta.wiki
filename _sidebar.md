@@ -60,6 +60,8 @@
 
 * [[Multi Agent Model]]
 
+* [[Creating a Greta Module in Java]]
+
 * [[GretaUnity]]
 
 # [[Projects]]
