@@ -1,12 +1,12 @@
-The easiest way is to copy the folder "auxiliary/SampleModule" into new folder for exemple "auxiliary/**MyModule**".
+The easiest way is to copy the folder "auxiliary/SampleModule" into a new folder (for exemple "auxiliary/**MyModule**").
 
 
-It contains two module that takes input data from another module to forward it to the connected ones.
+It contains two dummy modules that take input data from other module to forward it to the connected ones. They could for instance dynamically add data before forwarding it, or log it somwhere.
 
 ![image](https://user-images.githubusercontent.com/16133942/108232538-2b694980-7143-11eb-8cee-1967229b56d0.png)
 
 To interact with other pre-existing modules, you have to think at what kind of data they give you or what kind of data you want to send.
-A lot of pre-existing data format exist, and it's better to re-use them.
+A lot of pre-existing data format exist, and it's better to re-use them. The last option can be to create you own interfaces and replicate this approach.
 For each of data, you usually have an "Emitter" module that send the data to all connected "Performer" modules.
 
 
@@ -23,7 +23,8 @@ The connections are also defined in the [Modular.xml](https://github.com/isir/gr
     <output class="greta.core.intentions.IntentionPerformer" lib_id="greta_intentions"/>
     <connect from="input" method="addIntentionPerformer" to="output"/>    <!-- it will call input.addIntentionPerformer(output) on arrow connection -->
     <disconnect from="input" method="removeIntentionPerformer" to="output"/>    <!-- it will call input.removeIntentionPerformer(output) on arrow disconnection  -->
-</connector>```
+</connector>
+```
 
 You'll need to tell Modular how to load the new Module in the [Modular.xml](https://github.com/isir/greta/wiki/Modular.xml) file.
 
@@ -34,6 +35,7 @@ You'll need a menu in the "menus" node :
 	<item module="Intention Forwarder" name="Intention Forwarder"/>
 </menu>
 ```
+
 Corresponding Modules in the "modules" node :
 ```
 <module name="Signal Forwarder" style="Signals">
@@ -43,6 +45,7 @@ Corresponding Modules in the "modules" node :
 	<object class="greta.auxiliary.sampleModule.IntentionForwarder" lib_id="greta_sampleModule"/>            
 </module>
 ```
+
 And tell where to find the library : 
 ```
 <lib id="greta_sampleModule" path="./Common/Lib/Internal/SampleModule.jar">
