@@ -10,7 +10,7 @@ A lot of pre-existing data format exist, and it's better to re-use them. The las
 For each of data, you usually have an "Emitter" module that send the data to all connected "Performer" modules.
 
 
-For exemple [the Intention interface](https://github.com/isir/greta/blob/master/core/Intentions/src/greta/core/intentions/Intention.java) is defined in the Intentions.jarn and this two interfaces define the communication : 
+For exemple [the Intention interface](https://github.com/isir/greta/blob/master/core/Intentions/src/greta/core/intentions/Intention.java) is defined in the Intentions.jar library and this two interfaces define the communication : 
 * [IntentionPerformer](https://github.com/isir/greta/blob/master/core/Intentions/src/greta/core/intentions/IntentionPerformer.java)
 * [IntentionEmitter](https://github.com/isir/greta/blob/master/core/Intentions/src/greta/core/intentions/IntentionEmitter.java)
 
