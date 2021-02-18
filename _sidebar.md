@@ -9,7 +9,7 @@
 * [[Generating New Facial expressions]]
 * [[Generating New Gestures]]
 * [[Generating new Hand configurations]]
-*[[Torso Editor Interface]] 
+* [[Torso Editor Interface]] 
 * [[Creating an Instance for Interaction]]
 
 [[Create a new virtual character]]
