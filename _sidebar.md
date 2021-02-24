@@ -30,7 +30,7 @@
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
   - [[Add Boundaries Automatically]]
-
+* [[ASR Flipper2.0 MeaningMiner Integration Demo]]
 * [[Signal]]
   - [[Gesture]]
     - [[Gesture Editor]]
