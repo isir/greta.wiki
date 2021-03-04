@@ -1,4 +1,4 @@
-## NVBG (Non Verbal Behavior Generator) is been merged to GRETA to allow the latter to perform gestures computed by NVBG.
+NVBG (Non Verbal Behavior Generator) is been merged to GRETA to allow the latter to perform gestures computed by NVBG.
 NVBG Traitement is located in two different place:
 * Planner
 * BML File Reader
