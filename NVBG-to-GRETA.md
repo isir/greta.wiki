@@ -32,6 +32,8 @@ In the run-toolkit-allC#.bat is specified to launch NVBG with some arguments:
 * NVBG-Transform.xls: used by NVBG-Rules , define the structure of the response
 * NVBG-BahviorDescription.xls: used by NVBG-Rules, define the structure of the response
 
+![](https://github.com/Michele1996/images/blob/main/NVBG_cap.PNG)
+
 The parser is launched just after the launch of NVBG, it will parse the speech and send it ,once parsed, back to NVBG.
 
 ## Find NVBG Gesture and Conversion to GRETA Gesture
