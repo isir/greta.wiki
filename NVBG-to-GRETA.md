@@ -27,7 +27,16 @@ From the Planner or the BML File Reader , GRETA will launch NVBG and send it the
 
 We now need to convert the tags "animation" to the tag <gesture> which is understandable by GRETA , to add the type of the gesture (i.e beat etc..), to change the gesture name using the mapping file (i.e NVBGBeatLow->GRETABeatLow) 
 
-The mapping file contains a the NVBG gestures, GRETA gestures and the type of the latter. Each line contain a NVBG Gesture its version made in GRETA and its type separated by "::" to make the file easy to parse. 
+The mapping file contains a the NVBG gestures, GRETA gestures and the type of the latter. Each line contains a NVBG Gesture and its version made in GRETA 
+The type is stocked in another mapping file which will map the type of NVBG Gestures and GRETA Gesture.
+
+The mapping file will contain the elements separated by "::" to make the file easy to parse. (i.e. NVBGBeatLow::GRETABeatLow), The same is done for the type.
 
 At the last we need to delete from the line on the gesture some informations which are not useful (importance) and to add the start and end of the gesture.
+
+At the end of the traitement we will have the line containing the gesture. We is to add the "contexte" around the gesture, for that we recreate locally a BML using the speech and it will contain the gestures found by NVBG.
+
+The last step is to use the convert the BML to Signals (GesturesSignals essentially) and to add these signals to the existing signals, then GRETA's BehaviorRealizer will process them.
+
+
 
