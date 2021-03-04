@@ -36,7 +36,7 @@ The parser is launched just after the launch of NVBG, it will parse the speech a
 
 ## Find NVBG Gesture and Conversion to GRETA Gesture
 
-From the Planner or the BML File Reader , GRETA will launch NVBG and the Charniak Parser (see the run-toolkit-allC#.bat in NVBG directory) and send to it the speech as vrExpress Message, then NVBG will send back the encrypted response  of the treatement that will contain some <animation> tags that will be decrypted.Those elements contain the gesture that NVBG found for SmartBody. 
+From the Planner or the BML File Reader , GRETA will launch NVBG and the Charniak Parser and send to it the speech as vrExpress Message, then NVBG will send back the encrypted response  of the treatement that will contain some <animation> tags that will be decrypted.Those elements contain the gesture that NVBG found for SmartBody. 
 
 We now need to convert the tags "animation" to the tag <gesture> which is understandable by GRETA , to add the type of the gesture (i.e beat etc..), to change the gesture name using the mapping file (i.e NVBGBeatLow->GRETABeatLow) 
 
