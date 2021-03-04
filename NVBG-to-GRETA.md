@@ -47,7 +47,7 @@ The mapping file will contain the elements separated by "::" to make the file ea
 
 At the last we need to delete from the line on the gesture some informations which are not useful (importance) and to add the start and end of the gesture.
 
-At the end of the traitement we will have the line containing the gesture. We now need to add the "contexte" around the gesture, for that we recreate locally a BML using the speech and it will contain the gestures found by NVBG.
+At the end of the traitement we will have the line containing the gesture. We now need to add the "context" around the gesture, for that we recreate locally a BML using the speech and it will contain the gestures found by NVBG.
 
 The last step is to use the convert the BML to Signals (GesturesSignals essentially) and to add these signals to the existing signals, then GRETA's BehaviorRealizer will process them.
 
