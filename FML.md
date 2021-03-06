@@ -50,19 +50,33 @@ The agent's real emotional state is anger (the regulation attribute of the emoti
 ## Speech and synchronization
 
 FML-APML tags can be attached and synchronized to the text spoken by the agent. This is modeled by including a special tag, called speech, in the BML syntax. Within this tag, we write the text to be spoken along with synchronization points (called time markers) which can be referred to by the other FML-APML tags. For example:
+
 < FML-APML>
+
 < bml> <speech id="s1">
+
 < tm id="tm1"/>
+
 what are you
+
 < tm id="tm2"/>
+
 doing
+
 < tm id="tm3"/>
+
 here
+
 < tm id="tm4"/>
+
 </ speech>
+
 </ bml>
+
 < fml> <emotion id="id3" type="anger" start="s1:tm2" end="s1:tm4"/>
+
 </ fml>
+
 </ FML-APML>
 
 
