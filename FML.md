@@ -87,13 +87,13 @@ In FML-APML each tag contains explicit timing data, similarly to BML tags. We al
 
 The timing attributes start and end also allow us to model the synchronization of the FML-APML tags. They both can assume absolute or relative values. In the first case, the attributes are numeric non-negative values, considering time 0 as the beginning of the FML-APML command. E.g.
 
- <emotion id="id3" type="anger" start="1.0" end="2.5"/>
+ < emotion id="id3" type="anger" start="1.0" end="2.5"/>
 
 defines communicative intention "emotion=anger" which starts after one seconds of animation and lasts 2.5 seconds.
 
 In the second case we can specify the starting or ending time of other tags, or a mathematical operation involving them. Eg.
 
- <emotion id="id3" type="anger" start="s1:tm2" end="s1:tm4"/>
+ < emotion id="id3" type="anger" start="s1:tm2" end="s1:tm4"/>
 
 See fml/fml-apml.dtd for details.
 
