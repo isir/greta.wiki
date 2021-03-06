@@ -37,13 +37,13 @@ In FML-APML the emotion tag allows us to specify complex emotional states. We ca
 
 Let us consider the following example:
 
- <FML-APML>
+ < FML-APML>
 
  <  emotion id="e1" type="anger" regulation="felt" start="0" end="3"/>
 
-   <emotion id="e2" type="joy" regulation="fake" start="0" end="3"/>
+   < emotion id="e2" type="joy" regulation="fake" start="0" end="3"/>
 
- </FML-APML>
+ < /FML-APML>
 
 The agent's real emotional state is anger (the regulation attribute of the emotion tag is set to felt) but it wants to hide it with a fake happiness (the regulation attribute of the emotion tag is set to fake).
 
