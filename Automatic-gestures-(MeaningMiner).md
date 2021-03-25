@@ -78,7 +78,7 @@ The module allows to open a BML files, apply the model to create the automatic g
 </p>
 
 Note that the BML open by the ImageSchemaExtractor has to be in a specific format. An example can be found here:
-https://github.com/gretaproject/greta/blob/multiCharacters/bin/Examples/DemoEN/MeaningMiner_BML_Example.xml
+https://github.com/isir/greta/blob/multiCharacters/bin/Examples/DemoEN/MeaningMiner_BML_Example.xml
 
 ### FMLReceiver_MeaningMiner
 
