@@ -7,7 +7,7 @@ To reproduce the facial expressions and head movements extracted via OpenFace 1,
 The module has to be connected to the **SimpleAUPerformer** to send the AUs to the agent and **MPEG4Animatable** to send the BAP values for the Head rotation. One more connection that has to be create is from the **ParserCaptureControllerAU** to the AUParserFileReader. (see figure below)
 
 <p align="center">
-	<img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/56213723-e06cdf80-605c-11e9-800d-18be5559914e.png">
+	<img alt="drawing" width="700" src="https://user-images.githubusercontent.com/16133942/114034751-c1d20580-987e-11eb-86a8-72a13f98aa03.png">
 </p>
 
 **How it works**
