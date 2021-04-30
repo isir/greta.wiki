@@ -2,6 +2,8 @@
 
 [[https://user-images.githubusercontent.com/54807091/88184824-7c5ba280-cc33-11ea-875e-0a785d95075f.png|right|200px]]
 
+[[https://github.com/Michele1996/images/blob/main/Video_AAMAS_updated.mp4]]
+
 '''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
 
 Two standard XML languages [https://www.ru.is/kennarar/hannes/publications/IVA2008-FML.pdf FML] and [ https://www.techfak.uni-bielefeld.de/~skopp/download/BML.pdf BML] allows the user to define her communicative intentions and behaviours based on standard [http://www.mauriziomancini.org/downloads/978-3-540-74996-7.pdf SAIBA] architecture.
