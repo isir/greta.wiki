@@ -2,7 +2,11 @@
 
 [[https://user-images.githubusercontent.com/54807091/88184824-7c5ba280-cc33-11ea-875e-0a785d95075f.png|right|200px]]
 
+'''''VIDEO EXAMPLE OF GRETA FUNCTIONALITIES!'''''
+
 [[https://user-images.githubusercontent.com/49474878/116714245-d7e26a00-a9d5-11eb-9f5a-f3c2cab623b9.mp4]]
+
+
 
 '''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
 
