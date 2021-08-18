@@ -18,7 +18,7 @@ It can either :
 
 ![image](https://user-images.githubusercontent.com/16133942/98126357-c94b4800-1eb5-11eb-9b6c-24bf8d3ad8e8.png)
 
-In Greata use "[OpenFace2 Output Stream Reader](https://github.com/isir/greta/tree/OpenFace2_intregration+filter)" module to listen to OpenFace inputs and connect them to the specific Greta modules handling AUs and headpose.
+In Greta use "OpenFace2 Output Stream Reader" module to listen to OpenFace inputs and connect them to the specific Greta modules handling AUs and headpose.
 
 ![image](https://user-images.githubusercontent.com/16133942/98126601-10393d80-1eb6-11eb-8fea-75c6a66e8925.png)
 
