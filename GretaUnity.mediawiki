@@ -9,7 +9,7 @@ The BAPs and FAPs animation parameters produced in Greta are sent to Unity and a
 This is a simple starting point for future developments of the Greta-Unity integration. See here a list of limitations that needs to be addressed.
 
 == Pre-requisites ==
-* Unity3D ('''version 4.6''', currently not working with 5): [http://unity3d.com/unity/download Unity Download]
+* Unity3D ('''version 2020.3.x'''): [http://unity3d.com/unity/download Unity Download]
 * GretaUnity [https://github.com/isir/gretaUnity/]
 * MaryTTS
 * Greta
