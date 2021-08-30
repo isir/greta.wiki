@@ -114,4 +114,6 @@ After the step 1. you will have a fbx file and some textures. To add the created
 	<img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/58483401-8897bd00-8160-11e9-82f3-4bb4c41b3199.png">
 </p>
 
-To make the Unity and Greta comunicate see the page [GretaUnity](https://github.com/gretaproject/greta/wiki/GretaUnity)
+To make the Unity and Greta comunicate see the page [GretaUnity](https://github.com/gretaproject/greta/wiki/GretaUnity).
+
+For a more customized and realistic look in Unity, read the [following instructions](https://github.com/isir/gretaUnity/wiki/Create-a-new-virtual-character).
