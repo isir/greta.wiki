@@ -45,7 +45,7 @@
 
 * [[Feedbacks]]
 
-[[Interruptions]]
+* [[Interruptions]]
 
 * [[AUs from external sources]]
   - [[Open Face 1 integration]]
