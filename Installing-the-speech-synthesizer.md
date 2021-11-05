@@ -1,6 +1,6 @@
 - Two speech synthesizers are compatible with Greta so far, MaryTTS and CereProc. If you plan on using CereProc, you need to acquire a license and place the voices and their respective license files in the `<GRETA_DIR>/bin/Common/Data/CereProc/` folder. If you plan on using MaryTTS, you need to have an MaryTTS server running. For this tutorial we will focus on using MaryTTS for speech.
-- Go to [http://mary.dfki.de/download/index.html](http://mary.dfki.de/download/index.html) and install MARY TTS.
-- After the installation, navigate to the folder `marytts-5.2/bin/` and run `marytts-component-installer.bat`. To chose the languages and the voices to install go to the `<GRETA_DIR>/bin/Common/Data/characters/`. Here you will find .ini files for each character where it is specified the opnemary details (see image below).
+- Go to [http://mary.dfki.de/download/index.html](http://mary.dfki.de/download/index.html) and install MARY TTS v5.1.2.
+- After the installation, navigate to the folder `marytts-5.1.2/bin/` and run `marytts-component-installer.bat`. To chose the languages and the voices to install go to the `<GRETA_DIR>/bin/Common/Data/characters/`. Here you will find .ini files for each character where it is specified the opnemary details (see image below).
 <p align="center">
 	<img src="https://user-images.githubusercontent.com/39828750/49367009-18493b00-f6eb-11e8-9e7f-869127949764.png">
 </p>
