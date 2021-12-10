@@ -10,11 +10,11 @@ The Incrementality package is composed of two new modules:
 
 # How to use
 
-Add the two modules that can be found under the _Add > Incrementality_:
+Add the two modules that can be found under the _Add > Incrementality_: <br>
 /* Image of add module menu */
 
-Connect the module like so: _Behavior Planner > Signal Scheduler > Incremental Realizer_
+Connect the module like so: _Behavior Planner > Signal Scheduler > Incremental Realizer_ <br>
 /* Image of modules connection */
 
-You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_
+You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
 /* Image of configuration file */
