@@ -19,7 +19,7 @@ Connect the module like so: _Behavior Planner > Signal Scheduler > Incremental R
 You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
 /* Image of configuration file */
 
-#Dev Log
+# Dev Log
 
 In this section will be briefly presented what has been tried or tested in past version of the implementation. The goal is to provide a better understanding and some information for further development. 
 
