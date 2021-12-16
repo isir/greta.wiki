@@ -18,3 +18,11 @@ Connect the module like so: _Behavior Planner > Signal Scheduler > Incremental R
 
 You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
 /* Image of configuration file */
+
+#Dev Log
+
+In this section will be briefly presented what has been tried or tested in past version of the implementation. The goal is to provide a better understanding and some information for further development. 
+
+* Signal scheduler parser version 1: used to treat signals without making sure they are temporized resulting in gesture signals having a starting time of 0.00. That lead to moving the step 1 from the realizer to the Signal Scheduler. 
+* Individualized threads for signal bursts: used threads to manage signal bursts resulting in each signal burst having its own thread. The use would have been to be able to synchronize sending bursts using threads. Since threads weren't vital to achieve that, they have been deprecated. 
+* Saved generated keyframes to test the impact of realizer sorting: tested how the sorting on keyframes in the realizer impacted the fluidity between keyframes. Deprecated because fluidity seams to come from the treatment of signals resulting in the creation of keyframes.
