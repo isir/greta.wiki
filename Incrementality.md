@@ -11,14 +11,16 @@ The Incrementality package is composed of two new modules:
 # How to use
 
 Add the two modules that can be found under the _Add > Incrementality_: <br>
-/* Image of add module menu */
+![Incrementality module menu](https://raw.githubusercontent.com/sgraux/greta/incrementality/Wiki%20pictures/ajouter%20incrementality%20module.png)
 
-Connect the module like so: _Behavior Planner > Signal Scheduler > Incremental Realizer_ <br>
-/* Image of modules connection */
+Connect the module like so: _Behavior Planner -> Signal Scheduler -> Incremental Realizer_ <br>
+![Incrementality module connexion](https://raw.githubusercontent.com/sgraux/greta/incrementality/Wiki%20pictures/Module%20connexion.PNG)
 
 You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
-/* Image of configuration file */
+![Incrementality config file](https://raw.githubusercontent.com/sgraux/greta/incrementality/Wiki%20pictures/Config%20file.png)
 
+
+Once the two modules are set and linked as shown in the pictures above, you can send FML files like you would do normaly.
 # Dev Log
 
 In this section will be briefly presented what has been tried or tested in past version of the implementation. The goal is to provide a better understanding and some information for further development. 
