@@ -71,6 +71,7 @@
 * [[My Presenting Avatar]]
 * [[ARIA VALUSPA]]
 * [[Greta on smartphone project]]
+* [[Incrementality]]
 
 # Others
 * [[Appreciation Generator]]
@@ -78,3 +79,6 @@
 * [[TopicPlanner]]
 * [[Shore]]
 * [[Disco]]
+* [[Speech Recognizer]]
+* [[NVBG to GRETA]]
+* [[HOW TO CREATE BEHAVIOR SET]]
