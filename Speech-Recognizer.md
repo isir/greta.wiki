@@ -8,6 +8,7 @@ The module can send the recognized utterance to other modules using ActiveMQ mes
 
 # Installation
 ## Generating OpenSSL certificate
+(Please go at https://kb.firedaemon.com/support/solutions/articles/4000121705-openssl-3-0-and-1-1-1-binary-distributions-for-microsoft-windows and use the Windows installer in the "Download OpenSSL 3.0 Windows Installer" section)
 The following command can be used to create the certificate. When asked for
   the certificate information, enter <code>localhost</code> for the
   Common Name/CN; the other values do not matter as much.
