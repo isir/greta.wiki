@@ -21,8 +21,7 @@ Use the following command to install the voice that GRETA uses as default voice:
 ```bash
 marytts install voice-cmu-slt
 ```
-Then run : 
+Then run the following command to start marytts: 
 ```bash
 marytts server 
 ```
-to start marytts
