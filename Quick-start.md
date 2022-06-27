@@ -8,7 +8,7 @@
  https://www.microsoft.com/it-it/download/details.aspx?id=40784.
 - Speech synthesizer (see page [Installing the speech synthesizer](https://github.com/gretaproject/greta/wiki/Installing-the-speech-synthesizer))
 
-Greta is a Java modular software designed to run on Java 8 only and mainly on Windows, it is not ready for Java 9 yet.
+Greta is a Java modular software designed to run on Java 8 working on Windows, Linux and OSX. 
 
 Most parts of Greta are licensed under the GNU LGPL v3 (the master branch of the GitHub repository).
 
