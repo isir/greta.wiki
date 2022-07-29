@@ -41,8 +41,3 @@ In this section will be briefly presented what has been tried or tested in past 
 ![Old Keyframe Retrieving method based on ID](https://user-images.githubusercontent.com/19309307/167428269-25015ef0-2a39-4db3-a2f8-7eba8ce61206.png)
 ![Old Current Keyframe Retrieving Method](https://user-images.githubusercontent.com/19309307/167427740-78b64645-6e22-463c-ad16-cda231d1f437.png)
 ![Old Feedback Architecture](https://user-images.githubusercontent.com/19309307/167425874-9e2a2a6c-5716-4a67-bb89-b03ec11d9c05.png)
-
-
-## Future tests
-
-* Comparing frames between normal execution and incremental execution searching for differences
