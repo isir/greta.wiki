@@ -27,19 +27,6 @@ You can also use the configuration file under _File > Open > Greta - Incremental
 
 Once the two modules are set and linked as shown in the pictures above, you can send FML files like you would do normaly.
 
-# Feedback Architecture
-
-In the following illustration, you can see how the relation between the Scheduler and the Incremental Realizer works as well as a basic step by step representation of the processing they do:
-
-![Feedback Architecture](https://user-images.githubusercontent.com/19309307/167425874-9e2a2a6c-5716-4a67-bb89-b03ec11d9c05.png)
-
-# Current Keyframe Retrieving Method
-
-In order to try and get better links between keyframe, the retrieving method in the Incremental Realizer for the current keyframes had to be changed to account for possible stored gesture signals. For that, we had to move away from the older method using stored previous keyframes, because adding stored gesture signals would throw off the retrieving method.<br><br>
-Therefor, the new method uses ID stored in keyframes letting us know what signal they originated from. With that, we can retrieve all keyframes that originated from the current burst of signals. The illustration below shows how that retrieving method works:
-
-![Current Keyframe Retrieving method based on ID](https://user-images.githubusercontent.com/19309307/167428269-25015ef0-2a39-4db3-a2f8-7eba8ce61206.png)
-
 # Dev Log
 
 In this section will be briefly presented what has been tried or tested in past version of the implementation and what future tests will be. The goal is to provide a better understanding and some information for further development. 
@@ -51,7 +38,10 @@ In this section will be briefly presented what has been tried or tested in past 
 * Saved generated keyframes to test the impact of realizer sorting: tested how the sorting on keyframes in the realizer impacted the fluidity between keyframes. Deprecated because fluidity seams to come from the treatment of signals resulting in the creation of keyframes.
 * Retrieving current keyframe method: used to generate keyframe once for Previous + Current + Next bursts and once for Current alone in order to retrieve Current keyframes linked with Previous and Next. Changed to only Current keyframes and retrieving based on ID to make it easier to process and to account for possibly saved gesture signals. (cf illustration bellow)
 
+![Old Keyframe Retrieving method based on ID](https://user-images.githubusercontent.com/19309307/167428269-25015ef0-2a39-4db3-a2f8-7eba8ce61206.png)
 ![Old Current Keyframe Retrieving Method](https://user-images.githubusercontent.com/19309307/167427740-78b64645-6e22-463c-ad16-cda231d1f437.png)
+![Old Feedback Architecture](https://user-images.githubusercontent.com/19309307/167425874-9e2a2a6c-5716-4a67-bb89-b03ec11d9c05.png)
+
 
 ## Future tests
 
