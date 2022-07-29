@@ -5,8 +5,8 @@ This module is the result of the ongoing implementation of an incremental approa
 # Content
 
 The Incrementality package is composed of the following new modules:
-*__Incremental Realizer V2__: Modified version of the basic realizer that takes in a list of signals, generate keyframes and separate them into chunks (groups based on keyframe starting time). It then uses a dedicated thread to send keyframes chunks one by one according to their temporality.
-*__Incremental Realizer Interaction: Module that allows to interact with the realizer by sending interuption command.
+* __Incremental Realizer V2__: Modified version of the basic realizer that takes in a list of signals, generate keyframes and separate them into chunks (groups based on keyframe starting time). It then uses a dedicated thread to send keyframes chunks one by one according to their temporality.
+* __Incremental Realizer Interaction: Module that allows to interact with the realizer by sending interuption command.
 
 It also contained the following discontinued modules, created as part of the devolpment but not used anymore:
 * __Signal Scheduler__: Interfaces between the realizer and the planner. First, it will take the list of Signals sent by the Planner and parse it into groups (bursts) of signals based on their starting time. Then it will schedule the bursts and send them to the realizer according to their starting time.
@@ -18,8 +18,8 @@ It also contained the following discontinued modules, created as part of the dev
 Add the two modules that can be found under the _Add > Incrementality_: <br>
 ![Incrementality module menu](https://user-images.githubusercontent.com/19309307/181706165-2a77ce7e-15f6-4cf6-94e9-f2bcf651d534.png)
 
-Connect the module like so: _Behavior Planner -> Signal Scheduler -> Incremental Realizer_ <br>
-![Incrementality module connexion](https://raw.githubusercontent.com/sgraux/greta/incrementality/Wiki%20pictures/Module%20connexion.PNG)
+Connect the module like so: _Behavior Planner -> Incremental Realizer V2_ <- Incremental Realizer Interaction <br>
+![Incrementality module connexion](https://user-images.githubusercontent.com/19309307/181708618-12c47c09-853a-495c-8967-7863079d3b9a.PNG)
 
 You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
 ![Incrementality config file](https://raw.githubusercontent.com/sgraux/greta/incrementality/Wiki%20pictures/Config%20file.png)
