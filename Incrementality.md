@@ -6,7 +6,7 @@ This module is the result of the ongoing implementation of an incremental approa
 
 The Incrementality package is composed of the following new modules:
 * __Incremental Realizer V2__: Modified version of the basic realizer that takes in a list of signals, generate keyframes and separate them into chunks (groups based on keyframe starting time). It then uses a dedicated thread to send keyframes chunks one by one according to their temporality.
-* __Incremental Realizer Interaction: Module that allows to interact with the realizer by sending interuption command.
+* __Incremental Realizer Interaction__: Module that allows to interact with the realizer by sending interuption command.
 
 It also contained the following discontinued modules, created as part of the devolpment but not used anymore:
 * __Signal Scheduler__: Interfaces between the realizer and the planner. First, it will take the list of Signals sent by the Planner and parse it into groups (bursts) of signals based on their starting time. Then it will schedule the bursts and send them to the realizer according to their starting time.
