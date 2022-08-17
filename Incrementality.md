@@ -24,8 +24,13 @@ Connect the module like so: _Behavior Planner -> Incremental Realizer V2_ <- Inc
 You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
 ![Incrementality config file](https://raw.githubusercontent.com/sgraux/greta/incrementality/Wiki%20pictures/Config%20file.png)
 
-
 Once the two modules are set and linked as shown in the pictures above, you can send FML files like you would do normaly.
+
+# Realizer Architecture
+
+The Incrementality realizer architecture is shown in the following picture:
+
+![Incrementality architecture](https://user-images.githubusercontent.com/19309307/185122300-bc0e41c3-a49b-4749-a2a0-56ad76d6fb4c.png)
 
 # Dev Log
 
