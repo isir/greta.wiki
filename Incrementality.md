@@ -16,7 +16,7 @@ It also contained the following discontinued modules, created as part of the dev
 # How to use
 
 Add the two modules that can be found under the _Add > Incrementality_: <br>
-![Incrementality module menu](https://user-images.githubusercontent.com/19309307/181706165-2a77ce7e-15f6-4cf6-94e9-f2bcf651d534.png)
+![Incrementality module menu](https://user-images.githubusercontent.com/19309307/186420773-7ea5792b-c54e-4b86-80b7-827a20579204.png)
 
 Connect the module like so: _Behavior Planner -> Incremental Realizer V2_ <- Incremental Realizer Interaction <br>
 ![Incrementality module connexion](https://user-images.githubusercontent.com/19309307/181708618-12c47c09-853a-495c-8967-7863079d3b9a.PNG)
