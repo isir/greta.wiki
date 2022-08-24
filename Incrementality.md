@@ -13,7 +13,7 @@ The Incrementality package is composed of the following new modules:
 Add the two modules that can be found under the _Add > Incrementality_: <br>
 ![Incrementality module menu](https://user-images.githubusercontent.com/19309307/186421318-5f3d2d2b-d4dc-48a3-8a62-ac31d2cd21c3.png)
 
-Connect the module like so: _Behavior Planner -> Incremental Realizer V2_ <- Incremental Realizer Interaction <br>
+Connect the module like so: <br>
 ![Incrementality module connexion](https://user-images.githubusercontent.com/19309307/186421456-c847005a-e3b0-4cc4-a274-410d96c3c0b3.PNG)
 
 You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
