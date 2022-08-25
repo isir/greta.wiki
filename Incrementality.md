@@ -21,8 +21,11 @@ You can also use the configuration file under _File > Open > Greta - Incremental
 
 Once the two modules are set and linked as shown in the pictures above, you can send FML files like you would do normaly.
 
-# Realizer Architecture
+# Incremental Realizer V2 Module
 
+This module is a modified version of the Realizer module, used to implement the incrementality approach. It works with two parts:
+* __Realizer part :__ Transforms a Signal List sent by the Planner into a list of keyframe, forms chunks of keyframes based on their starting time and sends the list of keyframes chunk to the Sender Thread.
+* __Sender Thread :__  Receives a list of keyframes chunk and schedule them based on their starting time, waiting between chunks to ensudre good timing.
 The Incrementality realizer architecture is shown in the following picture:
 
 ![Incrementality architecture](https://user-images.githubusercontent.com/19309307/186659349-6aae8f6c-fbac-462c-bcdf-26b5ec9c911c.png)
