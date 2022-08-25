@@ -25,7 +25,7 @@ Once the two modules are set and linked as shown in the pictures above, you can 
 
 The Incrementality realizer architecture is shown in the following picture:
 
-![Incrementality architecture](https://user-images.githubusercontent.com/19309307/185122300-bc0e41c3-a49b-4749-a2a0-56ad76d6fb4c.png)
+![Incrementality architecture](https://user-images.githubusercontent.com/19309307/186659349-6aae8f6c-fbac-462c-bcdf-26b5ec9c911c.png)
 
 # Dev Log
 
@@ -38,6 +38,6 @@ In this section will be briefly presented what has been tried or tested in past 
 * Saved generated keyframes to test the impact of realizer sorting: tested how the sorting on keyframes in the realizer impacted the fluidity between keyframes. Deprecated because fluidity seams to come from the treatment of signals resulting in the creation of keyframes.
 * Retrieving current keyframe method: used to generate keyframe once for Previous + Current + Next bursts and once for Current alone in order to retrieve Current keyframes linked with Previous and Next. Changed to only Current keyframes and retrieving based on ID to make it easier to process and to account for possibly saved gesture signals. (cf illustration bellow)
 
-![Old Keyframe Retrieving method based on ID](https://user-images.githubusercontent.com/19309307/167428269-25015ef0-2a39-4db3-a2f8-7eba8ce61206.png)
-![Old Current Keyframe Retrieving Method](https://user-images.githubusercontent.com/19309307/167427740-78b64645-6e22-463c-ad16-cda231d1f437.png)
-![Old Feedback Architecture](https://user-images.githubusercontent.com/19309307/167425874-9e2a2a6c-5716-4a67-bb89-b03ec11d9c05.png)
+![Old Keyframe Retrieving method based on ID](https://user-images.githubusercontent.com/19309307/186659713-78d44f44-6c73-4e97-bf45-a63dacb35fb0.png)
+![Old Current Keyframe Retrieving Method](https://user-images.githubusercontent.com/19309307/186659836-04fa7394-70f8-4719-93b0-412933fb3eab.png)
+![Old Feedback Architecture](https://user-images.githubusercontent.com/19309307/186659987-5cca5959-cbbf-4f63-8e55-c51fa415131e.png)
