@@ -27,6 +27,16 @@ The Incrementality realizer architecture is shown in the following picture:
 
 ![Incrementality architecture](https://user-images.githubusercontent.com/19309307/186659349-6aae8f6c-fbac-462c-bcdf-26b5ec9c911c.png)
 
+# Incremental Realizer Interaction module
+
+This module is used to interact with the Incremental realizer V2 module in a live setting. It features 4 buttons doing the following actions:
+* __Interrupt :__ Stop the next chunks from being sent. Note that the voice and lips movement based on voice will continue to play since they are based on a single keyframe each sent in the first chunk
+* __Resume :__ Continue sending chunk after an Interrupt command. Note that it will resume to where the execution should be at and not where you pressed the Interrupt button at. It is due to syncing later down the line.
+* __Stop :__ Fully stop the execution and return at the rest position, voice will be stopped too. Also display informations based on the button press such as its absolute time, the length of the stopped FML and the time of the stop command relative to the length of the stopped FML.
+* __Clear Thread Queue:__ Empty the chunk list and close the queue in the thread.
+
+![realizer interaction](https://user-images.githubusercontent.com/19309307/186660621-eb8c10a9-4b73-4070-b0f4-f998f37206b6.PNG)
+
 # Dev Log
 
 In this section will be briefly presented what has been tried or tested in past version of the implementation and what future tests will be. The goal is to provide a better understanding and some information for further development. 
