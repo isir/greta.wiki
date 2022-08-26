@@ -40,6 +40,12 @@ This module is used to interact with the Incremental realizer V2 module in a liv
 
 ![realizer interaction](https://user-images.githubusercontent.com/19309307/186660621-eb8c10a9-4b73-4070-b0f4-f998f37206b6.PNG)
 
+# Chunk Details
+
+Chunks are groups of keyframes, based on keyframe offset. Chunks have a time period and contain all keyframe within that time period. For example, if you are working with chunks of two seconds, the first chunk might contain all keyframes from 0 seconds to 2 seconds, the second chunk might contain all keyframes from 2 seconds to 4 seconds, etc ... The following image shows the process in a real situation with chunks of 2 seconds:
+
+![Example of chunks of 2 seconds](https://user-images.githubusercontent.com/19309307/186904448-4e3f23a4-3208-4c3d-9bd9-dc5cf67003dd.png)
+
 # Dev Log
 
 In this section will be briefly presented what has been tried or tested in past version of the implementation and what future tests will be. The goal is to provide a better understanding and some information for further development. 
