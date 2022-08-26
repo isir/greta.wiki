@@ -14,7 +14,7 @@ Add the two modules that can be found under the _Add > Incrementality_: <br>
 ![Incrementality module menu](https://user-images.githubusercontent.com/19309307/186421318-5f3d2d2b-d4dc-48a3-8a62-ac31d2cd21c3.png)
 
 Connect the module like so: <br>
-![Incrementality module connexion](https://user-images.githubusercontent.com/19309307/186421456-c847005a-e3b0-4cc4-a274-410d96c3c0b3.PNG)
+![Incrementality module connexion](https://user-images.githubusercontent.com/19309307/186934419-78d45c8c-575f-4be9-adda-3871f6d477d5.PNG)
 
 You can also use the configuration file under _File > Open > Greta - Incrementality Testing.xml_ <br>
 ![Incrementality config file](https://raw.githubusercontent.com/sgraux/greta/incrementality/Wiki%20pictures/Config%20file.png)
