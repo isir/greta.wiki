@@ -21,6 +21,10 @@ You can also use the configuration file under _File > Open > Greta - Incremental
 
 Once the two modules are set and linked as shown in the pictures above, you can send FML files like you would do normaly.
 
+# Build
+
+To build the project, select all the projects in the project group, use right _click > clean_ then right _click > build_. Once all the projects are built, if you modify a project, you can clean and build only the one newly modified.
+
 # Incremental Realizer V2 Module
 
 This module is a modified version of the Realizer module, used to implement the incrementality approach. It works with two parts:
