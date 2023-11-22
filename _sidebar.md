@@ -72,6 +72,7 @@
 * [[ARIA VALUSPA]]
 * [[Greta on smartphone project]]
 * [[Incrementality]]
+* [[IAVA for Adaptive Behavior Generation]]
 
 # Others
 * [[Appreciation Generator]]
