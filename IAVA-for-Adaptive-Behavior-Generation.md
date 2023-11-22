@@ -14,7 +14,7 @@ IAVA system uses Cognitive Behavioral Therapy (CBT) as its proof-of-concept but 
 ## Demo video of the IAVA system:
 A dyadic interaction between a human user and an adaptive CBT agent simulated via our IAVA system. The system loop consisting of user multimodal signal perception, agent behavior generation, signal communication, and visualization is assured to the frame level of 25 fps.
 
-[![IAVA DEMO](https://github.com/jieywoo/IAVA/assets/44306168/a4cea035-26f4-4574-ad81-9b3145cfaa98)](http://www.youtube.com/watch?v=9aZeSUxhf60)
+[![IAVA DEMO](https://github.com/jieywoo/IAVA/assets/44306168/7c0e5a07-74cc-4206-aab4-6684214e477a)](http://www.youtube.com/watch?v=9aZeSUxhf60)
 Please click to see the full demo video.
 
 ## Usage
