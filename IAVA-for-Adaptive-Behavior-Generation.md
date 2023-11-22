@@ -19,3 +19,9 @@ Please click to see the full demo video.
 
 ## Usage
 The IAVA system is currently maintained on the system's GitHub. Please check the GitHub repository located at: https://github.com/jieywoo/IAVA
+
+## CBT-HAI Database
+A database of 60 CBT human-agent interactions has been collected using the IAVA system.\
+<img src="https://github.com/jieywoo/IAVA/assets/44306168/9dbe8ec2-fd02-4dcb-a11e-392061e58f3f" alt="drawing" width="200"/>
+
+If you are interested in the CBT HAI DB, please contact the authors of the IAVA system.
