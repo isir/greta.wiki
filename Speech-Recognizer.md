@@ -30,7 +30,7 @@ This component communicates with other modules using ActiveMQ messaging.
 The activeMQ broker service must be running befor the speech recognition component is instantiated.
 The activeMQ broker service can be launched through moduler by adding NetworkConnections->ActiveMQ->Broker. 
  
-Once the speech recognizer component is launched, the Chrome web browser will start automatically with the URL https://localhost:8686. 
+Once the speech recognizer component is launched, the Chrome web browser will start automatically with the URL https://localhost:8088. 
 It will then ask for the permission to use microphone and it must be granted.
 
 ![ASR](https://user-images.githubusercontent.com/318607/88529051-bba53d00-cfff-11ea-93ae-a726f5f664bc.png)
