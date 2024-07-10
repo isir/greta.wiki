@@ -20,7 +20,7 @@ The following command can be used to create the certificate. When asked for
   The resulting files must then be converted into a PKCS #12 file. This can be
   done by issuing the following command and entering an empty password.
 
-  openssl pkcs12 -export -in cert.crt -inkey cert.key -out $GRETA_HOME/bin/Common/Data/ASRResources/cert.p12
+  openssl pkcs12 -export -in cert.crt -inkey cert.key -out $GRETA_HOME/bin/Common/Data/ASRResources/cert.p12 -passout pass:
   
 Once the certificate is generated,  it is required to get Chrome to accept the certificate.
    
