@@ -1,20 +1,24 @@
 # [[Home]]
 
 # Getting started with Greta
-[[Quick start]]
 
+[[Quick start]]
+* [[How to use NetBeans with Greta]]
 * [[Build the java projects]]
 * [[Installing the speech synthesizer]]
 * [[Quick demo]]
+
+[[Advanced]]
 * [[Generating New Facial expressions]]
 * [[Generating New Gestures]]
 * [[Generating new Hand configurations]]
 * [[Torso Editor Interface]] 
 * [[Creating an Instance for Interaction]]
-
-[[Create a new virtual character]]
-
-[[How to use NetBeans with Greta]]
+* [[Create a new virtual character]]
+* [[Creating a Greta Module in Java]]
+* [[Integration examples]]
+  - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
+  - [[IAVA for Adaptive Behavior Generation]]
 
 # Overview
 [[Greta Architecture]]
@@ -30,8 +34,7 @@
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
   - [[Add Boundaries Automatically]]
-* [[ASR Flipper2.0 MeaningMiner Integration Demo]]
-* [[Signal]]
+* [[Signals]]
   - [[Gesture]]
     - [[Gesture Editor]]
     - [[Rest Pose]]
@@ -40,52 +43,37 @@
     - [[Gaze behavior in a group]]
   - [[Head, Shoulder and Torso]]
   - [[Noise]]
-
-* [[Back Channels]]
-
 * [[Feedbacks]]
-
-* [[Interruptions]]
-
 * [[AUs from external sources]]
   - [[Open Face 1 integration]]
   - [[Open Face 2 integration]]
-
-* [[Automatic gestures (MeaningMiner)]]
-
-* [[Motion Capture to BAP values]]
-
 * [[From text to FML]]
-
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
-
 * [[Multi Agent Model]]
-
-* [[Creating a Greta Module in Java]]
-
 * [[GretaUnity]]
+* [[Speech Recognizer]]
+* [[Automatic gestures (MeaningMiner)]]
+  - [[Meaning Miner]]
+  - [[NVBG (Non-verbal behavior generator)]]
 
-# Previous functionality (not supported anymore)
-
-# Preview (only available in dev branch)
+# Preview functionality (only available in dev branch)
 * [[DeepSpeech]]
 * [[Mistral]]
 
-# [[Projects]]
-* [[My Presenting Avatar]]
-* [[ARIA VALUSPA]]
-* [[Greta on smartphone project]]
-* [[Incrementality]]
-* [[IAVA for Adaptive Behavior Generation]]
-
-# Others
+# Previous functionality (not supported anymore)
+* [[Motion Capture to BAP values]]
+* [[Interruptions]]
+* [[Back Channels]]
 * [[Appreciation Generator]]
 * [[SSI Greta Integration]]
 * [[TopicPlanner]]
 * [[Shore]]
 * [[Disco]]
-* [[Speech Recognizer]]
-* [[NVBG to GRETA]]
 * [[HOW TO CREATE BEHAVIOR SET]]
+* [[Projects]]
+  - [[My Presenting Avatar]]
+  - [[ARIA VALUSPA]]
+  - [[Greta on smartphone project]]
+  - [[Incrementality]]
