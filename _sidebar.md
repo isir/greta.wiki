@@ -34,7 +34,7 @@
   - [[BML]]
   - [[Keyframe Animation Pipeline]]
   - [[Add Boundaries Automatically]]
-* [[Signals]]
+* [[Signal]]
   - [[Gesture]]
     - [[Gesture Editor]]
     - [[Rest Pose]]
