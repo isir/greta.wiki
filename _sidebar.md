@@ -67,6 +67,12 @@
 
 * [[GretaUnity]]
 
+# Previous functionality (not supported anymore)
+* [[DeepSpeech]]
+* [[Mistral]]
+
+# Preview (only available in dev branch)
+
 # [[Projects]]
 * [[My Presenting Avatar]]
 * [[ARIA VALUSPA]]
