@@ -68,10 +68,10 @@
 * [[GretaUnity]]
 
 # Previous functionality (not supported anymore)
-* [[DeepSpeech]]
-* [[Mistral]]
 
 # Preview (only available in dev branch)
+* [[DeepSpeech]]
+* [[Mistral]]
 
 # [[Projects]]
 * [[My Presenting Avatar]]
