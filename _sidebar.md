@@ -63,7 +63,7 @@
   - [[Mistral]]
 * [[DeepASR module]]
   - [[DeepGram]]
-* [[LLM - DeepASR integration]]
+* [[LLM Deep ASR integration]]
 # Previous functionality (not supported anymore)
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
