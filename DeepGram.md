@@ -15,3 +15,7 @@ The DeepGram module can be used to detect oral speech from the user
 # Connection with other module
 
 The DeepGram module can be connected to a LLM module and a Feedback module to create a demo configuration see page [LLM - Deep ASR integration](https://github.com/isir/greta/wiki/LLM---Deep-ASR-integration)
+
+### Tips
+
+A demo of the integration of this module is available at [LLM DeepASR integration](https://github.com/isir/greta/wiki/LLM-Deep-ASR-integration)
