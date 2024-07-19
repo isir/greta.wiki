@@ -1,5 +1,3 @@
-# Mistral
-
 The Mistral module can be used to dialog with Mistral through Greta
 
 # Installation
