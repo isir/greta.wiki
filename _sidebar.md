@@ -59,10 +59,11 @@
   - [[NVBG (Non-verbal behavior generator)]]
 
 # Preview functionality (only available in dev branch)
-* [[DeepASR]]
+* [[DeepASR module]]
   - [[DeepGram]]
 * [[LLM module]]
   - [[Mistral]]
+* [[LLM oral interaction demo]]
 # Previous functionality (not supported anymore)
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
