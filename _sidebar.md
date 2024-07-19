@@ -60,8 +60,8 @@
 
 # Preview functionality (only available in dev branch)
 * [[DeepSpeech]]
-* [[Mistral]]
-
+* [[LLM]]
+  - [[Mistral]]
 # Previous functionality (not supported anymore)
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
