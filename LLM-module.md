@@ -1,5 +1,3 @@
-# LLM Module
-
 Greta can be used in conjunction with an LLM to create a full system able to sustain a dialogue
 
 # Integrated LLMs
