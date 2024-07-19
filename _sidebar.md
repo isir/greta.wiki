@@ -59,7 +59,8 @@
   - [[NVBG (Non-verbal behavior generator)]]
 
 # Preview functionality (only available in dev branch)
-* [[DeepSpeech]]
+* [[DeepASR]]
+  - [[DeepGram]]
 * [[LLM module]]
   - [[Mistral]]
 # Previous functionality (not supported anymore)
