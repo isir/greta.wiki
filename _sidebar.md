@@ -63,7 +63,7 @@
   - [[DeepGram]]
 * [[LLM module]]
   - [[Mistral]]
-* [[LLM oral interaction demo]]
+* [[LLM - Deep ASR integration]]
 # Previous functionality (not supported anymore)
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
