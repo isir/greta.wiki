@@ -4,7 +4,7 @@ Greta can be used in conjunction with an LLM to create a full system able to sus
 
 # Integrated LLMs
 
-Currently, only Mistral is implemented
+Currently, only [Mistral](https://github.com/isir/greta/wiki/Mistral) is implemented
 
 # Integrate a new LLM model in Greta
 
