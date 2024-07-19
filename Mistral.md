@@ -33,5 +33,5 @@ _Warning :  This is not free except for the two weeks where 5€ test are offere
 ### Tips
 You can use a different model by modifying the model name in Mistral.py
 
-An example of demo integration of this module is available at [LLM DeepASR integration](https://github.com/isir/greta/wiki/LLM-Deep-ASR-integration)
+An example of demo integration of this module is available at [LLM DeepASR integration](https://github.com/isir/greta/wiki/LLM-DeepASR-integration)
 
