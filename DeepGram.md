@@ -18,4 +18,4 @@ The DeepGram module can be connected to a LLM module and a Feedback module to cr
 
 ### Tips
 
-A demo of the integration of this module is available at [LLM DeepASR integration](https://github.com/isir/greta/wiki/LLM-Deep-ASR-integration)
+A demo of the integration of this module is available at [LLM DeepASR integration](https://github.com/isir/greta/wiki/LLM-DeepASR-integration)
