@@ -4,3 +4,5 @@ Currently, we support the following functionality.
 
 * MeaningMiner
 * NVBG (Nonverbal behavior generator)
+
+If you want to try both of it, I recommend you to check [this page](https://github.com/isir/greta/wiki/NVBG-%28Nonverbal-behavior-generator%29).
