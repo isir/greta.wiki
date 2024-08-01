@@ -54,9 +54,6 @@
 * [[Multi Agent Model]]
 * [[GretaUnity]]
 * [[Speech Recognizer]]
-* [[Automatic gestures]]
-  - [[MeaningMiner]]
-  - [[NVBG (Nonverbal behavior generator)]]
 
 # Preview functionality (only available in dev branch)
 * [[LLM module]]
@@ -64,6 +61,10 @@
 * [[DeepASR module]]
   - [[DeepGram]]
 * [[LLM DeepASR integration]]
+* [[Automatic gestures]]
+  - [[MeaningMiner]]
+  - [[NVBG (Nonverbal behavior generator)]]
+
 # Previous functionality (not supported anymore)
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
