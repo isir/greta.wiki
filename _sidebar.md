@@ -56,7 +56,7 @@
 * [[Speech Recognizer]]
 * [[Automatic gestures]]
   - [[MeaningMiner]]
-  - [[NVBG (Non-verbal behavior generator)]]
+  - [[NVBG (Nonverbal behavior generator)]]
 
 # Preview functionality (only available in dev branch)
 * [[LLM module]]
