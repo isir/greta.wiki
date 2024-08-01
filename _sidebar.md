@@ -55,7 +55,7 @@
 * [[GretaUnity]]
 * [[Speech Recognizer]]
 * [[Automatic gestures]]
-  - [[Automatic gesture generation with MeaningMiner]]
+  - [[MeaningMiner]]
   - [[NVBG (Non-verbal behavior generator)]]
 
 # Preview functionality (only available in dev branch)
