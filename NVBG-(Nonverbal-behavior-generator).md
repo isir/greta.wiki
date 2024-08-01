@@ -17,9 +17,13 @@ The Speech is extracted from the SpeechSignal and then is modified to be underst
 
 ## How to use
 
-`Currently, we only support English and French.`
+`Currently, we only support English and French. To see entire NVBG application component, you might need a higher and bigger resolution display.`
+
+![](https://github.com/isir/greta/blob/dev/pictures/NVBG_screenshot_1.png)
+![](https://github.com/isir/greta/blob/dev/pictures/NVBG_screenshot_2.png)
 
 1. Prepare NVBG-compatible FML file.
+> * You can use bin\Examples\DemoFR\NVBG_MM_test.xml
 > * Each FML file only accept single sentence at a time.
 > * Required to insert time marker tags (e.g. <tm id="tm1"/>) starting from tm1 (not tm0) before, after, and between each words.
 > * Required to insert a boundary tag covering entire time markers (e.g. if you have 10 words and 11 time markers, it should be <boundary type="LL" id="b1" start="s1:tm1" end="s1:tm11">)
