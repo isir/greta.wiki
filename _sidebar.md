@@ -58,7 +58,7 @@
 # Preview functionality (only available in dev branch)
 * [[LLM module]]
   - [[Mistral]]
-  -[[Mistral incremental]]
+  - [[Mistral incremental]]
 * [[DeepASR module]]
   - [[DeepGram]]
 * [[LLM DeepASR integration]]
