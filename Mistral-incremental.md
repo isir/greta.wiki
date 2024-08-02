@@ -1,4 +1,4 @@
-The Mistral module can be used to dialog with Mistral through Greta
+The Incremental Mistral module can be used to dialog with Mistral through Greta. It streams the output from Mistral and send it sentence by sentence to Greta for faster generation.
 
 # Installation
 
