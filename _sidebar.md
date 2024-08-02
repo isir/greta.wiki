@@ -62,6 +62,7 @@
 * [[DeepASR module]]
   - [[DeepGram]]
 * [[LLM DeepASR integration]]
+* [[LLM DeepASR incremental integration]]
 * [[Automatic gestures]]
   - [[MeaningMiner]]
   - [[NVBG (Nonverbal behavior generator)]]
