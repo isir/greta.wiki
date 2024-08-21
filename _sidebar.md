@@ -8,7 +8,7 @@
 * [[Installing the speech synthesizer]]
 * [[Quick demo]]
 
-[[Advanced]]
+Advanced
 * [[Generating New Facial expressions]]
 * [[Generating New Gestures]]
 * [[Generating new Hand configurations]]
@@ -16,7 +16,7 @@
 * [[Creating an Instance for Interaction]]
 * [[Create a new virtual character]]
 * [[Creating a Greta Module in Java]]
-* [[Integration examples]]
+* Integration examples
   - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
   - [[IAVA for Adaptive Behavior Generation]]
 
@@ -44,7 +44,7 @@
   - [[Head, Shoulder and Torso]]
   - [[Noise]]
 * [[Feedbacks]]
-* [[AUs from external sources]]
+* AUs from external sources
   - [[Open Face 1 integration]]
   - [[Open Face 2 integration]]
 * [[From text to FML]]
@@ -61,11 +61,13 @@
   - [[Mistral incremental]]
 * [[DeepASR module]]
   - [[DeepGram]]
-* [[LLM DeepASR integration]]
-* [[LLM DeepASR incremental integration]]
+* [[Incrementality]]
 * [[Automatic gestures]]
   - [[MeaningMiner]]
   - [[NVBG (Nonverbal behavior generator)]]
+* Integration examples
+  - [[LLM DeepASR integration]]
+  - [[LLM DeepASR incremental integration]]
 
 # Previous functionality (not supported anymore)
 * [[Motion Capture to BAP values]]
@@ -81,4 +83,3 @@
   - [[My Presenting Avatar]]
   - [[ARIA VALUSPA]]
   - [[Greta on smartphone project]]
-  - [[Incrementality]]
