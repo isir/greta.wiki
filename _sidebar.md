@@ -39,8 +39,6 @@ Advanced
     - [[Gesture Editor]]
     - [[Rest Pose]]
   - [[FaceLibraryViewer]]
-  - [[Gaze]]
-    - [[Gaze behavior in a group]]
   - [[Head, Shoulder and Torso]]
   - [[Noise]]
 * [[Feedbacks]]
@@ -70,6 +68,8 @@ Advanced
   - [[LLM DeepASR incremental integration]]
 
 # Previous functionality (not supported anymore)
+* [[Gaze]]
+  - [[Gaze behavior in a group]]
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
 * [[Back Channels]]
