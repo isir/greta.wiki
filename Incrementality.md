@@ -36,6 +36,8 @@ The Incrementality realizer architecture is shown in the following picture:
 
 # Incremental Realizer Interaction module
 
+CAUTION: this function is temporary unavailable (bug fix is required).
+
 This module is used to interact with the Incremental realizer V2 module in a live setting. It features 4 buttons doing the following actions:
 * __Interrupt :__ Stop the next chunks from being sent. Note that the voice and lips movement based on voice will continue to play since they are based on a single keyframe each sent in the first chunk
 * __Resume :__ Continue sending chunk after an Interrupt command. Note that it will resume to where the execution should be at and not where you pressed the Interrupt button at. It is due to syncing later down the line.
