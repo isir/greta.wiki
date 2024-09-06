@@ -1,6 +1,6 @@
-A Full demo configuration is available at Greta - Demo - Mistral incremental - MM - ASR - Cereproc.yaml
+A Full demo configuration is available at Greta - Mistral incremental - NVBG - MM - DeepGram(ASR) - Cereproc.yaml
 
-![demoCongif](https://github.com/user-attachments/assets/859a322f-f49f-44c6-83e1-019c2b278d30)
+![image](https://github.com/user-attachments/assets/b6427472-77f9-4f15-a342-21c2de07a9e6)
 
 This demo allows us to communicate with Mistral incrementally (sentence by sentence) through Greta; the ASR module automatically listens and sends the request to the Mistral module (see below).
 This demo can be used with automatic gestures by enabling NVBG or Mistral.
