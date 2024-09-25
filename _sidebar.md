@@ -66,6 +66,7 @@ Advanced
   - [[MeaningMiner]]
   - [[NVBG (Nonverbal behavior generator)]]
 * [[Microphone]]
+* [[Turn-Management-(Backchannel)]]
 * Integration examples
   - [[LLM DeepASR integration]]
   - [[LLM DeepASR incremental integration]]
