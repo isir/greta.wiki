@@ -2,7 +2,8 @@ The Mistral module can be used to dialog with Mistral through Greta
 
 # Installation
 
-- make sure you have conda installed
+- make sure you have conda and python installed (usually you can install together with anaconda [[https://www.anaconda.com/]])
+
 ## To run the model locally
 _ Warning : This requires an 6GB GPU_
 
