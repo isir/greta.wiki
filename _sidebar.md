@@ -72,7 +72,7 @@ Advanced
 # Preview functionality (only available in dev branch)
 Nothing to show here
 
-# Previous functionality (not supported anymore)
+# Previous functionality (possibly it still works, but not supported anymore)
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
 * [[Back Channels]]
