@@ -53,14 +53,14 @@ Advanced
    - [[Dynamicline]]
 * [[Multi Agent Model]]
 * [[GretaUnity]]
-* [[Speech Recognizer]]
 
-# Preview functionality (only available in dev branch)
-* [[LLM module]]
+* Large language model (LLM)
   - [[Mistral]]
   - [[Mistral incremental]]
-* [[DeepASR module]]
-  - [[DeepGram]]
+* Automatic speech recognition (ASR)
+  - [[Speech Recognizer]]
+  - [[DeepASR module]]
+    - [[DeepGram]]
 * [[Incrementality]]
 * [[Automatic gestures]]
   - [[MeaningMiner]]
@@ -68,6 +68,9 @@ Advanced
 * Integration examples
   - [[LLM DeepASR integration]]
   - [[LLM DeepASR incremental integration]]
+
+# Preview functionality (only available in dev branch)
+Nothing to show here
 
 # Previous functionality (not supported anymore)
 * [[Motion Capture to BAP values]]
