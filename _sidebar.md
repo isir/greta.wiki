@@ -65,6 +65,7 @@ Advanced
 * [[Automatic gestures]]
   - [[MeaningMiner]]
   - [[NVBG (Nonverbal behavior generator)]]
+* [[Microphone]]
 * Integration examples
   - [[LLM DeepASR integration]]
   - [[LLM DeepASR incremental integration]]
