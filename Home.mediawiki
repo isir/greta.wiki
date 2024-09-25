@@ -32,4 +32,4 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 
 Note that the '''''code''''' in the github is divided in '''''2 main branches''''':
 * '''''master''''': is the main version, under GPL licence since September 2024, that contains all the latest modifications (Download this);
-* '''''master-lgpl''''': is the LGPL version, the previous master branch until September 2024
+* '''''master-lgpl''''': is the LGPL version, the previous master branch before September 2024. Some of the latest functionalities might not be included.
