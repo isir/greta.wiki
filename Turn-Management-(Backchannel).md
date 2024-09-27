@@ -19,7 +19,7 @@ Integrated turn management module for smooth and natural manager of turn taking,
 - You can modify the microphone port number by replacing with your favorite number at the Microphone module in Modular.jar and press update button
 - When you modify port number of Microphone streaming server in Modular.jar, you also need to update it in this module as well
 
-# Comment
+# Note
 - For more details, please check the following sources
   - Microphone java project at [auxiliary/Microphone](https://github.com/isir/greta/tree/master/auxiliary/Microphone)
   - Python source code at [bin/Common/Data/microphone](https://github.com/isir/greta/tree/master/bin/Common/Data/microphone)
