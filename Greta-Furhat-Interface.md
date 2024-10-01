@@ -37,7 +37,8 @@ Note: Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https:
    2.a. If you are using SDK, simply click on run (make sure Step1.5. is OK, all boxes selected)
    2.b. For Furhat robot: 
       - Make sure robot is connected on the same network as Greta plateform
-      - do "Edit Run Configurations" in IntelliJ and copy the created Run configuration
+      - do "Edit Run Configurations" in IntelliJ and copy the created Run configuration (in order to 
+        have two different configurations, one for SDK and the other for robot)
       - Add the JVM argument -Dfurhatos.skills.brokeraddress=<IP-ADDRESS-OF-ROBOT> with the IP of your 
         robot
       - run the Main.kt
@@ -45,8 +46,15 @@ Note: Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https:
       or Add a new configuration if none exists as following:
       - click on "current file" next to run -> Edit configuration
       - Add new configuration -> Kotlin
-      - refer to image below to fill the parts (replace IP address with your robot IP address)
-      And run the Main.kt to run the skill on robot (make Step1.5. is OK, all boxes selected)
+      - refer to image below (in screenshot section) to fill the parts (replace IP address with your 
+        robot IP address)
+       And run the Main.kt to run the skill on robot (make Step1.5. is OK, all boxes selected)
+
+# Note: For more details, please find the source code of:
+- the GretaMimic skills at [GretaFurhatInterface/GretaMimic](https://github.com/isir/greta/tree/master/bin/Common/Data/GretaFurhatInterface/GretaMimic/src/main/kotlin/furhatos/app/gretamimic)
+- Greta Furhat Interface at [auxiliary/GretaFurhatInterface](https://github.com/isir/greta/tree/master/auxiliary/GretaFurhatInterface)
+
+# ScreenShot
 
 Configuration with Greta Furhat Interface
 ![configurationInterface](https://github.com/user-attachments/assets/0fbbddde-e366-4ae1-8c0f-feacdc0a3803)
