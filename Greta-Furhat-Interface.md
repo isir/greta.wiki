@@ -39,9 +39,13 @@ Note: Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https:
       - do "Edit Run Configurations" in IntelliJ and copy the created Run configuration
       - Add the JVM argument -Dfurhatos.skills.brokeraddress=<IP-ADDRESS-OF-ROBOT> with the IP of your 
         robot
+      - run the Main.kt
 
       or Add a new configuration if none exists as following:
       - click on "current file" next to run -> Edit configuration
       - Add new configuration -> Kotlin
-      -  
-      
+      - refer to image below to fill the parts (replace IP address with your robot IP address)
+      And run the Main.kt to run the skill on robot (make Step1.5. is OK, all boxes selected)
+
+Edit configuration screen shot 
+![editConfiguration](https://github.com/user-attachments/assets/cf560db3-d201-4ff3-ab01-064d88410483)
