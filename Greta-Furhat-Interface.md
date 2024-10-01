@@ -28,10 +28,20 @@ Note:
 In Greta Furhat Interface, the head movement rotation angles and speech text are directly sent on their respective topic without any need to do something. Their code are integrated in MPEG4Agent.java  at [auxiliary/OgrePlayer](https://github.com/isir/greta/tree/master/auxiliary/OgrePlayer/src/greta/auxiliary/player/ogre/agent) and CereProcTTS.java at [auxiliary/TTS/CereProc](https://github.com/isir/greta/tree/master/auxiliary/TTS/CereProc/src/greta/auxiliary/tts/cereproc)
 
 - Step 2: Launch Furhat Skills in Intelli J
-1. Open up IntelliJ IDEA and import the skill by going to File->New->Project from Existing Sources. Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https://github.com/isir/greta/tree/master/bin/Common/Data/GretaFurhatInterface/)
+1. Open up IntelliJ IDEA on the same computer as Greta plateform (necessary for activeMQ servers to work, they are local) and import the skill by going to File->New->Project from Existing Sources -> Import project from external source (also select "Gradle" for project build) -> Create. 
+
+Note: Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https://github.com/isir/greta/tree/master/bin/Common/Data/GretaFurhatInterface/)
+
 2. run Main.kt
-   2.a. If you are using SDK, simply click on run 
+   2.a. If you are using SDK, simply click on run (make sure Step1.5. is OK, all boxes selected)
    2.b. For Furhat robot: 
+      - Make sure robot is connected on the same network as Greta plateform
       - do "Edit Run Configurations" in IntelliJ and copy the created Run configuration
       - Add the JVM argument -Dfurhatos.skills.brokeraddress=<IP-ADDRESS-OF-ROBOT> with the IP of your 
         robot
+
+      or Add a new configuration if none exists as following:
+      - click on "current file" next to run -> Edit configuration
+      - Add new configuration -> Kotlin
+      -  
+      
