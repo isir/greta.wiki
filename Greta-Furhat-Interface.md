@@ -50,7 +50,8 @@ Note: Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https:
         robot IP address)
        And run the Main.kt to run the skill on robot (make Step1.5. is OK, all boxes selected)
 
-# Note: For more details, please find the source code of:
+# Note: 
+For more details, please find the source code of:
 - the GretaMimic skills at [GretaFurhatInterface/GretaMimic](https://github.com/isir/greta/tree/master/bin/Common/Data/GretaFurhatInterface/GretaMimic/src/main/kotlin/furhatos/app/gretamimic)
 - Greta Furhat Interface at [auxiliary/GretaFurhatInterface](https://github.com/isir/greta/tree/master/auxiliary/GretaFurhatInterface)
 
