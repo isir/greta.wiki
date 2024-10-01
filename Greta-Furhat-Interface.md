@@ -12,7 +12,7 @@ Assuming you can run Greta plateform correctly, make sure the following requirem
 
 # Usage
 
-- 1st step: Launch Greta Furhat Interface module from modular in Netbeans:
+- Step 1: Launch Greta Furhat Interface module from modular in Netbeans:
 1. Run main project Modular.jar 
 2. In Greta configurations folder, choose a config that has module "Face KeyFrames Performer", or simply "Face". Ex: Greta-Demo configuration - CereProc.xml
 3. In Modular.jar, add Greta Furhat Interface from [Add -> Network Connections -> Greta Furhat Interface -> GretaFurhatAUSenderGui]
@@ -25,3 +25,7 @@ Do not change the default values of the server!!! If you do so, make sure to upd
 
 Note: 
 In Greta Furhat Interface, the head movement rotation angles and speech text are directly sent on their respective topic without any need to do something. Their code are integrated in MPEG4Agent.java  at [auxiliary/OgrePlayer](https://github.com/isir/greta/tree/master/auxiliary/OgrePlayer/src/greta/auxiliary/player/ogre/agent) and CereProcTTS.java at [auxiliary/TTS/CereProc](https://github.com/isir/greta/tree/master/auxiliary/TTS/CereProc/src/greta/auxiliary/tts/cereproc)
+
+- Step 2: Launch Furhat Skills in Intelli J
+1. Open up IntelliJ IDEA and import the skill by going to File->New->Project from Existing Sources. Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https://github.com/isir/greta/tree/master/bin/Common/Data/GretaFurhatInterface/)
+2. 
