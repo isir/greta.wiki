@@ -24,8 +24,9 @@ Assuming you can run Greta plateform correctly, make sure the following requirem
 5. Once the module added, click on it to see the User Interface. Then select "Activate" and "Send" to send the AUs on the ActiveMQ topic.
 Do not change the default values of the server!!! If you do so, make sure to update in Furhat Skills kotlin code  
 
-Note: 
-In Greta Furhat Interface, the head movement rotation angles and speech text are directly sent on their respective topic without any need to do something. Their code are integrated in MPEG4Agent.java  at [auxiliary/OgrePlayer](https://github.com/isir/greta/tree/master/auxiliary/OgrePlayer/src/greta/auxiliary/player/ogre/agent) and CereProcTTS.java at [auxiliary/TTS/CereProc](https://github.com/isir/greta/tree/master/auxiliary/TTS/CereProc/src/greta/auxiliary/tts/cereproc)
+- Find below an exemple configuration where "Greta Furhat Interface" is used
+
+- Note: In Greta Furhat Interface, the head movement rotation angles and speech text are directly sent on their respective topic without any need to do something. Their code are integrated in MPEG4Agent.java  at [auxiliary/OgrePlayer](https://github.com/isir/greta/tree/master/auxiliary/OgrePlayer/src/greta/auxiliary/player/ogre/agent) and CereProcTTS.java at [auxiliary/TTS/CereProc](https://github.com/isir/greta/tree/master/auxiliary/TTS/CereProc/src/greta/auxiliary/tts/cereproc)
 
 - Step 2: Launch Furhat Skills in Intelli J
 1. Open up IntelliJ IDEA on the same computer as Greta plateform (necessary for activeMQ servers to work, they are local) and import the skill by going to File->New->Project from Existing Sources -> Import project from external source (also select "Gradle" for project build) -> Create. 
@@ -46,6 +47,9 @@ Note: Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https:
       - Add new configuration -> Kotlin
       - refer to image below to fill the parts (replace IP address with your robot IP address)
       And run the Main.kt to run the skill on robot (make Step1.5. is OK, all boxes selected)
+
+Configuration with Greta Furhat Interface
+![configurationInterface](https://github.com/user-attachments/assets/0fbbddde-e366-4ae1-8c0f-feacdc0a3803)
 
 Edit configuration screen shot 
 ![editConfiguration](https://github.com/user-attachments/assets/cf560db3-d201-4ff3-ab01-064d88410483)
