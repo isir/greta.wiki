@@ -51,6 +51,7 @@ Advanced
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
+* [[Greta Furhat Interface]]
 * [[Multi Agent Model]]
 * [[GretaUnity]]
 
