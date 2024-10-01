@@ -6,6 +6,7 @@ This page explains how to:
 # Installation
 
 Assuming you can run Greta plateform correctly, make sure the following requirement are satisfied:
+- Have the [SDK](https://furhat.io/) running if you are going to use virtual Furhat 
 - have [Java 8 JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) or [OpenJDK 8](https://adoptopenjdk.net/) installed on your system.
 - have a configured microphone.
 - have [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) installed and running. Community edition is enough
@@ -28,4 +29,9 @@ In Greta Furhat Interface, the head movement rotation angles and speech text are
 
 - Step 2: Launch Furhat Skills in Intelli J
 1. Open up IntelliJ IDEA and import the skill by going to File->New->Project from Existing Sources. Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https://github.com/isir/greta/tree/master/bin/Common/Data/GretaFurhatInterface/)
-2. 
+2. run Main.kt
+   2.a. If you are using SDK, simply click on run 
+   2.b. For Furhat robot: 
+      - do "Edit Run Configurations" in IntelliJ and copy the created Run configuration
+      - Add the JVM argument -Dfurhatos.skills.brokeraddress=<IP-ADDRESS-OF-ROBOT> with the IP of your 
+        robot
