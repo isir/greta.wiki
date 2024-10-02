@@ -38,7 +38,7 @@ Note that the '''''code''''' in the github is divided in '''''2 main branches'''
 
 {|
 |-
-! Port !! Connection !! Comment
+! Port !! Connection (left: server, right: client) !! Comment
 |-
 | 1234 || LM-studio - Mistral.py || when you run LLM locally
 |-
