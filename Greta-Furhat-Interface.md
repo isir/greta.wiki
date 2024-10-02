@@ -13,6 +13,9 @@ Assuming you can run Greta plateform correctly, make sure the following requirem
 
 # Usage
 
+# I. First use of the module: 
+Note that you can start with Step1 or Step2. But since activemq servers are in Greta, it may be better to start with Step1. If you commence a step, please follow the order 
+
 - Step 1: Launch Greta Furhat Interface module from modular in Netbeans:
 1. Run main project Modular.jar 
 2. In Greta configurations folder, choose a config that has module "Face KeyFrames Performer", or simply "Face". Ex: Greta-Demo configuration - CereProc.xml
@@ -24,6 +27,7 @@ Assuming you can run Greta plateform correctly, make sure the following requirem
 5. Once the module added, click on it to see the User Interface. Then select "Activate" and "Send" to send the AUs on the ActiveMQ topic.
 Do not change the default values of the server!!! If you do so, make sure to update in Furhat Skills kotlin code  
 
+* Save the configuration for future use of the module
 * Find below an exemple configuration where "Greta Furhat Interface" is used
 
 * Note: In Greta Furhat Interface, the head movement rotation angles and speech text are directly sent on their respective topic without any need to do something. Their code are integrated in MPEG4Agent.java  at [auxiliary/OgrePlayer](https://github.com/isir/greta/tree/master/auxiliary/OgrePlayer/src/greta/auxiliary/player/ogre/agent) and CereProcTTS.java at [auxiliary/TTS/CereProc](https://github.com/isir/greta/tree/master/auxiliary/TTS/CereProc/src/greta/auxiliary/tts/cereproc)
@@ -49,6 +53,12 @@ Note: Find the skill GretaMimic at [bin/Common/Data/GretaFurhatInterface](https:
       * refer to image below (in screenshot section) to fill the parts (replace IP address with your 
         robot IP address)
        And run the Main.kt to run the skill on robot (make Step1.5. is OK, all boxes selected)
+
+# II. Next uses: 
+
+1. Launch saved configuration with module GretaFurhatInterfaceGui
+2. select both Activate and Send
+3. run GretaMimic skills in IntelliJ
 
 # Note: 
 For more details, please find the source code of:
