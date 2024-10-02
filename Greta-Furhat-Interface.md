@@ -3,7 +3,7 @@
 * how to run kotlin-coded Furhat Skills from IntelliJ
 * how to run the skills on the physical Furhat robot
 
-# Installation
+# Requirement
 
 Assuming you can run Greta plateform correctly, make sure the following requirement are satisfied:
 * Have the [SDK](https://furhat.io/) running if you are going to use virtual Furhat 
@@ -61,7 +61,7 @@ Do not change the default values of the server!!! If you do so, make sure to upd
       * run the Main.kt
 
 
-# Run: when you lauch again
+# Launch: when you lauch again
 
 1. Launch saved configuration with module GretaFurhatInterfaceGui
 2. Select both Activate and Send
