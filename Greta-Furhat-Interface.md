@@ -11,7 +11,7 @@ Assuming you can run Greta plateform correctly, make sure the following requirem
 * have a configured microphone.
 * have [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) installed and running. Community edition is enough
 
-# Setup: when you lanuch first time
+# Setup: when you launch first time
 
 Note that you can start with Step1 or Step2. But since activemq servers are in Greta, it may be better to start with Step1. If you commence a step, please follow the order 
 
@@ -45,7 +45,7 @@ Do not change the default values of the server!!! If you do so, make sure to upd
       * Add new configuration -> Kotlin
       * refer to image below (in screenshot section) to fill the parts (replace IP address with your 
         robot IP address)
-       And run the Main.kt to run the skill on robot (make Step1.5. is OK, all boxes selected)
+       And run the Main.kt to run the skill on robot (make sure Step1.5. is OK, all boxes selected)
 
 
 3. run Main.kt
