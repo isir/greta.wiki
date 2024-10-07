@@ -1,4 +1,8 @@
-[Content](#heading-1)
+# CAUTION: THIS PAGE IS OLD ENOUGH
+# Please check [Idle behavior](https://github.com/isir/greta/wiki/Idle-behavior) for the updated version**
+
+## Content
+
 - [Blinking](#heading-1)
 - [Standing Balance](#heading-1)
 
