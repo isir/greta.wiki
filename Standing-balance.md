@@ -1,0 +1,13 @@
+Quiet standing appears to be static but there is actually a process of rocking from the ankle in the sagittal plane. The sway of quiet standing is often likened to the motion of an inverted pendulum [3].
+
+To simulate this movement you can add the BodyHeadNoise module. You will find it in the input menu. (see figire below)
+
+<p align="center">
+	<img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/51129212-26ca5c80-182a-11e9-9778-b04b6d76d4ce.png">
+</p>
+
+Once added the module, it need to be connected to the MPEG4 module. Through a interface (you can see it once connect the module and select it) can be possible control the movement of the agent. You can decide to move head, torso or lower body. To enable one of these part or all of them will be necessary to check the correspondent box. Next to the each check box there is a box where can be possible set the movement intensity of the body part enabled with a positive double value ( starting from 0).
+
+<p align="center">
+	<img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/51129480-dbfd1480-182a-11e9-948d-eada69be15fc.png">
+</p>
