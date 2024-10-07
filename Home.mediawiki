@@ -22,11 +22,9 @@ You can find the [http://www.tsi.enst.fr/~pelachau/Greta/files/form.php installe
 
 == Content of the wiki pages ==
 
-The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see in the sidebar at right the wiki is divided in 4 areas:
+The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see in the sidebar at right the wiki is divided in 2 areas:
 * '''''Getting started with Greta''''': here you will find tutorials about how install the platform and getting start with it. It will give you a guide in the installation's steps and also examples to how use the platform, generate gestures, facial expressions, hand shapes and instances for interacion;
-* '''''Overview''''': in this section you will have more details about the main modules of the platform, what are thier functionalities and how to use them;
-* '''''Projects''''': to have an idea of which project Greta is involved in;
-* '''''Others''''': you will find information about others modules
+* '''''Functionalities''''': in this section you will have more details about the modules of the platform, what are thier functionalities and how to use them;
 
 Note that the '''''code''''' in the github is divided in '''''2 main branches''''':
 * '''''master''''': is the main version, under GPL licence since September 2024, that contains all the latest modifications (Download this);
