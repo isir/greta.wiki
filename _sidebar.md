@@ -19,7 +19,7 @@ Advanced
 * [[Create a new virtual character]]
 * [[Creating a Greta Module in Java]]
 
-# Modules
+# Functionalities
 
 ## Core functionality
 
