@@ -88,7 +88,7 @@ Advanced
   - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
   - [[IAVA for Adaptive Behavior Generation]]
 
-# Preview functionality (only available in dev branch)
+# Preview functionality
 Nothing to show here
 
 # Previous functionality (possibly it still works, but not supported anymore)
