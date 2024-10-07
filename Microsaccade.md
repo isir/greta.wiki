@@ -9,3 +9,5 @@ Currently, we set 0 to 3 digrees for each 100 to 300 milliseconds as default. Bu
 1. add the module from Add -> Input -> Microsaccade.
 2. connect it to BehaviorRealizer module.
 3. enable it by clicking the checkbox
+
+![image](https://github.com/user-attachments/assets/f56a04bf-2c04-41be-a389-316b49755d8e)
