@@ -42,7 +42,6 @@ Advanced
   - [[Gaze]]
     - [[Gaze behavior in a group]]
   - [[Head, Shoulder and Torso]]
-  - [[Noise]]
 * [[Feedbacks]]
 * AUs from external sources
   - [[Open Face 1 integration]]
@@ -94,3 +93,5 @@ Nothing to show here
   - [[My Presenting Avatar]]
   - [[ARIA VALUSPA]]
   - [[Greta on smartphone project]]
+* Signals
+- [[Noise]]
