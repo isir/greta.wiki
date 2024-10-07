@@ -72,6 +72,11 @@ Advanced
   - [[LLM DeepASR integration]]
   - [[LLM DeepASR incremental integration]]
 
+* [[Idle-behavior]]
+  - [[Blinking]]
+  - [[Microsaccade]]
+  - [[Standing-balance]]
+
 # Preview functionality (only available in dev branch)
 Nothing to show here
 
