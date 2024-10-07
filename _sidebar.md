@@ -2,6 +2,8 @@
 
 # Getting started with Greta
 
+[[Greta Architecture]]
+
 [[Quick start]]
 * [[How to use NetBeans with Greta]]
 * [[Build the java projects]]
@@ -16,12 +18,11 @@ Advanced
 * [[Creating an Instance for Interaction]]
 * [[Create a new virtual character]]
 * [[Creating a Greta Module in Java]]
-* Integration examples
-  - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
-  - [[IAVA for Adaptive Behavior Generation]]
 
-# Overview
-[[Greta Architecture]]
+# Modules
+
+## Core functionality
+
 * [[Modular Application]]
   - [[Modular.xml]]
 * [[Basic Configuration]]
@@ -43,38 +44,49 @@ Advanced
     - [[Gaze behavior in a group]]
   - [[Head, Shoulder and Torso]]
 * [[Feedbacks]]
-* AUs from external sources
-  - [[Open Face 1 integration]]
-  - [[Open Face 2 integration]]
 * [[From text to FML]]
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
-* [[Greta Furhat Interface]]
-* [[Multi Agent Model]]
-* [[GretaUnity]]
 
-* Large language model (LLM)
-  - [[Mistral]]
-  - [[Mistral incremental]]
-* Automatic speech recognition (ASR)
-  - [[Speech Recognizer]]
-  - [[DeepASR module]]
-    - [[DeepGram]]
-* [[Incrementality]]
-* [[Automatic gestures]]
-  - [[MeaningMiner]]
-  - [[NVBG (Nonverbal behavior generator)]]
+## Auxiliary functionalities
+
 * [[Microphone]]
-* [Turn Management (Backchannel)](https://github.com/isir/greta/wiki/Turn-Management-(Backchannel))
-* Integration examples
-  - [[LLM DeepASR integration]]
-  - [[LLM DeepASR incremental integration]]
 
 * [[Idle-behavior]]
   - [[Blinking]]
   - [[Microsaccade]]
   - [[Standing-balance]]
+
+* AUs from external sources
+  - [[Open Face 1 integration]]
+  - [[Open Face 2 integration]]
+
+* Large language model (LLM)
+  - [[Mistral]]
+  - [[Mistral incremental]]
+
+* Automatic speech recognition (ASR)
+  - [[Speech Recognizer]]
+  - [[DeepASR module]]
+    - [[DeepGram]]
+
+* [[Automatic gestures]]
+  - [[MeaningMiner]]
+  - [[NVBG (Nonverbal behavior generator)]]
+
+* [Turn Management (Backchannel)](https://github.com/isir/greta/wiki/Turn-Management-(Backchannel))
+
+* Extentions
+  - [[Multi Agent Model]]
+  - [[GretaUnity]]
+  - [[Greta Furhat Interface]]
+
+* Integration examples
+  - [[LLM DeepASR integration]]
+  - [[LLM DeepASR incremental integration]]
+  - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
+  - [[IAVA for Adaptive Behavior Generation]]
 
 # Preview functionality (only available in dev branch)
 Nothing to show here
@@ -93,5 +105,6 @@ Nothing to show here
   - [[My Presenting Avatar]]
   - [[ARIA VALUSPA]]
   - [[Greta on smartphone project]]
+* [[Incrementality]]
 * Signals
   - [[Noise]]
