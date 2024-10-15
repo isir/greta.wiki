@@ -51,6 +51,8 @@ Advanced
 
 ## Auxiliary functionalities
 
+* [[Incrementality]]
+
 * [[Microphone]]
 
 * [[Idle-behavior]]
@@ -105,6 +107,5 @@ Nothing to show here
   - [[My Presenting Avatar]]
   - [[ARIA VALUSPA]]
   - [[Greta on smartphone project]]
-* [[Incrementality]]
 * Signals
   - [[Noise]]
