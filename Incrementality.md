@@ -2,6 +2,8 @@
 
 This module is the result of the ongoing implementation of an incremental approach in GRETA. The end goal is to give the agent the opportunity to react and adapt during a conversation, given specific event such as an interuption or an emotional response. 
 
+**Note: this module is still unstable sometimes, so please use this on your own risk.**
+
 # Content
 
 The Incrementality package is composed of the following new modules:
