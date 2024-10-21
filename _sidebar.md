@@ -5,6 +5,7 @@
 [[Greta Architecture]]
 
 [[Quick start]]
+* [[Installing-the-speech-synthesizer]]
 * [[How to use NetBeans with Greta]]
 * [[Build the java projects]]
 * [[Installing the speech synthesizer]]
