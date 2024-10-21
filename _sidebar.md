@@ -50,6 +50,9 @@ Advanced
    - [[Baseline]]
    - [[Dynamicline]]
 * [[Text-to-speech, TTS]]
+   - [[CereProc]]
+   - [[MaryTTS]]
+   - [[AzureTTS]]
 
 ## Auxiliary functionalities
 
