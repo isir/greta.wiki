@@ -49,7 +49,7 @@ Advanced
    - [[Baseline]]
    - [[Dynamicline]]
 * [[Text-to-speech, TTS]]
-   - [[CereProc]]
+   - [[CereProcTTS]]
    - [[MaryTTS]]
    - [[AzureTTS]]
 
