@@ -1,0 +1,1 @@
+If you plan on using CereProc, you need to acquire a license and place the voices and their respective license files in the `<GRETA_DIR>/bin/Common/Data/CereProc/` folder
