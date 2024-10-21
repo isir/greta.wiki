@@ -48,6 +48,7 @@ Advanced
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
+* [[Text-to-speech, TTS]]
 
 ## Auxiliary functionalities
 
