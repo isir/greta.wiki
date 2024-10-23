@@ -6,14 +6,9 @@ Please refer the supported languages from [here](https://learn.microsoft.com/en-
 
 There are still several technical limitations, please check known issue section of this page.
 
-## Requirement
-
-- Python3
-- conda
-
-Usually you can install both at once by installing [anaconda](https://www.anaconda.com/)
-
 ## Installation
+
+0. Make sure you have installed python3 and conda. Usually you can install both at once by installing [anaconda](https://www.anaconda.com/).
 
 1. You need to create [Azure account](https://azure.microsoft.com/en-us/get-started/azure-portal) and [create a Speech resource](https://portal.azure.com/#create/Microsoft.CognitiveServicesSpeechServices). Please refer prerequisite of [this webpage](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-text-to-speech?tabs=windows%2Cterminal&pivots=programming-language-python)
 
