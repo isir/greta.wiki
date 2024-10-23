@@ -24,6 +24,12 @@ Theoritically, this AzureTTS module should be competible with all other language
 
 If you want to add other voice selections for this module, please add your favorite voice names into [this file](https://github.com/isir/greta/blob/master/auxiliary/TTS/AzureTTS/src/greta/auxiliary/tts/azuretts/AzureTTSFrame.java)
 
+## Known issues
+
+- Voice generation time is longer than other TTS (minimum about 1 second)
+- Small pause is inserted at the point of each TimeMarker
+- Some voices don't support mouth shape (viseme) generation, which resulted in no mouth movement (please check [here](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts#viseme))
+
 ![AzureTTS](https://github.com/user-attachments/assets/d67791aa-06b5-462b-a181-a2285e6999f4)
 
 ![AzureTTS2](https://github.com/user-attachments/assets/48a10bf1-f788-4a5b-b207-6727aae06dae)
