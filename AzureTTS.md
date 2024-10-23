@@ -27,7 +27,7 @@ There are still several technical limitations, please check known issue section 
 ## Known issues
 
 - Voice generation time is longer than other TTS (minimum about 1 second)
-- Small pause is inserted at the point of each TimeMarker
+- Small pause might be inserted at the point of each TimeMarker (especially troublesome for word-level TimeMarkers)
 - Some voices don't support mouth shape (viseme) generation, which resulted in no mouth movement (please check [here](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts#viseme))
 
 ## Technical reference
