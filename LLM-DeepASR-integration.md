@@ -1,6 +1,6 @@
 A Full demo configuration is available at Greta - Mistral - NVBG - MM - DeepGram(ASR) - Cereproc.yaml
 
-![image](https://github.com/user-attachments/assets/9bdae0bc-0a5d-4971-a5df-31baa366a42e)
+![Capture d’écran 2024-11-07 153752](https://github.com/user-attachments/assets/679a5d0e-1050-404a-ba54-474231dd6d33)
 
 
 This demo allows us to communicate with Mistral through Greta; the ASR module automatically listens and sends the request to the Mistral module (see below).
