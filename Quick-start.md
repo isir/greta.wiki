@@ -36,7 +36,7 @@ This action would launch the start window
 	<img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/51598717-68c86200-1efe-11e9-82aa-2bd3b30512fd.png">
 </p>
 
-- Then go to **File**, **Open** and choose one of the .xml configuration file to open it;
+- Then go to **File**, **Open** and choose one of the .xml configuration files (bin/Examples/DemoEN or bin/Examples/DemoFR) to open it;
 
 <p align="center">
 	<img alt="drawing" width="1000" src="https://user-images.githubusercontent.com/39828750/51599234-674b6980-1eff-11e9-8f32-7c1906e3c83c.png">
@@ -44,7 +44,7 @@ This action would launch the start window
 
 In [Modular Application](https://github.com/gretaproject/greta/wiki/Modular-application) page you will find also a tutorial on how to create a basic configuration (the video will show you all the steps).
 
-# Problem could face during platform launching and related solutions
+# Problems you could face during platform launching and related solutions
 
 If you try to run one of the already existent configuration and the system crush, usually the problem is the Ogre3D. To solve the problem you should check you have installed Visual C++ Redistributable for Visual Studio 2013 (if doesn't work try with 2015): https://www.microsoft.com/it-it/download/details.aspx?id=40784 .
 
