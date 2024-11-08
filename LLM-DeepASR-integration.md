@@ -4,7 +4,7 @@ A Full demo configuration is available at Greta - Mistral - NVBG - MM - DeepGram
 
 
 This demo allows us to communicate with Mistral through Greta; the ASR module automatically listens and sends the request to the Mistral module (see below).
-This demo can be used with automatic gestures by enabling NVBG or Mistral.
+If you want to use functionality of automatic gesture generation, please modify the configuration refering [here](https://github.com/isir/greta/wiki/Automatic-gestures)
 
 # ASR integration
 
