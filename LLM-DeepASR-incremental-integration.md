@@ -3,7 +3,7 @@ A Full demo configuration is available at Greta - Mistral incremental - NVBG - M
 ![365225992-b6427472-77f9-4f15-a342-21c2de07a9e6](https://github.com/user-attachments/assets/4d205281-b604-4ca3-814b-5964162accb0)
 
 This demo allows us to communicate with Mistral incrementally (sentence by sentence) through Greta; the ASR module automatically listens and sends the request to the Mistral module (see below).
-This demo can be used with automatic gestures by enabling NVBG or Mistral.
+If you want to use functionality of automatic gesture generation, please modify the configuration refering [here](https://github.com/isir/greta/wiki/Automatic-gestures)
 
 # ASR integration
 
