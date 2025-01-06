@@ -10,7 +10,7 @@
 
 '''''Greta''''' is a real-time three dimensional embodied conversational agent with a 3D model of a woman compliant with MPEG-4 animation standard. It is able to communicate using a rich palette of verbal and nonverbal behaviours. Greta can talk and simultaneously show facial expressions, gestures, gaze, and head movements.
 
-Two standard XML languages [https://www.ru.is/kennarar/hannes/publications/IVA2008-FML.pdf FML] and [ https://www.techfak.uni-bielefeld.de/~skopp/download/BML.pdf BML] allows the user to define her communicative intentions and behaviours based on standard [https://link.springer.com/chapter/10.1007/11821830_17 SAIBA] architecture.
+Two standard XML languages [https://link.springer.com/chapter/10.1007/978-3-540-85483-8_28 FML] and [ https://www.techfak.uni-bielefeld.de/~skopp/download/BML.pdf BML] allows the user to define her communicative intentions and behaviours based on standard [https://link.springer.com/chapter/10.1007/11821830_17 SAIBA] architecture.
 
 Greta can be used with different external TTS softwares. Currently she can speak various languages: English, Italian, French, German, Swedish and Polish.
 
