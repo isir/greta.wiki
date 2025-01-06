@@ -1,6 +1,6 @@
 = Shore =
 
-== What the hell is Shore ? ==
+== What is Shore ? ==
 
 Shore is a solution enabling the detection of multiple faces and their analysis as well. The sofwtare, written in C++, provide the following features :
 
