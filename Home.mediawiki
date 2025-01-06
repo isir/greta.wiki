@@ -26,10 +26,6 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 * '''''Getting started with Greta''''': here you will find tutorials about how install the platform and getting start with it. It will give you a guide in the installation's steps and also examples to how use the platform, generate gestures, facial expressions, hand shapes and instances for interacion;
 * '''''Functionalities''''': in this section you will have more details about the modules of the platform, what are thier functionalities and how to use them;
 
-Note that the '''''code''''' in the github is divided in '''''2 main branches''''':
-* '''''master''''': is the main version, under GPL licence since September 2024, that contains all the latest modifications (Download this);
-* '''''master-lgpl''''': is the LGPL version, the previous master branch before September 2024. Some of the latest functionalities might not be included.
-
 == Communication ports (Last updated: 2 October, 2024) ==
 
 === List of ports ===
