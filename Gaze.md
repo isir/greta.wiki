@@ -1,17 +1,5 @@
 (Original authors : M. Chollet & D. Simonetti)
 
-# Content
-- [Gaze](#gaze)
-- [BML Command](#bml-command)
-  - [gaze](#gaze-1)
-  - [gazeShift](#gazeshift)
-  - [BML examples](#bml-examples)
-- [FML Command](#fml-command)
-- [Target attribute](#target-attribute)
-- [Influence attribute](#influence-attribute)
-- [Offset attributes](#offset-attributes)
-- [To Do](#to-do)
-
 # Gaze
 Gaze is one of the nonverbal cues used by humans during interactions. It can be used to communicate, manage attention and so triggering in people social and cognitive process. It can help to facilitate the natural interaction between ECAs and the humans.
 
@@ -21,12 +9,18 @@ The gaze behavior is based on coordinated movements of the eyes, head, shoulder 
 
 The gaze behavior is performed by the agents based on commands received by FML or BML. To process the BML or FML command, the Environment module should be connected to the BehaviorRealizer. Instead of creating a connection, the environment is added as variable of the INIManager module so it is accessible from each other module. This allows to retrieve angles to the target. If it is not connected, the agent will not be able to process gazes with a target but only with offsetDirection and offsetAngles.
 
-# BML Command
+How to control: check [commands](https://github.com/isir/greta/wiki/Gaze/_edit#commands) section
+
+Technical detail: check [details](https://github.com/isir/greta/wiki/Gaze/_edit#details) section
+
+# Commands
+
+## BML Command
 In the BML two different types of gaze can be specified:
 1. `<gaze/>`: to temporarily direct the gaze of the character towards a target;
 2. `<gazeShift/>`: to permanently change the gaze direction of the character towards a certain target.
 
-## `<gaze/>`
+### `<gaze/>`
 Below an example of BML command for the simple gaze behavior:
 
 ```xml
@@ -43,7 +37,7 @@ The syntax of the command:
 The command in the example indicates the agent to gaze towards the target (bluebox). Starting from second 1 the agent moves to reach the target, using eyes and head (influence=”HEAD”), and within second 9 it will come back to the starting position. This behavior causes the character to temporarily direct its gaze to the requested target.
 The influence parameter is read as follows: EYE means 'use only the eyes to change the gaze direction’; HEAD means 'use only head and eyes’, etc.
 
-## `<gazeShift/>`
+### `<gazeShift/>`
 Below is an example of BML command for the simple gaze behavior:
 
 ```xml
@@ -57,7 +51,7 @@ The syntax is the same, except for the sync attributes; they will include just �
 In this example, the command indicates the agent to change the default gaze direction to be towards the blue box. The shift in gaze takes 1 second to be ready and will employ the eyes and the head.
 This behavior causes the character to direct its gaze to the requested target. This changes the default state of the agent: after completing this behavior, the new target will be the default gaze direction of the character.
 
-## BML examples
+### BML examples
 
 Example of a gaze command from the character A towards the chair C, using only the eyes:
 
@@ -86,7 +80,7 @@ Example of a gaze command that makes the A character look 10 degrees to the left
 </bml>
 ```
 
-# FML Command
+## FML Command
 In the FML file the intention to control the gaze behavior of the agent can be included. The command can tell the character to look at something or use the gaze to express an emotional state (i.e. when we are sad, we look down without a precise target).
 To just express an emotional state, the intention (performative, emotion, iconic, etc.) can include a gaze expression. As shown in the figure, an intention can include (in the lexicon) a gaze expression whose value is specified in the Facelibrary.
 
@@ -100,7 +94,9 @@ To look at something or someone, the gaze behaviour has to be included in the de
 	<img alt="drawing" width="800" src="https://user-images.githubusercontent.com/39828750/47910996-b8b20280-de94-11e8-9785-f95ef4a8edca.png">
 </p>
 
-# Target attribute
+# Attribute
+
+## Target
 The "target" attribute both in FML and BML is required to gaze at something. In Greta, we allow BML messages that do not contain a "target" attribute but contain both "offsetDirection" and "offsetAngle" attributes: with this kind of messages, it is possible to look at directions defined in the GazeDirection enumeration.
 The target attribute should be a reference to leaf of a TreeNode in the Greta Environment (example of environment file in https://github.com/gretaproject/greta/tree/master/bin/Environments/). It is possible to access the leaf of that object, have the position in the environment and compute the gaze shift to orientate the agent to the target. Therefore, everything included in the XML TreeNode Environment can be a target for the Gaze. When we add an object, the position of the object should be set to the base position of the object on the x,y,z plane and not at the center of the object itself. This is done since the position of the target is computed during gaze shift by calculating the sum of the y position of the base position of the object and the half height of the object.
 Now the TreeNode environment contains just the object in the scene and not the position of the agents and their body parts. In order to gaze the other agents, the wording for the target attribute as to be “nameAgent” (i.e. target="CAMILLE"). The name of the Agent is searched among the character in the scene and once found it, the position of the head and eyes is take in order to compute the right rotation angle.
@@ -109,7 +105,8 @@ Now the TreeNode environment contains just the object in the scene and not the p
 	<img alt="drawing" width="800" src="https://user-images.githubusercontent.com/39828750/47911072-da12ee80-de94-11e8-9e5a-79adfb484000.png">
 </p>
 
-# Influence attribute
+## Influence
+
 The influence attribute indicates which body part should be moving in the gaze movement. This attribute should match one of the entries in the Influence enumeration: EYES, HEAD, SHOULDER, TORSO. It is possible chose the influence but can also not be specified and according to the overall rotation the system will compute the necessary influence.
 For each influence, one should keep in mind that there is a physical limit to movements. For instance, if you want to look at a target that is behind Greta you should use at least SHOULDER influence.
 The angle limits are not totally justified. It is used as reference the study of (Pejsa, Andrist, Gleicher, & Mutlu, 2015) and also a logic based on 'folk's wisdom'.
@@ -119,18 +116,24 @@ The angle limits are not totally justified. It is used as reference the study of
 </p>
 
 
-# Offset attributes #
+## offsetDirection/offsetAngle
 
 The offsetDirection and offsetAngle attributes are optional. However, if you wish to use them, then you should provide both, not only a direction or an angle (for now there is no "default" angle or direction, should one of these attributes be missing).
 
 The offsetDirection attribute should match one of the entries in the GazeDirection enumeration: RIGHT, LEFT, UP, DOWN, UPRIGHT, UPLEFT, DOWNLEFT, DOWNRIGHT.
 The offsetAngle should have a value in degrees.
 
-# To Do #
+# Details
 
-Influence of previously computed keyframes (i.e. face nod + gaze)
+In BehaviorRealizer ->greta.core.behaviorrealizer.keyframegenerator there is the class GazeKeyFrameGenerator which will take care of everything concerning the gaze: direction of the eyes, the torso (divided into lower and upper torso) and the head.
 
-Known problem : influence of expressivity parameters... head goes further than it should
+When you use "Target" attribute, the movements are generated according to the angles between the agent and the object.
+
+To calculate the movement of the gaze and determine which parts of the body are involved, the algorithm relies on the values of the angles between the eyes/head/torso and the object to be gazed at: only the eyes move; then if the angle is >60° then the head follows; if the angle is >90° then the upper torso turns, and if the angle is >120° the lower torso also moves.
+
+# Known problem
+
+Influence of expressivity parameters... head goes further than it should be
 
 # References #
 
