@@ -76,3 +76,7 @@ We have another repo: [https://github.com/isir/greta-lgpl greta-lgpl] which is t
 * MODIFF-MI: adaptive facial expression
 * MI: motivational interview
 * MM: meaning miner
+
+=== Others ===
+
+* https://greta-github.readthedocs.io/en/latest/
