@@ -5,14 +5,17 @@ The Mistral module can be used to dialog with Mistral through Greta
 - make sure you have conda and python installed (usually you can install together with anaconda [[https://www.anaconda.com/]])
 
 ## To run the model locally
-_ Warning : This requires an 6GB GPU_
+
+**Warning : This requires an 6GB GPU**
+**Warning : Temporary unabalable due to httpx module version competibility between openai and mistralai**
 
   -Install LmStudio : https://lmstudio.ai/
   -Download model TheBloke/Mistral-7B-Instruct-v0.2-GGUF
   -Run local server with the following setting in LM Studio 👍 
       -port 1234
 ## To run the model online
-_Warning :  This is not free except for the two weeks where 5€ test are offered._
+
+**Warning :  This is not free except for the two weeks where 5€ test are offered.**
 
     - Create an API key in https://console.mistral.ai/billing/
     - In Common/Data/Mistral
