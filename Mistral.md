@@ -7,12 +7,14 @@ The Mistral module can be used to dialog with Mistral through Greta
 ## To run the model locally
 
 **Warning : This requires an 6GB GPU**
+
 **Warning : Temporary unabalable due to httpx module version competibility between openai and mistralai**
 
   -Install LmStudio : https://lmstudio.ai/
   -Download model TheBloke/Mistral-7B-Instruct-v0.2-GGUF
   -Run local server with the following setting in LM Studio 👍 
       -port 1234
+
 ## To run the model online
 
 **Warning :  This is not free except for the two weeks where 5€ test are offered.**
