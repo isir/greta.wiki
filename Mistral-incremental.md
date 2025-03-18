@@ -3,24 +3,25 @@ The Incremental Mistral module can be used to dialog with Mistral through Greta.
 # Installation
 
 - make sure you have conda installed
+
 ## To run the model locally
 
 **Warning : This requires an 6GB GPU**
 
 **Warning : Temporary unabalable due to httpx module version competibility between openai and mistralai**
 
-  -Install LmStudio : https://lmstudio.ai/
-  -Download model TheBloke/Mistral-7B-Instruct-v0.2-GGUF
-  -Run local server with the following setting in LM Studio 👍 
-      -port 1234
+-Install LmStudio : https://lmstudio.ai/
+-Download model TheBloke/Mistral-7B-Instruct-v0.2-GGUF
+-Run local server with the following setting in LM Studio 👍 
+-port 1234
 
 ## To run the model online
 
 **Warning :  This is not free except for the two weeks where 5€ test are offered.**
 
-    - Create an API key in https://console.mistral.ai/billing/
-    - In Common/Data/Mistral
-    - In Mistral.py replace “my_apy_key” by the API key created above
+- Create an API key in https://console.mistral.ai/billing/
+- In Common/Data/Mistral
+- In Mistral.py replace “my_apy_key” by the API key created above
 
 # Use in Greta
 
