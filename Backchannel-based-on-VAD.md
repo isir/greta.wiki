@@ -1,9 +1,9 @@
-Integrated turn management module for smooth and natural manager of turn taking, backchannel.
+Backchannel generation module based on VAD. 
+
+This module considers both of audio signal from the user and the agent.
 
 # Installation
-- Install conda or anaconda from [[https://www.anaconda.com/]]
-- Install python3 (usually installed with anaconda but not for some reasons [e.g. Path to "python.exe" is not set globally])
-- You can test it by loading [Greta - Microphone - backchannel.xml](https://github.com/isir/greta/blob/master/bin/Configurations/Greta/Advanced/Greta%20-%20Microphone%20-%20backchannel.xml) from Modular.jar. If it is correctly installed, Greta will do some nodding to your utterance.
+Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Management#common-installation)
 
 # Usage
 1. In Modular.jar, add Microphone module from [Add -> Input -> Microphone]
