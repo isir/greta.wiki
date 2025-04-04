@@ -12,13 +12,6 @@ Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Mana
 4. When you are speaking something and Greta is not talking, the module randomly picks one XML file from [bin/Examples/DemoEN/backchannel](https://github.com/isir/greta/tree/master/bin/Examples/DemoEN/backchannel) upon several rules written in [/bin/Common/Data/TurnManagement/turnManager.py](https://github.com/isir/greta/blob/master/bin/Common/Data/TurnManagement/turnManager.py)
 5. Some rules were based on [the previous backchannels module](https://github.com/isir/greta/wiki/Back-channels)
 
-# Default server setup
-- Microphone stream server: TCP at port 9000 of localhost
-- Feedback server from Greta: TCP at port 5960
-- Main management server from Greta: TCP at port 5961
-- You can modify the microphone port number by replacing with your favorite number at the Microphone module in Modular.jar and press update button
-- When you modify port number of Microphone streaming server in Modular.jar, you also need to update it in this module as well
-
 # Note
 - For more details, please check the following sources
   - Microphone java project at [auxiliary/Microphone](https://github.com/isir/greta/tree/master/auxiliary/Microphone)
