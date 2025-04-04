@@ -81,6 +81,9 @@ Advanced
   - [[MeaningMiner]]
   - [[NVBG (Nonverbal behavior generator)]]
 
+* [[Turn Management]]
+  - [[Backchannel based on VAD]]
+  - [[Turn management based on VAP]]
 * [Turn Management (Backchannel)](https://github.com/isir/greta/wiki/Turn-Management-(Backchannel))
 
 * Extentions
