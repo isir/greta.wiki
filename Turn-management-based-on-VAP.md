@@ -36,7 +36,8 @@ Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Mana
 4. In DeepGramContinuous module, click "enable" checkbox, click "Listen" button
 5. In Capture Controller module, click "fixed index" checkbox, select "real-time" checkboxt, click "Video" button
 6. In TurnManagementContinuous module, select model to run (e.g. audio only, audio/faceEmbed), click "activate" checkbox
-7. Wait for a while, until you observe "[TurnManagement Greta] Generator started" in the output log in the Netbeans
+7. Wait for a while, until you observe "[TurnManagement Greta] Generator started" in the output log in the Netbeans.
+> - If you select audio/faceEmbed model, you can also observe clipped faces of the user and the agent for inspection.
 8. Now, you can start the conversation (the initial turn is always from you)
 > - Since the model is VAP based neural network, the prediction is not perfect all the time. You may need to repeat the word sometime.
 > - The VAP model based on audio and face image embedding requires more time to start up, so wait for a while
