@@ -14,7 +14,6 @@ Advanced
 * [[Generating New Facial expressions]]
 * [[Generating New Gestures]]
 * [[Generating new Hand configurations]]
-* [[Torso Editor Interface]] 
 * [[Creating an Instance for Interaction]]
 * [[Create a new virtual character]]
 * [[Creating a Greta Module in Java]]
@@ -27,24 +26,22 @@ Advanced
   - [[Modular.xml]]
 * [[Basic Configuration]]
   - [[BehaviorRealizer]]
+    - [[Keyframe Animation Pipeline]]
+  - [[Feedbacks]]
   - [[Environment]]
     - [[Add Object in the Environment]]
-    - [[Environment Editor]]
   - [[OGRE]]
     - [[Video Capture]]
-  - [[BML]]
-  - [[Keyframe Animation Pipeline]]
   - [[Add Boundaries Automatically]]
+* FML/BML
+  - [[From text to FML]]
+  - [[BML]]
 * [[Signal]]
-  - [[Gesture]]
-    - [[Gesture Editor]]
-    - [[Rest Pose]]
-  - [[FaceLibraryViewer]]
   - [[Gaze]]
     - [[Gaze behavior in a group]]
+  - [[Gesture]]
   - [[Head, Shoulder and Torso]]
-* [[Feedbacks]]
-* [[From text to FML]]
+  - [[Rest Pose]]
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
@@ -52,6 +49,11 @@ Advanced
    - [[CereProcTTS]]
    - [[MaryTTS]]
    - [[AzureTTS]]
+* Tools
+   - [[FaceLibraryViewer]]
+   - [Torso Editor](https://github.com/isir/greta/wiki/Torso-Editor-Interface)
+   - [[Gesture Editor]]
+   - [[Environment Editor]]
 
 ## Auxiliary functionalities
 
@@ -60,7 +62,7 @@ Advanced
 * [[Idle-behavior]]
   - [[Blinking]]
   - [[Microsaccade]]
-  - [[Standing-balance]]
+  - [[Body sway]]
 
 * AUs from external sources
   - [[Open Face 1 integration]]
