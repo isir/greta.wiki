@@ -5,6 +5,9 @@ There are two sub-modules are implemented in this module:
 - VAD-based backchannel (https://github.com/isir/greta/wiki/Backchannel-based-on-VAD)
 - VAP-based turn-management (https://github.com/isir/greta/wiki/Turn-management-based-on-VAP)
 
+# Requirement
+- We strongly recommend you to have nvidia GPU. You might be able to run the model without it but we assume it is extremely slow.
+
 # Common installation
 - Install conda or anaconda from [[https://www.anaconda.com/]]
 - Install python3 (usually installed with anaconda but not for some reasons [e.g. Path to "python.exe" is not set globally])
