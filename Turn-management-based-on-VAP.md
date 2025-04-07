@@ -1,12 +1,10 @@
-# CAUTION: UNDER CONSTRUCTION!!
-
 Turn management module based on voice activity projection (VAP) model. 
 
 This module considers both of signals from the user and the agent.
 
-Currently, there are two mode
-- audio VAP
-- audio and face embed VAP
+Currently, there are two modes:
+> - VAP based on audio 
+> - VAP based on audio and face image embeding
 
 # Installation
 
@@ -15,15 +13,33 @@ Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Mana
 # Download models
 
 1. Download and uncompress dlib face detection models from [here](https://dlib.net/files/mmod_human_face_detector.dat.bz2) and [here](https://dlib.net/files/shape_predictor_5_face_landmarks.dat.bz2), then place them into bin/Common/Data/TurnManagement/dlib_models
-1. Download all VAP models in model/VAP from [here](https://drive.google.com/drive/folders/10_MTPkRyJCoFLDt4LO_M9kRgoreh6gEF?usp=sharing) and place it into bin/Common/Data/TurnManagement/models/
+2. Download all VAP models in model/VAP from [here](https://drive.google.com/drive/folders/10_MTPkRyJCoFLDt4LO_M9kRgoreh6gEF?usp=sharing) and place it into bin/Common/Data/TurnManagement/models/
 
 # Usage
 
-1. In Modular.jar, add Microphone module from [Add -> Input -> Microphone]
-2. In Modular.jar, add TurnManagement module from [Add -> Input -> Dialogue -> TurnManagement]
-3. Create the following connections in Modular.jar: Feedback -> TurnManagement, TurnManagement -> BehaviorPlanner
-4. When you are speaking something and Greta is not talking, the module randomly picks one XML file from [bin/Examples/DemoEN/backchannel](https://github.com/isir/greta/tree/master/bin/Examples/DemoEN/backchannel) upon several rules written in [/bin/Common/Data/TurnManagement/turnManager.py](https://github.com/isir/greta/blob/master/bin/Common/Data/TurnManagement/turnManager.py)
-5. Some rules were based on [the previous backchannels module](https://github.com/isir/greta/wiki/Back-channels)
+1. In Modular.jar, add the following modules:
+> - Feedbacks module from [Add -> Feedbacks -> Feedbacks]
+> - Capture Controller module from [Add -> Player -> Capture Controller]
+> - DeepGramContinuous module from [Add -> Dialogue -> DeepASR -> DeepGramContinuous]
+> - Variant of incremental LLM module (Mistral Incremental, MI Counselor Incremental) from [Add -> Dialogue -> LLM -> ...]
+> - Microphone module from [Add -> Input -> Microphone]
+> - TurnManagementContinuous module from [Add -> Input -> Dialogue -> TurnManagementContinuous]
+2. Create the following connections in Modular.jar: 
+> - Capture Controller -> Ogre Player
+> - Behavior Realizer -> Feedbacks
+> - Feedbacks -> TurnManagementContinuous
+> - Feedbacks -> DeepGramContinuous
+> - DeepASR -> TurnManagementContinuous
+> - TurnManagementContinuous -> BehaviorPlanner
+> - TurnManagementContinuous -> Incremental LLM
+3. In Incremental LLM module, select "Online" model, click "enable" checkbox
+4. In DeepGramContinuous module, click "enable" checkbox, click "Listen" button
+5. In Capture Controller module, click "fixed index" checkbox, select "real-time" checkboxt, click "Video" button
+6. In TurnManagementContinuous module, select model to run (e.g. audio only, audio/faceEmbed), click "activate" checkbox
+7. Wait for a while, until you observe "[TurnManagement Greta] Generator started" in the output log in the Netbeans
+8. Now, you can start the conversation (the initial turn is always from you)
+> - Since the model is VAP based neural network, the prediction is not perfect all the time. You may need to repeat the word sometime.
+> - The VAP model based on audio and face image embedding requires more time to start up, so wait for a while
 
 # Note
 
@@ -35,6 +51,11 @@ Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Mana
 
 - A pre-trained CPC model, located at encoders/cpc/60k_epoch4-d0f474de.pt, is from the original CPC project and please follow its specific license. Refer to the original repository at (https://github.com/facebookresearch/CPC_audio) for more details.
 - A pre-trained FormerDFER model, located at encoders/FormerDFER/DFER_encoder_weight_only.pt, is the simplified (from model_set_1.pt, eliminated temporal transformer and linear layer) version of the original pre-trained model from the original Former-DFER project. Please follow its specific license. Refer to the original repository at (https://github.com/zengqunzhao/Former-DFER) for more details.
+
+# Reference
+
+- Ekstedt, Erik, and Gabriel Skantze. 2022. “Voice Activity Projection: Self-Supervised Learning of Turn-Taking Events.” In Interspeech 2022, 5190–94. ISCA: ISCA.
+- Inoue, Koji, Bing’er Jiang, Erik Ekstedt, Tatsuya Kawahara, and Gabriel Skantze. 2024. “Real-Time and Continuous Turn-Taking Prediction Using Voice Activity Projection.” arXiv [Cs.CL]. arXiv. http://arxiv.org/abs/2401.04868.
 
 # Screenshot
 
