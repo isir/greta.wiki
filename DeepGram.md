@@ -3,7 +3,7 @@ The DeepGram module can be used to detect oral speech from the user
 # Installation
 
 - make sure conda is installed on your system
-- Create an API key at https://deepgram.com/ and replace API key in Common/Data/DeepASR/DeepGram
+- Create an API key at https://deepgram.com/ and create API_KEY.txt with the created API key in Common/Data/DeepASR/DeepGram
 
 # Use in Greta
 
