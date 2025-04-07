@@ -18,6 +18,8 @@ Greta depends on external software for Speech Synthesis ([MaryTTS](http://mary.d
 
 # How to start
 
+## Download the repository
+
 Navigate to [https://github.com/gretaproject/greta](https://github.com/gretaproject/greta) and clone the repository to retrieve all files from the Greta project. In this repository you have 2 main branches: master (for the LGPL version of Greta), and gpl (for the GPL version of Greta, including GPL libraries and modules).
 
 In the image below, at the left of the page you can find the button **Branch master**. Clicking on it you can choose the branch you want to download or just look into. Once selected the branch, to download the code, at the right you can see a green button **Clone or download**. Via the green button you can choose to **Open in Desktop** or **Download ZIP**
@@ -26,8 +28,14 @@ In the image below, at the left of the page you can find the button **Branch mas
 	<img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/51596950-5f3cfb00-1efa-11e9-87ca-c2fd4016ae9b.png">
 </p>
 
-Greta is composed of several **Java projects**, you need to open them in NetBeans 8.2 IDE and **to build** them.
-To know how to build them, you can look into the page [Build the java projects](https://github.com/gretaproject/greta/wiki/Build-the-java-projects).
+## Build projects
+
+Greta is composed of several **Java projects**, you need to open them in NetBeans 8.2 IDE.
+For project build, please look at the following pages:
+- [[How to use NetBeans with Greta]]
+- [[Build the java projects]]
+
+## Launch Modular.jar
 
 Once built you can run the **Modular.jar** from the `<GRETA_DIR>/bin/` folder to launch Greta virtual agent plaform.
 This action would launch the start window
@@ -51,3 +59,11 @@ If you try to run one of the already existent configuration and the system crush
 Once you did these you can try to run again the Modular.jar and open one of the configuration.
 
 If the platform still crush you can open the file `<GRETA_DIR>/bin/Player/Lib/External/Win64/Configs/Plugins_OpenGL.cfg` and comment the line where you have `Plugin=Plugin_CgProgramManager` (to comment the line you just have to put # at the beginning of the row).
+
+# Quick test
+
+- Short and simple interaction episodes of Greta can be played by launching the examples in `<GRETA_DIR>/bin/Examples/DemoEN/` folder.
+- Open `<GRETA_DIR>/bin/Examples/DemoEN/1-Welcome.xml` using the FML file reader window and click on send to see the interaction.
+- Open the `1-Welcome.xml` file in text editor and try to understand how the FML and BML components are defined. You can also try changing the speech dialogue and FML/BML parameters to understand the interaction-flow.
+
+![image](https://user-images.githubusercontent.com/39828754/47734473-ab193480-dc6a-11e8-9ba2-25d6b2fb2ee6.png)
