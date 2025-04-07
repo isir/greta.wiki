@@ -1,6 +1,6 @@
 Backchannel generation module based on VAD. 
 
-We implemented this module inspired by the previous backchannel module based on the following paper.
+We implemented this module inspired by [the previous backchannel module](https://github.com/isir/greta/wiki/Back-channels) based on the following paper.
 
 Elisabetta Bevacqua, Etienne de Sevin, Sylwia Julia Hyniewska, Catherine Pelachaud, A listener model: introducing personality traits. J. Multimodal User Interfaces 6(1-2): 27-38 (2012)
 
