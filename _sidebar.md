@@ -55,8 +55,6 @@ Advanced
 
 ## Auxiliary functionalities
 
-* [[Incrementality]]
-
 * [[Microphone]]
 
 * [[Idle-behavior]]
@@ -100,6 +98,7 @@ Advanced
 Nothing to show here
 
 # Previous functionality (possibly it still works, but not supported anymore)
+* [[Incrementality]]
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
 * [[Back Channels]]
