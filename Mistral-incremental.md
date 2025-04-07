@@ -20,8 +20,7 @@ The Incremental Mistral module can be used to dialog with Mistral through Greta.
 **Warning :  This is not free except for the two weeks where 5€ test are offered.**
 
 - Create an API key in https://console.mistral.ai/billing/
-- In Common/Data/Mistral
-- In Mistral.py replace “my_apy_key” by the API key created above
+- In Common/Data/LLM/Mistral, create API_KEY.txt with the created API key
 
 # Use in Greta
 
