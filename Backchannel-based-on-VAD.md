@@ -1,6 +1,14 @@
 Backchannel generation module based on VAD. 
 
-This module considers both of audio signal from the user and the agent.
+We implemented this module inspired by the previous backchannel module based on the following paper.
+
+Elisabetta Bevacqua, Etienne de Sevin, Sylwia Julia Hyniewska, Catherine Pelachaud, A listener model: introducing personality traits. J. Multimodal User Interfaces 6(1-2): 27-38 (2012)
+
+This module considers both of audio signal from the user and the agent. 
+
+Currently, this supports the following backchanels:
+- Reactive backchannel: immediate backchannel when the agent recognize the start of the user's utterance
+- Response backchannel: this is trrigered when the agent detect the end of user's utterance or inter-pausal unit (IPU)
 
 # Installation
 Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Management#common-installation)
