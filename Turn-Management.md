@@ -7,6 +7,9 @@ There are two sub-modules are implemented in this module:
 
 # Requirement
 - We strongly recommend you to have nvidia GPU. You might be able to run the model without it but we assume it is extremely slow.
+- You need to install/setup LLM and ASR modules (e.g. API keys etc.).
+> - ASR: https://github.com/isir/greta/wiki/DeepGram
+> - LLM: https://github.com/isir/greta/wiki/Mistral-incremental
 
 # Common installation
 - Install conda or anaconda from [[https://www.anaconda.com/]]
