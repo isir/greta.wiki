@@ -2,15 +2,13 @@
 
 # Getting started with Greta
 
-[[Greta Architecture]]
+## Basics
 
-[[Quick start]]
-* [[Installing the speech synthesizer]]
-* [[How to use NetBeans with Greta]]
-* [[Build the java projects]]
-* [[Quick demo]]
+* [Greta Architecture](https://github.com/isir/greta/wiki/Greta-Architecture)
+* [[Quick start]]
 
-Advanced
+## Advanced
+
 * [[Generating New Facial expressions]]
 * [[Generating New Gestures]]
 * [[Generating new Hand configurations]]
