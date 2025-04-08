@@ -93,8 +93,19 @@
   - [[Greta Furhat Interface]]
 
 # Preview functionality (only in dev branch)
+* [[FAP/BAP blender]]
+* Automatic speech recognition (ASR)
+  - [[DeepASR module]]
+    - [[DeepGramContinuous]]
+* Large language model (LLM)
+  - [[MI Counselour]]
+  - [[MI Counselour DA]]
+  - [[MI Counselour RL]]
 * [[Turn Management]]
   - [[Turn management based on VAP]]
+* [[Facial expression generation]]
+  - [[ASAP]]
+  - [[MODIFF adaptive facial expression]]
 
 # Previous functionality (possibly it still works, but not supported anymore)
 * [[Incrementality]]
