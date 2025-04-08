@@ -57,7 +57,7 @@
    - [Torso Editor](https://github.com/isir/greta/wiki/Torso-Editor-Interface)
    - [[Gesture Editor]]
    - [[Environment Editor]]
-* [[Communication port]]
+* [[Communication port list]]
 
 ## Auxiliary functionalities
 
