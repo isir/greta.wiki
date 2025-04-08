@@ -105,7 +105,7 @@
   - [[Turn management based on VAP]]
 * [[Facial expression generation]]
   - [[ASAP]]
-  - [[MODIFF adaptive facial expression]]
+  - [[MODIFF]]
 
 # Previous functionality (possibly it still works, but not supported anymore)
 * [[Incrementality]]
