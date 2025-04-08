@@ -41,7 +41,7 @@ We have another repo: [greta-lgpl](https://github.com/isir/greta-lgpl) which is 
 | 4040   | DeepGramFrame.java - DeepGram.py           | DeepGram ASR                              |
 | 4444   | ASAPFrame.java -[actual neural network].py | ASAP                                      |
 | 5000   | OpenFaceOfflineZeroMQ.exe - any          | send user's AU by OpenFace                    |
-| 5560   | OpenFaceOutputStreamReader.java - RealTimePipeFinal.py      | MODIFF, transmit user's AU by OpenFace to pytho                   |
+| 5560   | OpenFaceOutputStreamReader.java - RealTimePipeFinal.py      | MODIFF, transmit user's AU by OpenFace to python                   |
 | 5561   | RealTimePipeFinal.py - MODIFFFrame.java      | MODIFF, send generated AU to java from python                    |
 | 5960   | turnManagement.java - turnManager.py      | TurnManagement, receive feedback from java in python                   |
 | 5961   | turnManagement.java - turnManager.py      | TurnManagement, send turn-taking behaviors from python to java             |
