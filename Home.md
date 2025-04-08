@@ -29,7 +29,7 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 
 We have another repo: [greta-lgpl](https://github.com/isir/greta-lgpl) which is the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
 
-## Communication ports (Last updated: 2 October, 2024)
+## Communication ports (Last updated: 8 April, 2025)
 
 ### List of ports
 
@@ -40,17 +40,16 @@ We have another repo: [greta-lgpl](https://github.com/isir/greta-lgpl) which is 
 | 4000   | Mistral.java - Mistral.py                 | Mistral LLM                               |
 | 4040   | DeepGramFrame.java - DeepGram.py           | DeepGram ASR                              |
 | 4444   | ASAPFrame.java -[actual neural network].py | ASAP                                      |
-| 5000   | OpenFaceOfflineZeroMQ.exe - any          | TurnManagement, feedback                    |
-| 5960   | turnManagement.java - turnManager.py      | TurnManagement, feedback                    |
-| 5961   | turnManagement.java - turnManager.py      | TurnManagement, turnManagement             |
+| 5000   | OpenFaceOfflineZeroMQ.exe - any          | send user's AU by OpenFace                    |
+| 5560   | OpenFaceOutputStreamReader.java - RealTimePipeFinal.py      | MODIFF, transmit user's AU by OpenFace to pytho                   |
+| 5561   | RealTimePipeFinal.py - MODIFFFrame.java      | MODIFF, send generated AU to java from python                    |
+| 5960   | turnManagement.java - turnManager.py      | TurnManagement, receive feedback from java in python                   |
+| 5961   | turnManagement.java - turnManager.py      | TurnManagement, send turn-taking behaviors from python to java             |
 | 8087   | SpeechRecognizerFrame.java - nothing      | GoogleASR receiver                         |
 | 8088   | SpeechRecognizerFrame.java - nothing      | GoogleASR receiver                         |
 | 9000   | mic_server.py - any                       | Microphone                                  |
-| 50150  | OpenFaceOfflineZeroMQ.java- RealTimePipeFinal.py | MODIFF-MI                                 |
-| 50151  | RealTimePipeFinal.py - ASAPFrame.java      | MODIFF-MI                                 |
-| 50167  | MICounserlorIncrementalDA - Drinking.py - RealTimePipeFinal.py | MODIFF-MI                                 |
-| 50168  | MICounserlorIncrementalDA - Drinking.py - RealTimePipeFinal.py | MODIFF-MI                                 |
-| 50200  | “MICounserlorIncrementalDA - Drinking.py” - any | MI                                        |
+| 50200   | RealTimePipeFinal.py - "MICounselorIncrementalDA - Drinking.py"      | MODIFF, ExternalTensorClient for DA, server1                    |
+| 50201   | RealTimePipeFinal.py - "MICounselorIncrementalDA - Drinking.py"      | MODIFF, ExternalTensorClient for DA, server2                    |
 | 61616  | Broker.java - any                         | ActiveMQ                                  |
 
 ### Note
