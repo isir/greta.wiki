@@ -29,12 +29,6 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 
 We have another repo: [greta-lgpl](https://github.com/isir/greta-lgpl) which is the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
 
-### Note
-
-* MODIFF-MI: adaptive facial expression
-* MI: motivational interview
-* MM: meaning miner
-
 ## Previous project
 
 - Psyclone: [http://www.mindmakers.org/projects/Psyclone/](http://www.mindmakers.org/projects/Psyclone/)
