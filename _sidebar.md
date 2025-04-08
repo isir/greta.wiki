@@ -15,6 +15,11 @@
 * [[Creating an Instance for Interaction]]
 * [[Create a new virtual character]]
 * [[Creating a Greta Module in Java]]
+* Integration examples
+  - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
+  - [[IAVA for Adaptive Behavior Generation]]
+  - [[LLM DeepASR integration]]
+  - [[LLM DeepASR incremental integration]]
 
 # Functionalities
 
@@ -81,21 +86,15 @@
 
 * [[Turn Management]]
   - [[Backchannel based on VAD]]
-  - [[Turn management based on VAP]]
 
-* Extentions
+* Extensions
   - [[Multi Agent Model]]
   - [[GretaUnity]]
   - [[Greta Furhat Interface]]
 
-* Integration examples
-  - [[LLM DeepASR integration]]
-  - [[LLM DeepASR incremental integration]]
-  - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
-  - [[IAVA for Adaptive Behavior Generation]]
-
-# Preview functionality
-Nothing to show here
+# Preview functionality (only in dev branch)
+* [[Turn Management]]
+  - [[Turn management based on VAP]]
 
 # Previous functionality (possibly it still works, but not supported anymore)
 * [[Incrementality]]
