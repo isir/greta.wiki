@@ -37,9 +37,9 @@ We have another repo: [greta-lgpl](https://github.com/isir/greta-lgpl) which is 
 | ------ | ----------------------------------------- | ----------------------------------------- |
 | 1234   | LM-studio - Mistral.py                    | when you run LLM locally                   |
 | 3150   | meaning_miner_adapter_server.py - meaning_miner_adapter_client.py | MeaningMiner                               |
-| 4000   | Mistral.java - Mistral.py                 | Mistral LLM                               |
+| 4000   |                  | Conflict: Mistral, ASAP                               |
 | 4040   | DeepGramFrame.java - DeepGram.py           | DeepGram ASR                              |
-| 4444   | ASAPFrame.java -[actual neural network].py | ASAP                                      |
+| 4444   | opensmile_greta.py - realtime_PerceptNGen.py | ASAP, send/receive OpenSmile features                                      |
 | 5000   | OpenFaceOfflineZeroMQ.exe - any          | send user's AU by OpenFace                    |
 | 5560   | OpenFaceOutputStreamReader.java - RealTimePipeFinal.py      | MODIFF, transmit user's AU by OpenFace to python                   |
 | 5561   | RealTimePipeFinal.py - MODIFFFrame.java      | MODIFF, send generated AU to java from python                    |
