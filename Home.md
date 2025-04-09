@@ -36,4 +36,4 @@ Greta is used in various projects: [ANIMATAS](https://www.animatas.eu), [ARIA-VA
 
 ### Others
 
-* [https://greta-github.readthedocs.io/en/latest/](https://greta-github.readthedocs.io/en/latest/)
+* Previous readme: [https://greta-github.readthedocs.io/en/latest/](https://greta-github.readthedocs.io/en/latest/)
