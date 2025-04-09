@@ -28,6 +28,12 @@ Some libraries use TCP/IP communication within/between components.
 
 Before you establish new TCP/IP communications, you should check [[Communication-port-list]]
 
+## Do not use "Clean and build"
+
+It seems there is a bug in "Clean and build", I recommend to use "Clean" and "Build" separately when you compile projects.
+
+When I use "Clean and build", I faced compile errors when there are dependent libraries which are added not recommended way (check [here](https://github.com/isir/greta/wiki/Pitfalls-for-Greta-development#add-dependent-module-as-a-java-project-not-jar-file) for the recommended way to add dependent modules).
+
 ## Known issues
 
 - No coding rule to organize architecture
