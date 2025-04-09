@@ -21,3 +21,16 @@ Since I observed that unstable behaviors of this function, I personaly recommend
 But please note by disabling this function, you need to wait longer when you launch "Modular.jar" application.
 
 ![image](https://github.com/user-attachments/assets/f57b0e26-47c8-4d62-b376-ac1d029a22c2)
+
+## Check TCP/IP port conflict
+
+Some libraries use TCP/IP communication within/between components.
+
+Before you establish new TCP/IP communications, you should check [[Communication-port-list]]
+
+## Known issues
+
+- No coding rule to organize architecture
+- Low documented modules
+- Things preventing Mac and Linux support: .bat files in some modules, OgrePlayer (.dll files)
+- Things preventing to upgrade to higher Java versions: external .dll files (for example, dll files used in OgrePlayer)
