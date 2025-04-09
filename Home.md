@@ -1,7 +1,5 @@
 # Greta: Embodied Conversational Agent
 
-[![Greta Agent](https://github.com/user-attachments/assets/d2908e0a-59f9-45fa-9f30-34c4af1d8aaa)](https://github.com/user-attachments/assets/d2908e0a-59f9-45fa-9f30-34c4af1d8aaa)
-
 ## Content of the wiki pages
 
 The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see at the sidebar on the right of this wiki is divided in 2 areas:
@@ -11,6 +9,7 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 ## Optional repository
 - [greta-lgpl](https://github.com/isir/greta-lgpl): the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
 - [greta-private-src](https://github.com/isir/greta-private-src): includes archived branches and credentials, limited access to ISIR Greta team members
+- [[Pitfalls for Greta development]]: pit-falls for developpers
 
 ## Demonstration
 
