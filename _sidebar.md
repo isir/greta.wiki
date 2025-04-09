@@ -18,8 +18,9 @@
 * Integration examples
   - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
   - [[IAVA for Adaptive Behavior Generation]]
-  - [[LLM DeepASR integration]]
-  - [[LLM DeepASR incremental integration]]
+  - [[Dialogue with LLM and DeepASR]]
+  - [[Dialogue with LLM and DeepASR incremental]]
+  - [[Dialogue with VAP turn management]]
 
 # Functionalities
 
