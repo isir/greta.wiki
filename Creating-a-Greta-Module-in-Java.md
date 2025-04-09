@@ -1,5 +1,7 @@
 ## How to add Greta modules
 
+**CAUTION: In addition to this page, you should also check [here](https://github.com/isir/greta/wiki/How-to-use-NetBeans-with-Greta#create-a-library)**
+
 The easiest way is to copy the folder "auxiliary/SampleModule" into a new folder (for exemple "auxiliary/**MyModule**").
 
 It contains two dummy modules that take input data from other module to forward it to the connected ones. They could for instance dynamically add data before forwarding it, or log it somwhere.
