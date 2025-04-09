@@ -34,6 +34,12 @@ It seems there is a bug in "Clean and build", I recommend to use "Clean" and "Bu
 
 When I use "Clean and build", I faced compile errors when there are dependent libraries which are added not recommended way (check [here](https://github.com/isir/greta/wiki/Pitfalls-for-Greta-development#add-dependent-module-as-a-java-project-not-jar-file) for the recommended way to add dependent modules).
 
+## When you create a new module, do not forget to change dist path
+
+You must change dist path to have appropriate relative locations to other modules in the Greta system.
+
+Please check [here](https://github.com/isir/greta/wiki/How-to-use-NetBeans-with-Greta#create-a-library) for the detail.
+
 ## Known issues
 
 - No coding rule to organize architecture
