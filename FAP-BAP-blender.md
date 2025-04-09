@@ -1,18 +1,23 @@
 ## FAP/BAP blender
 
-In order to use multiple behavior generators in parallel, we created FAP/BAP blenders
+In order to use multiple behavior generators in parallel, we created FAP/BAP blenders.
 
-## LipBlender
+- Since this modules assume the input signals are two, you need to cascade blenders to blender signals more than three.
+- When you connect modules, you need to specify the corresponding input node names (check the following screenshot as an example). 
+- You must assign different node name for each input signal otherwise it does not work properly. 
+- Please note that the names can be different for each blender. 
 
-xxx
+Greta has the following frame-level representations:
+- FAPFrame: frame-level representation of facial expressions
+- BAPFrame: frame-level representation of body expressions
 
-## FaceBlender
+For FAPFrame, we implemented the following blenders:
+- LipBlender
+- FaceBlender
 
-xxx
-
-## BodyBlender
-
-xxx
+For BAPFrame, we implemented the following blenders:
+- BodyBlender
 
 ## Screenshot
-![image](https://github.com/user-attachments/assets/c88173e0-d043-48e1-8792-86ac18b28613)
+
+![image](https://github.com/user-attachments/assets/44252a65-e689-4e01-b117-de462b492983)
