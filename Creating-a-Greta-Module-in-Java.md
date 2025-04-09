@@ -1,5 +1,6 @@
-The easiest way is to copy the folder "auxiliary/SampleModule" into a new folder (for exemple "auxiliary/**MyModule**").
+## How to add Greta modules
 
+The easiest way is to copy the folder "auxiliary/SampleModule" into a new folder (for exemple "auxiliary/**MyModule**").
 
 It contains two dummy modules that take input data from other module to forward it to the connected ones. They could for instance dynamically add data before forwarding it, or log it somwhere.
 
@@ -54,3 +55,6 @@ And tell where to find the library :
 	<depends lib_id="greta_intentions"/>			
 </lib>
 ```
+
+## Additional tips
+- [[Pitfalls-for-Greta-development]]
