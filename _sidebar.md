@@ -58,7 +58,6 @@
    - [Torso Editor](https://github.com/isir/greta/wiki/Torso-Editor-Interface)
    - [[Gesture Editor]]
    - [[Environment Editor]]
-* [[Communication port list]]
 
 ## Auxiliary functionalities
 
@@ -94,7 +93,8 @@
   - [[GretaUnity]]
   - [[Greta Furhat Interface]]
 
-# Preview functionality (only in dev branch)
+## Preview functionality (only in dev branch)
+
 * [[FAP/BAP blender]]
 * Automatic speech recognition (ASR)
   - [[DeepASR module]]
@@ -109,7 +109,8 @@
   - [[ASAP]]
   - [[MODIFF]]
 
-# Previous functionality (possibly it still works, but not supported anymore)
+## Previous functionality (possibly it still works, but not supported anymore)
+
 * [[Incrementality]]
 * [[Motion Capture to BAP values]]
 * [[Interruptions]]
@@ -126,3 +127,8 @@
   - [[Greta on smartphone project]]
 * Signals
   - [[Noise]]
+
+# Tips
+
+* [[Communication port list]]
+* [[Pitfalls for Greta development]]
