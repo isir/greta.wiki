@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Add dependent module as a java project, not .jar file
 
 You should add dependent module as a java project as long as possible. This controls compilation order.
