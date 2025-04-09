@@ -39,5 +39,4 @@ The Mistral module can be used to dialog with Mistral through Greta
 
 You can use a different model by modifying the model name in Mistral.py
 
-An example of demo integration of this module is available at [LLM DeepASR integration](https://github.com/isir/greta/wiki/LLM-DeepASR-integration)
-
+An example of demo integration of this module is available at [[Dialogue with LLM and DeepASR]]
