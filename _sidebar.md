@@ -19,7 +19,7 @@
   - [[ASR Flipper2.0 MeaningMiner Integration Demo]]
   - [[IAVA for Adaptive Behavior Generation]]
   - [[Dialogue with LLM and DeepASR]]
-  - [[Dialogue with LLM and DeepASR incremental]]
+  - [[Dialogue with incremental LLM and DeepASR]]
   - [[Dialogue with VAP turn management]]
 
 # Functionalities
