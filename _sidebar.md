@@ -131,7 +131,7 @@
 * [[Shore]]
 * [[Disco]]
 * [[Watson]]
-* [[Object node controller gaze]]
+* [[Object node controller]]
 * [[3D pose estimation from RGB camera through VAE (PFE-OpenPose-to-VAE-to-BVH)]]
 * [[HOW TO CREATE BEHAVIOR SET]]
 * [[Projects]]
