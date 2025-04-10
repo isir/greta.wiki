@@ -39,7 +39,10 @@ If you don't do it, you will have some (benign) error when creating a new class.
 # edit the file <code><myProject>/build.xml</code> :<br>insert (and check relative path !) :<br><code><import file="../../nbbuild.xml"/></code><br>/!\ it must be added before the line : <br><code><import file="nbproject/build-impl.xml"/></code>
 # edit the file <code><myProject>/nbproject/project.properties</code> :<br>add lines :
 ```ini
+# For stable compile for Greta project
 compile.on.save=true
+do.depend=true
+do.jar=true
 project.license=greta
 ```
 : change the values (and check relative path!):
@@ -59,7 +62,10 @@ javac.target=1.8
 # edit the file <code><myProject>/build.xml</code>:<br>insert (and check relative path !) :<br><code><import file="../../nbbuild.xml"/></code><br>/!\ it must be added before the line :<br><code><import file="nbproject/build-impl.xml"/></code>
 # edit the file <code><myProject>/nbproject/project.properties</code>:<br>add lines :
 ```ini
+# For stable compile for Greta project
 compile.on.save=true
+do.depend=true
+do.jar=true
 work.dir=../../bin
 project.license=greta
 ```
