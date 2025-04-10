@@ -28,6 +28,7 @@
 
 * [[Modular Application]]
   - [[Modular.xml]]
+
 * [[Basic Configuration]]
   - [[BehaviorRealizer]]
     - [[Keyframe Animation Pipeline]]
@@ -37,22 +38,29 @@
   - [[OGRE]]
     - [[Video Capture]]
   - [[Add Boundaries Automatically]]
+
 * FML/BML
   - [[From text to FML]]
   - [[BML]]
+
 * [[Signal]]
   - [[Gaze]]
     - [[Gaze behavior in a group]]
   - [[Gesture]]
   - [[Head, Shoulder and Torso]]
   - [[Rest Pose]]
+    - [[Rest pose setter]]
+    - [[Rest pose setter with feedback]]
+
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
+
 * [[Text-to-speech, TTS]]
    - [[CereProcTTS]]
    - [[MaryTTS]]
    - [[AzureTTS]]
+
 * Tools
    - [[FaceLibraryViewer]]
    - [Torso Editor](https://github.com/isir/greta/wiki/Torso-Editor-Interface)
@@ -62,6 +70,8 @@
 ## Auxiliary functionalities
 
 * [[Microphone]]
+
+* [[OSC]]
 
 * [[Idle-behavior]]
   - [[Blinking]]
@@ -120,6 +130,9 @@
 * [[TopicPlanner]]
 * [[Shore]]
 * [[Disco]]
+* [[Watson]]
+* [[Object node controller gaze]]
+* [[3D pose estimation from RGB camera through VAE (PFE-OpenPose-to-VAE-to-BVH)]]
 * [[HOW TO CREATE BEHAVIOR SET]]
 * [[Projects]]
   - [[My Presenting Avatar]]
