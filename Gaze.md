@@ -1,6 +1,7 @@
 (Original authors : M. Chollet & D. Simonetti)
 
 # Gaze
+
 Gaze is one of the nonverbal cues used by humans during interactions. It can be used to communicate, manage attention and so triggering in people social and cognitive process. It can help to facilitate the natural interaction between ECAs and the humans.
 
 In the Greta platform it is possible to use the gaze behavior. The gaze model built in the platform is based on the study of (Pejsa, Andrist, Gleicher, & Mutlu, 2015).
@@ -9,9 +10,9 @@ The gaze behavior is based on coordinated movements of the eyes, head, shoulder 
 
 The gaze behavior is performed by the agents based on commands received by FML or BML. To process the BML or FML command, the Environment module should be connected to the BehaviorRealizer. Instead of creating a connection, the environment is added as variable of the INIManager module so it is accessible from each other module. This allows to retrieve angles to the target. If it is not connected, the agent will not be able to process gazes with a target but only with offsetDirection and offsetAngles.
 
-How to control: check [commands](https://github.com/isir/greta/wiki/Gaze/_edit#commands) section
+How to control: check [commands](https://github.com/isir/greta/wiki/Gaze#commands) section
 
-Technical detail: check [details](https://github.com/isir/greta/wiki/Gaze/_edit#details) section
+Technical note: check [technical note](https://github.com/isir/greta/wiki/Gaze#technical-note) section
 
 # Commands
 
@@ -123,11 +124,13 @@ The offsetDirection and offsetAngle attributes are optional. However, if you wis
 The offsetDirection attribute should match one of the entries in the GazeDirection enumeration: RIGHT, LEFT, UP, DOWN, UPRIGHT, UPLEFT, DOWNLEFT, DOWNRIGHT.
 The offsetAngle should have a value in degrees.
 
-# Details
+# Technical note
 
 In BehaviorRealizer ->greta.core.behaviorrealizer.keyframegenerator there is the class GazeKeyFrameGenerator which will take care of everything concerning the gaze: direction of the eyes, the torso (divided into lower and upper torso) and the head.
 
 When you use "Target" attribute, the movements are generated according to the angles between the agent and the object.
+
+![image](https://github.com/user-attachments/assets/189ea327-bf6d-426e-9154-94453c51f067)
 
 To calculate the movement of the gaze and determine which parts of the body are involved, the algorithm relies on the values of the angles between the eyes/head/torso and the object to be gazed at: only the eyes move; then if the angle is >60° then the head follows; if the angle is >90° then the upper torso turns, and if the angle is >120° the lower torso also moves.
 
