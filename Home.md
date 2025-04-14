@@ -10,7 +10,6 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 ## Optional repository
 - [greta-lgpl](https://github.com/isir/greta-lgpl): the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
 - [greta-private-src](https://github.com/isir/greta-private-src): includes archived branches and credentials, limited access to ISIR Greta team members
-- [[Pitfalls for Greta development]]: pit-falls for developpers
 
 ## Demonstration
 
