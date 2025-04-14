@@ -15,7 +15,7 @@ Click on the block "GestureAnimatorEditor". At the bottom of the main window, yo
 
 ![image](https://user-images.githubusercontent.com/39828754/47734538-c5531280-dc6a-11e8-932a-9d7896b2b0ca.png)
 
-**Gestures** are **stored in** either default file called BehaviorRealizer/**gestuary.xml** or **character specific files** such as gestuary_camille.xml. You can edit gestures directly by changing the entries in these files or edit them with the GestureAnimationEditor. You can also browse the animations using the GestureAnimationEditor.
+**Gestures** are **stored in** either default file called BehaviorRealizer/**gestuary.xml** or **character specific files** such as `gestuary_camille.xml`. You can edit gestures directly by changing the entries in these files or edit them with the GestureAnimationEditor. You can also browse the animations using the GestureAnimationEditor.
 
 **Browsing gestures**:
 
