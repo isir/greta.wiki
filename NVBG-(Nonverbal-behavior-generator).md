@@ -9,12 +9,9 @@ NVBG is implemented in two different modules:
 
 For actual calculation process, please check the [detail](https://github.com/isir/greta/wiki/NVBG-(Nonverbal-behavior-generator)#details) section.
 
+_**CAUTION: currently, we only support English and French for NVBG**_
+
 ## How to use
-
-`Currently, we only support English and French. To see entire NVBG application component, you might need a higher and bigger resolution display.`
-
-![](https://github.com/isir/greta/blob/dev/pictures/NVBG_screenshot_1.png)
-![](https://github.com/isir/greta/blob/dev/pictures/NVBG_screenshot_2.png)
 
 1. Prepare NVBG-compatible FML file.
     * You can use bin\Examples\DemoFR\NVBG_MM_test.xml
@@ -172,6 +169,10 @@ becomes
 
 This is understandable in GRETA. This step is done just by looking in the mapping file for the name and type of equivalent animations in GRETA via a series of string.replace. 
 
+## Screenshot
+
+![](https://github.com/isir/greta/blob/dev/pictures/NVBG_screenshot_1.png)
+![](https://github.com/isir/greta/blob/dev/pictures/NVBG_screenshot_2.png)
 
 ## Citation
 Lee, Jina & Marsella, Stacy. (2006). Nonverbal Behavior Generator for Embodied Conversational Agents. 243-255. 10.1007/11821830_20. 
