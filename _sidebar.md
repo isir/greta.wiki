@@ -117,7 +117,7 @@
   - [[ASAP]]
   - [[MODIFF]]
 
-## Previous functionality (possibly it still works, but not supported anymore)
+## Previous functionality (it might work, but not supported anymore)
 
 * [[Incrementality]]
 * [[Motion Capture to BAP values]]
