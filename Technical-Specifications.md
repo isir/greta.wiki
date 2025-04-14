@@ -1,5 +1,12 @@
 ## List of contents
 
+- [Animation](https://github.com/isir/greta/wiki/Technical-Specifications/#animation)
+  - [Face](https://github.com/isir/greta/wiki/Technical-Specifications#face)
+  - [Body](https://github.com/isir/greta/wiki/Technical-Specifications#body)
+  - [Hand](https://github.com/isir/greta/wiki/Technical-Specifications#hand)
+  - [Body topology](https://github.com/isir/greta/wiki/Technical-Specifications#body-topology)
+- [Communication port](https://github.com/isir/greta/wiki/Technical-Specifications#communication-ports)
+- [Abbreviations](https://github.com/isir/greta/wiki/Technical-Specifications#abbreviations)
 
 ## Animation
 
@@ -7,25 +14,25 @@
 | -------- | ------- |
 | Coordinate system  | [MPEG-4 FBA](https://visagetechnologies.com/uploads/2012/08/MPEG-4FBAOverview.pdf) |
 
-## Face
+### Face
 
 | Component    | value |
 | -------- | ------- |
 | Number of parameters | 66 |
 
-## Body
+### Body
 
 | Component    | value |
 | -------- | ------- |
 | Number of parameters | 196 |
 
-## Hand
+### Hand
 
 | Component    | value |
 | -------- | ------- |
 | Digrees of freedom (for each hand) | 29 |
 
-## Body topology
+### Body topology
 
 ![image](https://github.com/user-attachments/assets/afd41d88-b749-4c40-b956-e865cc963c04)
 
