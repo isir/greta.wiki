@@ -142,5 +142,6 @@
 
 # Tips
 
-* [[Communication port list]]
+* [[Development guideline]]
 * [[Pitfalls for Greta development]]
+* [[Communication port list]]
