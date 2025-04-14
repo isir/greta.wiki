@@ -7,6 +7,8 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 * ***Functionalities***: in this section you will have more details about the modules of the platform, what are thier functionalities and how to use them
 * ***Tips***: in this section you will have useful information for development
 
+_**NOTICE: although we tried to make documentations for some previously developped modules, they might be still difficult to understand.**_
+
 ## Optional repository
 - [greta-lgpl](https://github.com/isir/greta-lgpl): the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
 - [greta-private-src](https://github.com/isir/greta-private-src): includes archived branches and credentials, limited access to ISIR Greta team members
