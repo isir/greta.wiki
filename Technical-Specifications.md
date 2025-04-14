@@ -54,6 +54,8 @@
 | CereProc lisence | `bin/Common/Data/CereProc`| not included in github |
 | Character .ini file | `bin/Common/Data/characters` | |
 | External library .jar file | `bin/Common/Lib/External` | |
+| Face gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/facelibrary.xml` | |
+| Body gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/gestuary_camille.xml` | |
 
 ## Abbreviations
 
