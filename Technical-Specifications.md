@@ -1,10 +1,6 @@
 ## List of contents
 
 - [Animation](https://github.com/isir/greta/wiki/Technical-Specifications/#animation)
-  - [Face](https://github.com/isir/greta/wiki/Technical-Specifications#face)
-  - [Body](https://github.com/isir/greta/wiki/Technical-Specifications#body)
-  - [Hand](https://github.com/isir/greta/wiki/Technical-Specifications#hand)
-  - [Body topology](https://github.com/isir/greta/wiki/Technical-Specifications#body-topology)
 - [Communication port](https://github.com/isir/greta/wiki/Technical-Specifications#communication-ports)
 - [Abbreviations](https://github.com/isir/greta/wiki/Technical-Specifications#abbreviations)
 
