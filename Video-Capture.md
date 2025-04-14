@@ -39,6 +39,8 @@ Once click on that button a record of Ogre window is started. The Button label w
 	<img alt="drawing" width="700" src="https://user-images.githubusercontent.com/39828750/57716892-43608f00-767a-11e9-971c-fc58243eb488.png">
 </p>
 
-To make the "FML Videos" button work it **is necessary connect CaptureController to the FMLFileReader** in order to send the file to this module that will process the FML and make it perform by the agent while the CaptureControl will record.
+This records Greta's animation while excuting the specified FML file. 
+
+To make the "FML Videos" button work, it is necessary connect CaptureController to the FMLFileReader in order to send the file to this module that will process the FML and make it perform by the agent while the CaptureControl will record.
 
 This button allows to do the same thing of the previous one. The difference is that, instead of run manually the FML during the recording, the user can select a folder where the FML files are stored and create a video for each oner. Once select the folder, the user can click the button "FML Videos" and, one at time, the FMLs are read, run, recorded and finally stored in the same folder where the FML files are taken.
