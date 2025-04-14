@@ -7,7 +7,7 @@ NVBG is implemented in two different modules:
 * Signals
 * FML File Reader
 
-For actual calculation process, please check the [detail](https://github.com/isir/greta/wiki/NVBG-(Nonverbal-behavior-generator)#details) section.
+For more details, please check the [detail](https://github.com/isir/greta/wiki/NVBG-(Nonverbal-behavior-generator)#details) section.
 
 _**CAUTION: currently, we only support English and French for NVBG**_
 
