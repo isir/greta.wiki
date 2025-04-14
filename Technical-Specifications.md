@@ -12,24 +12,9 @@
 
 | Component    | value |
 | -------- | ------- |
-| Coordinate system  | [MPEG-4 FBA](https://visagetechnologies.com/uploads/2012/08/MPEG-4FBAOverview.pdf) |
-
-### Face
-
-| Component    | value |
-| -------- | ------- |
-| Number of parameters | 66 |
-
-### Body
-
-| Component    | value |
-| -------- | ------- |
-| Number of parameters | 196 |
-
-### Hand
-
-| Component    | value |
-| -------- | ------- |
+| Face-body coordinate system  | [MPEG-4 FBA](https://visagetechnologies.com/uploads/2012/08/MPEG-4FBAOverview.pdf) |
+| Number of face parameters | 66 |
+| Number of body parameters | 196 |
 | Digrees of freedom (for each hand) | 29 |
 
 ### Body topology
