@@ -145,4 +145,3 @@
 * [[Development guideline]]
 * [[Pitfalls for Greta development]]
 * [[Technical Specifications]]
-  - [[Communication port list]]
