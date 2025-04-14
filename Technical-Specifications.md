@@ -2,6 +2,7 @@
 
 - [Animation](https://github.com/isir/greta/wiki/Technical-Specifications/#animation)
 - [Communication port](https://github.com/isir/greta/wiki/Technical-Specifications#communication-ports)
+- [Path](https://github.com/isir/greta/wiki/Technical-Specifications/#path)
 - [Abbreviations](https://github.com/isir/greta/wiki/Technical-Specifications#abbreviations)
 
 ## Animation
@@ -40,12 +41,27 @@
 | 50201   | RealTimePipeFinal.py - "MICounselorIncrementalDA - Drinking.py"      | MODIFF, ExternalTensorClient for DA, server2                    |
 | 61616  | Broker.java - any                         | ActiveMQ                                  |
 
+## Path
+
+| Component    | value | comment |
+| -------- | ------- | ------- |
+| FML/BML files | `bin/Examples` | |
+| Configurations | `bin/Configurations` | |
+| Python files | `bin/Common/Data` (`bin/Scripts` for ASAP module) | |
+| Batch files | `bin/Common/Data` | |
+| NVBG | `bin/NVBG` | |
+| charniak parser for NVBG | `bin/charniak` | |
+| CereProc lisence | `bin/Common/Data/CereProc`| not included in github |
+| Character .ini file | `bin/Common/Data/characters` | |
+| External library .jar file | `bin/Common/Lib/External` | |
+
 ## Abbreviations
 
 | Abbreviation | full name | comment |
 | -------- | ------- | ------- |
-| FAP | face animation parameter | from MPEG-4 FBA |
 | BAP | body animation parameter | from MPEG-4 FBA |
-| MODIFF-MI | | adaptive facial expression |
+| FAP | face animation parameter | from MPEG-4 FBA |
+| NVBG | nonverbal behavior generator | module for gesture generation |
 | MI | motivational interview | |
 | MM | meaning miner | module for gesture generation |
+| MODIFF-MI | | adaptive facial expression |
