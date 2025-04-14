@@ -24,7 +24,9 @@ With this approach, one can select an item or agent from the list, send it with 
 
 # Scripts in GRETA_UNITY :
 
-- Event Receiver: this Script(component) will allow you to receive messages from GRETA on a specific port at a specific address. There are two modules in - Unity: one to receive messages in String form (the name of the object or agent to look at) and another that will handle a vector3(x,y,z) to look at a point in space. Each Character must have its own eventReceiver
+- Event Receiver: this Script(component) will allow you to receive messages from GRETA on a specific port at a specific address. There are two modules in Unity: 
+  - module to receive messages in String form (the name of the object or agent to look at)
+  - module that will handle a vector3(x,y,z) to look at a point in space. Each Character must have its own eventReceiver
 - OSCNE: it is a Script associated with the Scene object which is in charge of sending the list of observable objects/agents in the Scene. To find these objects we browse the set of "children" of the Scene object and we store in a list the objects whose name starts with # (for example #Paul, #tomato) 
 
 
