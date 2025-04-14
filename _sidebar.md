@@ -71,8 +71,6 @@
 
 * [[Microphone]]
 
-* [[OSC]]
-
 * [[Idle-behavior]]
   - [[Blinking]]
   - [[Microsaccade]]
@@ -132,6 +130,7 @@
 * [[Disco]]
 * [[Watson]]
 * [[Object node controller]]
+* [[OSC communication for Unity]]
 * [[3D pose estimation from RGB camera through VAE (PFE-OpenPose-to-VAE-to-BVH)]]
 * [[HOW TO CREATE BEHAVIOR SET]]
 * [[Projects]]
