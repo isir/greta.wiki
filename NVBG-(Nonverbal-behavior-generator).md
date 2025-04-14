@@ -17,11 +17,11 @@ For actual calculation process, please check the [detail](https://github.com/isi
 ![](https://github.com/isir/greta/blob/dev/pictures/NVBG_screenshot_2.png)
 
 1. Prepare NVBG-compatible FML file.
-> * You can use bin\Examples\DemoFR\NVBG_MM_test.xml
-> * Each FML file only accept single sentence at a time.
-> * Required to insert time marker tags (e.g. <tm id="tm1"/>) starting from tm1 (not tm0) before, after, and between each words.
-> * Required to insert a boundary tag covering entire time markers (e.g. if you have 10 words and 11 time markers, it should be <boundary type="LL" id="b1" start="s1:tm1" end="s1:tm11">)
-> * These time marker tags, boundary tags, and speech text should be inside of speech section (in-between <speech> and </speech>), which should be inside of the BML section (srounded by <bml> and </bml> tags)
+    * You can use bin\Examples\DemoFR\NVBG_MM_test.xml
+    * Each FML file only accept single sentence at a time.
+    * Required to insert time marker tags (e.g. <tm id="tm1"/>) starting from tm1 (not tm0) before, after, and between each words.
+    * Required to insert a boundary tag covering entire time markers (e.g. if you have 10 words and 11 time markers, it should be <boundary type="LL" id="b1" start="s1:tm1" end="s1:tm11">)
+    * These time marker tags, boundary tags, and speech text should be inside of speech section (in-between <speech> and </speech>), which should be inside of the BML section (srounded by <bml> and </bml> tags)
 
 2. Launch Modular application and load "bin\Configurations\Greta\Greta - NVBG_MM_test_configuration.xml".
 
@@ -41,21 +41,19 @@ For actual calculation process, please check the [detail](https://github.com/isi
 
 * Gestures are selected and generated randomly based on gesture generation rules defined in the following setup files.
 
-> NVBG init file
-> - Specifying NVBG setup files.
-> - Path: bin\NVBG\data\nvbg-toolkit\Brad.ini (English version) or bin\NVBG\data\nvbg-toolkit\Brad_FR.ini (French version)
->
-> NVBG rule file
-> - Specifying keywords and corresponding gesture(or posture) names.
-> - Path: bin\NVBG\data\nvbg-toolkit\rule_input_ChrBrad.xml
->
-> NVBG-Greta geture name mapping file
-> - Mapping gesture name between names in NVBG and names in Greta.
-> - Path: bin\mapping_file.txt
-
-> If you want to modify further, you might need to modify following setup files, which I don't know much about its functionarity.
-> - Path: bin\NVBG\data\nvbg-toolkit\NVBG_transform.xml
-> - Path: bin\NVBG\data\nvbg-toolkit\saliency_map_init_brad.xml
+  * NVBG init file
+    - Specifying NVBG setup files.
+    - Path: bin\NVBG\data\nvbg-toolkit\Brad.ini (English version) or bin\NVBG\data\nvbg-toolkit\Brad_FR.ini (French version)
+  * NVBG rule file
+    - Specifying keywords and corresponding gesture(or posture) names.
+    - Path: bin\NVBG\data\nvbg-toolkit\rule_input_ChrBrad.xml
+  * NVBG-Greta geture name mapping file
+    - Mapping gesture name between names in NVBG and names in Greta.
+    - Path: bin\mapping_file.txt
+  
+* If you want to modify further, you might need to modify following setup files, which I don't know much about its functionarity.
+  * Path: bin\NVBG\data\nvbg-toolkit\NVBG_transform.xml
+  * Path: bin\NVBG\data\nvbg-toolkit\saliency_map_init_brad.xml
 
 ## Launch NVBG
 From the Planner or the BML File Reader , GRETA will launch NVBG and the Charniak Parser 
