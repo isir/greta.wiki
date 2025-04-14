@@ -9,14 +9,14 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 
 _**NOTICE: although we tried to make documentations for some previously developped modules, they might be still difficult to understand.**_
 
-## Optional repository
-- [greta-lgpl](https://github.com/isir/greta-lgpl): the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
-- [greta-private-src](https://github.com/isir/greta-private-src): includes archived branches and credentials, limited access to ISIR Greta team members
-
 ## Demonstration
 
 1. [Demo video](https://user-images.githubusercontent.com/49474878/132516042-2bdfc9a5-8414-4589-88fd-bf3186221f43.mp4)
 2. [Slides on functionalities and video (Jan 2025)](https://drive.google.com/drive/folders/1NP0qg26Ro5nJN6Eft1ZpDutv16-gxils?usp=drive_link)
+
+## Optional repository
+- [greta-lgpl](https://github.com/isir/greta-lgpl): the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
+- [greta-private-src](https://github.com/isir/greta-private-src): includes archived branches and credentials, limited access to ISIR Greta team members
 
 ## What is Greta
 
