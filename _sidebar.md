@@ -144,5 +144,5 @@
 
 * [[Naming policy]]
 * [[Technical showcase]]
-* [[Pitfalls for Greta development]]
 * [[Technical Specifications]]
+* [[Pitfalls for Greta development]]
