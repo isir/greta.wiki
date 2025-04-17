@@ -18,7 +18,9 @@ How to find this function:
 
 Since I observed that unstable behaviors of this function, I personaly recommend not to enable this function. 
 
-But please note by disabling this function, you need to wait longer when you launch "Modular.jar" application.
+But please note that, by disabling this function, you need to wait longer when you launch "Modular.jar" application.
+
+When you really want to decrease the compilation time, you can enable "Compile on Save" and "Track Java Dependencies" together. You need to change them for all the modules. If you mix two of them, Greta will be very unstable. 
 
 ![image](https://github.com/user-attachments/assets/f57b0e26-47c8-4d62-b376-ac1d029a22c2)
 
