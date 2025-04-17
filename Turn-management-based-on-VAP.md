@@ -47,6 +47,7 @@ Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Mana
 - For more details, please check the following sources
   - Microphone java project at [auxiliary/Microphone](https://github.com/isir/greta/tree/master/auxiliary/Microphone)
   - Python source code at [bin/Common/Data/microphone](https://github.com/isir/greta/tree/master/bin/Common/Data/microphone)
+- Loading agent speech on time: https://github.com/isir/greta/wiki/Technical-showcase#load-audio-using-feedback
 
 # License for pretrained models
 
