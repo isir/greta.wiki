@@ -142,6 +142,7 @@
 
 # Tips
 
+* [[Development guideline]]
 * [[Naming policy]]
 * [[Technical showcase]]
 * [[Technical Specifications]]
