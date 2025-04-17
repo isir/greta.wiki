@@ -1,6 +1,6 @@
 ## How to capture agent speech audio on time
 
-Since Greta doesn't have realtime audio interface, we need to have another technique.
+Since Greta doesn't have realtime audio interface, we need to use some tricky techniques.
 
 ### Load audio using feedback
 
@@ -13,3 +13,9 @@ In this section, I explains an implementation example in [[Turn-management based
 5. The `agentAudio` loads audio chunk when `get()` method is called until "end" callback is received, which is sent by the the Feedbacks module.
 6. When "end" callback is received, "agent_speaking_state" multiprocess-shared object becomes `False`.
 7. If agent is not speaking, `agentAudio` extend the audio chunk with blank sequence with 0 values.
+
+### Receive audio signal through CaptureController
+
+Although I have not checked it yet, I saw possible candidate implementation, which might be able to send audio signal to others at [CaptureController](https://github.com/isir/greta/wiki/Video-Capture#capturecontroller). You might be able to use it as an alternative. 
+
+But note that, if you want to use it, you might need to implement server-client communication by yourself.
