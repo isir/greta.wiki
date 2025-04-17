@@ -19,3 +19,13 @@ In this section, I explains an implementation example in [[Turn-management based
 Although I have not checked it yet, I saw possible candidate implementation, which might be able to send audio signal to others at [CaptureController](https://github.com/isir/greta/wiki/Video-Capture#capturecontroller). You might be able to use it as an alternative. 
 
 But note that, if you want to use it, you might need to implement server-client communication by yourself.
+
+## How to integrate neural networks working real-time
+
+### Case1: [[MODIFF]]
+
+MODIFF is a diffusion-based facial expression generation model. It takes interlocutor's facial action units from OpenFace and agent's ones as input and output agent's facial action units in the next time step. It uses previous output of the model itself as one of the input.
+
+### Case2: [[Turn management based on VAP]]
+
+The VAP model predicts upcoming turn-taking behaviors (turn-shift, backchannel, etc.) from previous audio and facial image of user/agent. 
