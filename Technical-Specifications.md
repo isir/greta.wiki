@@ -3,7 +3,7 @@
 - [Animation](https://github.com/isir/greta/wiki/Technical-Specifications/#animation)
 - [Communication port](https://github.com/isir/greta/wiki/Technical-Specifications#communication-ports)
 - [Path](https://github.com/isir/greta/wiki/Technical-Specifications/#path)
-- [Name correspondence between Greta modules and Java projects](https://github.com/isir/greta/wiki/Technical-Specifications#correspondence-between-greta-modules-and-java-projects)
+- [Name correspondence between Greta modules and Java projects](https://github.com/isir/greta/wiki/Technical-Specifications#name-correspondence-between-greta-modules-and-java-projects)
 - [Abbreviations](https://github.com/isir/greta/wiki/Technical-Specifications#abbreviations)
 
 ## Animation
