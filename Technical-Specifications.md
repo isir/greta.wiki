@@ -3,7 +3,7 @@
 - [Animation](https://github.com/isir/greta/wiki/Technical-Specifications/#animation)
 - [Communication port](https://github.com/isir/greta/wiki/Technical-Specifications#communication-ports)
 - [Path](https://github.com/isir/greta/wiki/Technical-Specifications/#path)
-- [Correspondence between Greta modules and Java projects](https://github.com/isir/greta/wiki/Technical-Specifications#correspondence-between-greta-modules-and-java-projects)
+- [Name correspondence between Greta modules and Java projects](https://github.com/isir/greta/wiki/Technical-Specifications#correspondence-between-greta-modules-and-java-projects)
 - [Abbreviations](https://github.com/isir/greta/wiki/Technical-Specifications#abbreviations)
 
 ## Animation
@@ -58,7 +58,7 @@
 | Face gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/facelibrary.xml` | |
 | Body gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/gestuary_camille.xml` | |
 
-## Correspondence between Greta modules and Java projects
+## Name correspondence between Greta modules and Java projects
 | Menu group in Modular | Greta module in Modular | Java project | comment |
 | -------- | -------- | ------- | ------- |
 | Animation Filters - Face | Face Blender | MPEG4 | |
