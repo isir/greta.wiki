@@ -62,14 +62,21 @@
 | Greta module    | Java project | comment |
 | -------- | ------- | ------- |
 | Modular | Modular | |
-| Behavior Planner | BehaviorPlanner |
-| Behavior Realizer | BehaviorRealizer |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Behavior Planner | BehaviorPlanner | |
+| Behavior Realizer | BehaviorRealizer | |
+| FML File Reader | Intentions | |
+| BML File Reader | Signals | |
+| MM FML File Reader | MeaningMiner | |
+| Face Blender | MPEG4 | |
+| Lip Blender | MPEG4 | |
+| Body Blender | MPEG4 | |
+| Capture Controller | OgrePlayer | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
 ## Abbreviations
 
 | Abbreviation | full name | comment |
