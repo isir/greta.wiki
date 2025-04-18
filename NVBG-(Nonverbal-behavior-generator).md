@@ -16,9 +16,9 @@ _**CAUTION: currently, we only support English and French for NVBG**_
 1. Prepare NVBG-compatible FML file.
     * You can use bin\Examples\DemoFR\NVBG_MM_test.xml
     * Each FML file only accept single sentence at a time.
-    * Required to insert time marker tags (e.g. <tm id="tm1"/>) starting from tm1 (not tm0) before, after, and between each words.
-    * Required to insert a boundary tag covering entire time markers (e.g. if you have 10 words and 11 time markers, it should be <boundary type="LL" id="b1" start="s1:tm1" end="s1:tm11">)
-    * These time marker tags, boundary tags, and speech text should be inside of speech section (in-between <speech> and </speech>), which should be inside of the BML section (srounded by <bml> and </bml> tags)
+    * Required to insert time marker tags (e.g. `<tm id="tm1"/>`) starting from tm1 (not tm0) before, after, and between each words.
+    * Required to insert a boundary tag covering entire time markers (e.g. if you have 10 words and 11 time markers, it should be `<boundary type="LL" id="b1" start="s1:tm1" end="s1:tm11">)`
+    * These time marker tags, boundary tags, and speech text should be inside of speech section (in-between `<speech>` and `</speech>`), which should be inside of the BML section (srounded by `<bml>` and `</bml>` tags)
 
 2. Launch Modular application and load "bin\Configurations\Greta\Greta - NVBG_MM_test_configuration.xml".
 
@@ -71,7 +71,7 @@ The parser is launched just after the launch of NVBG, it will parse the speech a
 
 From the Planner or the BML File Reader , GRETA will launch NVBG and the Charniak Parser and send to it the speech as vrExpress Message, then NVBG will send back the encrypted response  of the treatement that will contain some <animation> tags that will be decrypted.Those elements contain the gesture that NVBG found for SmartBody. 
 
-We now need to convert the tags "animation" to the tag <gesture> which is understandable by GRETA , to add the type of the gesture (i.e beat etc..), to change the gesture name using the mapping file (i.e NVBGBeatLow->GRETABeatLow) 
+We now need to convert the tags "animation" to the tag `<gesture>` which is understandable by GRETA , to add the type of the gesture (i.e beat etc..), to change the gesture name using the mapping file (i.e NVBGBeatLow->GRETABeatLow) 
 
 The mapping file contains a the NVBG gestures, GRETA gestures and the type of the latter. Each line contains a NVBG Gesture and its version made in GRETA 
 The type is stocked in another mapping file which will map the type of NVBG Gestures and GRETA Gesture.
