@@ -59,23 +59,34 @@
 | Body gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/gestuary_camille.xml` | |
 
 ## Correspondence between Greta modules and Java projects
-| Greta module    | Java project | comment |
-| -------- | ------- | ------- |
-| Modular | Modular | |
-| Behavior Planner | BehaviorPlanner | |
-| Behavior Realizer | BehaviorRealizer | |
-| FML File Reader | Intentions | |
-| BML File Reader | Signals | |
-| MM FML File Reader | MeaningMiner | |
-| Face Blender | MPEG4 | |
-| Lip Blender | MPEG4 | |
-| Body Blender | MPEG4 | |
-| Capture Controller | OgrePlayer | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Menu group in Modular | Greta module in Modular | Java project | comment |
+| -------- | -------- | ------- | ------- |
+| Animation Filters - Face | Face Blender | MPEG4 | |
+| Animation Filters - Face | Lip Blender | MPEG4 | |
+| Animation Filters - Body | Body Blender | MPEG4 | |
+| Player | Capture Controller | OgrePlayer | |
+| Planners | Behavior Planner | BehaviorPlanner | |
+| Realizers | Behavior Realizer | BehaviorRealizer | |
+| Inputs | FML File Reader | Intentions | |
+| Inputs | BML File Reader | Signals | |
+| Inputs | Body Head Noise | BodyAnimationPerformer | |
+| Inputs - Meaning Miner | MM FML File Reader | MeaningMiner | |
+| Inputs | MODIFF | MODIFF | |
+| Inputs | Rest_Pose_Setter | Signals | |
+| Outputs | Audio File Writer | Util | |
+| Outputs | FML File Writer | Intentions | |
+| Outputs | BML File Writer | Signals | |
+| Outputs | FAP File Writer | MPEG4 | |
+| Outputs | BAP File Writer | MPEG4 | |
+| Tools | FML Editor | Editors | |
+| Tools | BML Editor | Editors | |
+| Tools | Gesture Animation Editor | Editors | |
+| Tools | Hand Shape Editor | Editors | |
+| Tools | Face Library Viewer | Editors | class name in the Java project is `FaceLibraryEditor` |
+| Network Connections | Greta Furhat Interface | GretaFurhatInterface | |
+| Dialogue - LLM | Mistral | LLM | |
+| Dialogue - DeepASR | DeepGram | DeepASR | |
+| Dialogue - TurnManagement | TurnManagement | TurnManagement | |
 
 If you cannot find what you want here, you can find it with the following steps:
 1. Open `bin\Modular.xml`
