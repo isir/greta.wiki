@@ -145,5 +145,6 @@
 * [[Development guideline]]
 * [[Naming policy]]
 * [[Technical showcase]]
+* [[Technical challenges]]
 * [[Technical Specifications]]
 * [[Pitfalls for Greta development]]
