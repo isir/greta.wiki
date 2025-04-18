@@ -77,6 +77,14 @@
 | | | |
 | | | |
 
+If you cannot find what you want here, you can find it with the following steps:
+1. Open `bin\Modular.xml`
+2. Check `<item module="XXX" name="YYY" />` entry of your target module in `<menu>` block
+3. Search `<module name="XXX" style="ZZZ">` block by the module name
+4. Check the object class path from `<object class="greta.CCC.CCC..." lib_id="LLL">`
+5. Search the library definition with the key `lib id="LLL"`
+6. From the `<lib id="LLL" path="PPP">`, the path is the project you should check in the Netbeans
+
 ## Abbreviations
 
 | Abbreviation | full name | comment |
