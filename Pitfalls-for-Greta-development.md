@@ -45,5 +45,3 @@ Please check [here](https://github.com/isir/greta/wiki/How-to-use-NetBeans-with-
 ## Known issues
 
 - There are many low documented modules
-- Things preventing Mac and Linux support: .bat files in some modules, OgrePlayer (.dll files)
-- Things preventing to upgrade to higher Java versions: external .dll files (for example, dll files used in OgrePlayer)
