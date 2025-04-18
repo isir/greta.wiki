@@ -3,6 +3,7 @@
 - [Animation](https://github.com/isir/greta/wiki/Technical-Specifications/#animation)
 - [Communication port](https://github.com/isir/greta/wiki/Technical-Specifications#communication-ports)
 - [Path](https://github.com/isir/greta/wiki/Technical-Specifications/#path)
+- [Correspondence between Greta modules and Java projects](https://github.com/isir/greta/wiki/Technical-Specifications#correspondence-between-greta-modules-and-java-projects)
 - [Abbreviations](https://github.com/isir/greta/wiki/Technical-Specifications#abbreviations)
 
 ## Animation
@@ -56,6 +57,11 @@
 | External library .jar file | `bin/Common/Lib/External` | |
 | Face gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/facelibrary.xml` | |
 | Body gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/gestuary_camille.xml` | |
+
+## Correspondence between Greta modules and Java projects
+| Component    | value | comment |
+| -------- | ------- | ------- |
+| FML/BML files | `bin/Examples` | |
 
 ## Abbreviations
 
