@@ -59,10 +59,17 @@
 | Body gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/gestuary_camille.xml` | |
 
 ## Correspondence between Greta modules and Java projects
-| Component    | value | comment |
+| Greta module    | Java project | comment |
 | -------- | ------- | ------- |
-| FML/BML files | `bin/Examples` | |
-
+| Modular | Modular | |
+| Behavior Planner | BehaviorPlanner |
+| Behavior Realizer | BehaviorRealizer |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 ## Abbreviations
 
 | Abbreviation | full name | comment |
