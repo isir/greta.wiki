@@ -1,5 +1,35 @@
 # Processing flow and synchronization in Greta
 
+## Processing flow
+
+Basically, you can connect as you want as long as the input signal type is compatible and the connection is defined in `bin/Modular.xml`. 
+
+For the process from `SpeechKeyframe` to `PhonemSequence` and `Audio` (Text-to-speech process) inside the `BehaviorRealizer`, refer [TTS process](https://github.com/isir/greta/wiki/Technical-showcase#tts) section
+
+| Step | Module name    | Input | Output | Module example |
+| -------- | -------- | ------- | ------- | ------- |
+| 1 | IntentionEmitter | FML | Intention | FML File Reader, Mistral |
+| 2 | BehaviorPlanner | Intention | Signal | Behavior Planner |
+| 3 | BehaviorRealizer | BML, Signal | Keyframe | Behavior Realizer |
+| -------- | -------- | ------- | ------- | ------- |
+| 4-1 | AnimationKeyframePerformer | Gesture/Head/Shoulder/TorsoKeyframe | BAPFrame | |
+| 4-2 | LipModel | PhonemSequence (nearly equal to phoneme keyframe) | FAPFrame | |
+| -------- | -------- | ------- | ------- | ------- |
+| 4-3-1 | FaceKeyframePerformer | AUKeyFrame | AUAPFrame | |
+| 4-3-2 | SimpleAUPerformer | AUAPFrame | FAPFrame | |
+| -------- | -------- | ------- | ------- | ------- |
+| 5 | FAPFrame/BAPFrame/Audio Performer | FAPFrame, BAPFrame, Audio | | MPEG4 Animatable |
+
+## TTS
+
+TBA
+
+- temporizer.temporize(list of signals including SpeechSignal(extention of Speech))
+- Inside temporizer, call TTS by SpeechSignal(extention of Speech).schedule() to convert SpeechSignal to PhonemSequence and Audio
+
+
+## Synchronization
+
 XXX
 
 # How to capture agent speech audio on time
