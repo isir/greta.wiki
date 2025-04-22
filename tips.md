@@ -1,0 +1,1 @@
+The contents moved to "For developpers" section on the side bar of the [main wiki page](https://github.com/isir/greta/wiki).
