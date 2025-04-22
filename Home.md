@@ -24,9 +24,9 @@ _**NOTICE: although we tried to make documentations for some previously developp
 
 Two standard XML languages FML and BML allows the user to define her communicative intentions and behaviours based on standard architecture.
 
-For architecture detail (FML, BML, SAIBA architecture):
-- https://doi.org/10.1007/11821830_17
-- https://scholar.google.com/scholar_url?url=https://www.academia.edu/download/51949075/w16.pdf%23page%3D13&hl=en&sa=T&oi=gsb-gga&ct=res&cd=0&d=14132882964660174058&ei=-fl7Z5ufKtXEy9YPhYqRoAY&scisig=AFWwaebbuUf7wJClz7itk5NNB4DdSAIBA
+For architecture detail:
+- [Core (SAIBA, FML, BML)](https://doi.org/10.1007/11821830_17)
+- [Realtive behavior (outdated, for reference use only, not supported anymore)](https://scholar.google.com/scholar_url?url=https://www.academia.edu/download/51949075/w16.pdf%23page%3D13&hl=en&sa=T&oi=gsb-gga&ct=res&cd=0&d=14132882964660174058&ei=-fl7Z5ufKtXEy9YPhYqRoAY&scisig=AFWwaebbuUf7wJClz7itk5NNB4DdSAIBA)
 
 Greta can be used with different external TTS softwares. Currently she can speak various languages: English, Italian, French, German, Swedish and Polish.
 
