@@ -1,3 +1,7 @@
+# Processing flow and synchronization in Greta
+
+XXX
+
 # How to capture agent speech audio on time
 
 Since Greta doesn't have realtime audio interface, we need to use some tricky techniques.
@@ -20,16 +24,6 @@ Although I have not checked it yet, I saw possible candidate implementation, whi
 
 But note that, if you want to use it, you might need to implement server-client communication by yourself.
 
-# How to integrate neural networks working real-time
-
-### Case1: [[MODIFF]]
-
-MODIFF is a diffusion-based facial expression generation model. It takes interlocutor's facial action units from OpenFace and agent's ones as input and output agent's facial action units in the next time step. It uses previous output of the model itself as one of the input.
-
-### Case2: [[Turn management based on VAP]]
-
-The VAP model predicts upcoming turn-taking behaviors (turn-shift, backchannel, etc.) from previous audio and facial image of user/agent. 
-
 # Python integration
 
 Although Greta is Java-based platform, you might want to use Python-based program to integrate machine learning models.
@@ -44,3 +38,14 @@ The abstract usage is the following:
 
 ### How to ensure termination of sub-process/sub-thread written in Python
 
+XXX
+
+# How to integrate neural networks working real-time
+
+### Case1: [[MODIFF]]
+
+MODIFF is a diffusion-based facial expression generation model. It takes interlocutor's facial action units from OpenFace and agent's ones as input and output agent's facial action units in the next time step. It uses previous output of the model itself as one of the input.
+
+### Case2: [[Turn management based on VAP]]
+
+The VAP model predicts upcoming turn-taking behaviors (turn-shift, backchannel, etc.) from previous audio and facial image of user/agent. 
