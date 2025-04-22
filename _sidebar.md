@@ -4,7 +4,7 @@
 
 ## Basics
 
-* [Greta Architecture](https://github.com/isir/greta/wiki/Greta-Architecture)
+* [[What is Greta]]
 * [[Quick start]]
 
 ## Advanced
