@@ -1,4 +1,4 @@
-## How to capture agent speech audio on time
+# How to capture agent speech audio on time
 
 Since Greta doesn't have realtime audio interface, we need to use some tricky techniques.
 
@@ -20,7 +20,7 @@ Although I have not checked it yet, I saw possible candidate implementation, whi
 
 But note that, if you want to use it, you might need to implement server-client communication by yourself.
 
-## How to integrate neural networks working real-time
+# How to integrate neural networks working real-time
 
 ### Case1: [[MODIFF]]
 
@@ -29,3 +29,18 @@ MODIFF is a diffusion-based facial expression generation model. It takes interlo
 ### Case2: [[Turn management based on VAP]]
 
 The VAP model predicts upcoming turn-taking behaviors (turn-shift, backchannel, etc.) from previous audio and facial image of user/agent. 
+
+# Python integration
+
+Although Greta is Java-based platform, you might want to use Python-based program to integrate machine learning models.
+
+### How to call them from Greta Java platform
+
+To prevent Python environment contamination, we should use independent conda environment for each module integration. To call programs on the conda environment, we recommend to use Windows BATCH file from the Java platform.
+
+The abstract usage is the following:
+1. xxx
+2. yyy
+
+### How to ensure termination of sub-process/sub-thread written in Python
+
