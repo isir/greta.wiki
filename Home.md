@@ -5,7 +5,6 @@
 The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see at the sidebar on the right of this wiki is divided in the following areas:
 * ***Getting started with Greta***: here you will find tutorials about how install the platform and getting start with it. It will give you a guide in the installation's steps and also examples to how use the platform, generate gestures, facial expressions, hand shapes and instances for interacion
 * ***Functionalities***: in this section you will have more details about the modules of the platform, what are thier functionalities and how to use them
-* ***Tips***: in this section you will have useful information for development
 
 _**NOTICE: although we tried to make documentations for some previously developped modules, they might be still difficult to understand.**_
 
