@@ -22,6 +22,15 @@
   - [[Dialogue with incremental LLM and DeepASR]]
   - [[Dialogue with VAP turn management]]
 
+## For developpers
+
+* [[Development guideline]]
+* [[Naming policy]]
+* [[Technical showcase]]
+* [[Technical challenges]]
+* [[Technical Specifications]]
+* [[Pitfalls for Greta development]]
+
 # Functionalities
 
 ## Core functionality
@@ -142,9 +151,4 @@
 
 # Tips
 
-* [[Development guideline]]
-* [[Naming policy]]
-* [[Technical showcase]]
-* [[Technical challenges]]
-* [[Technical Specifications]]
-* [[Pitfalls for Greta development]]
+* [[tips]]
