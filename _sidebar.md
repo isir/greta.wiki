@@ -4,7 +4,6 @@
 
 ## Basics
 
-* [[SAIBA framework]]
 * [Greta Architecture](https://github.com/isir/greta/wiki/Greta-Architecture)
 * [[Quick start]]
 
