@@ -5,3 +5,11 @@
   - you **should** create new wiki pages
   - add them in the sidebar in the wiki
   - **update** `README.md` in the project root directory.
+- Do not forget to update version information
+  - version should be in the format of `v[MAJOR].[MINOR].[PATCH]`
+    - `MAJOR`: large architecture updates
+    - `MINOR`: small updates (e.g., add new modules)
+    - `PATCH`: bug fixes
+  - Update the following files
+    - `VERSION` file in the repo root directory
+    - repository tag to the release commit
