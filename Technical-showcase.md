@@ -34,8 +34,8 @@ Based on the timing information of `PhonemSequence` and `Audio` objects, Greta m
 2. The signals are converted to keyframes by keyframe generators. 
 3. Those keyframes are re-ordered in the order of time markers. 
 4. `KeyframePerformer.performKeyframes()` is called for each modality.
-5. while processing the `KeyframePerformer.performKeyframes()`, those keyframe information (id, absolute start time, absolute end time) is also sent to `CallbackSender` which controls callback emission timing (e.g., callback telling agent's speech start and end). 
-6. TBD
+5. While processing the `KeyframePerformer.performKeyframes()`, those keyframe information (id, absolute start time, absolute end time) is also sent to `CallbackSender` which controls callback emission timing (e.g., callback telling agent's speech start and end). 
+6. Inside the KeyframePerformer, frame interporlation and generation of FAPFrame/BAPFrame has been done, then sent them to animation players (e.g., OgrePlayer)
 
 # How to capture agent speech audio on time
 
