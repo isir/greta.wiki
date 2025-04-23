@@ -22,11 +22,12 @@ For the process from `SpeechKeyframe` to `PhonemSequence` and `Audio` (Text-to-s
 
 ## TTS
 
-TBA
+Since the timimg information in Greta platform is driven by TTS, TTS process have to be done before other modaility realizations.
+Based on the timing information of `PhonemSequence` and `Audio` objects, Greta manages further synchronization with other modalities.
 
-- temporizer.temporize(list of signals including SpeechSignal(extention of Speech))
-- Inside temporizer, call TTS by SpeechSignal(extention of Speech).schedule() to convert SpeechSignal to PhonemSequence and Audio
-
+1. Inside Behavior Realizer, `temporizer.temporize()` is called with the list of signals including SpeechSignal, which is an extention of Speech class.
+2. Inside `temporizer.temporize()`, `SpeechSignal.schedule()` is called
+3. Inside `SpeechSignal.schedule()`, TTS engine is called to convert SpeechSignal to PhonemSequence and Audio
 
 ## Synchronization
 
