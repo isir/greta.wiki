@@ -30,7 +30,10 @@ Based on the timing information of `PhonemSequence` and `Audio` objects, Greta m
 
 ## Synchronization
 
-XXX
+1. Once `temporizer.temporize()` is called inside the Behavior Realizer, missing timing informations are filled and checked the value appropriateness for the list of signals. 
+2. The signals are converted to keyframes by keyframe generators. 
+3. Those keyframes are re-ordered in the order of time markers. 
+4. TBD
 
 # How to capture agent speech audio on time
 
