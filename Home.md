@@ -10,7 +10,7 @@ _**NOTICE: although we tried to make documentations for some previously developp
 
 ## Demonstration
 
-1. [Demo video](https://user-images.githubusercontent.com/49474878/132516042-2bdfc9a5-8414-4589-88fd-bf3186221f43.mp4)
+1. [Basic demo video](https://user-images.githubusercontent.com/49474878/132516042-2bdfc9a5-8414-4589-88fd-bf3186221f43.mp4)
 2. [Slides on functionalities and video (Jan 2025)](https://drive.google.com/drive/folders/1NP0qg26Ro5nJN6Eft1ZpDutv16-gxils?usp=drive_link)
 
 ## Optional repository
