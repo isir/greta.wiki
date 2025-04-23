@@ -1,3 +1,7 @@
+# List of contents
+
+- [[Processing flow and synchronization in Greta]]
+
 # Processing flow and synchronization in Greta
 
 ## Processing flow
