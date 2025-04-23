@@ -26,14 +26,16 @@ Based on the timing information of `PhonemSequence` and `Audio` objects, Greta m
 
 1. Inside Behavior Realizer, `temporizer.temporize()` is called with the list of signals including SpeechSignal, which is an extention of Speech class.
 2. Inside `temporizer.temporize()`, `SpeechSignal.schedule()` is called
-3. Inside `SpeechSignal.schedule()`, TTS engine is called to convert SpeechSignal to PhonemSequence and Audio
+3. Inside `SpeechSignal.schedule()`, TTS engine is called (via characterManager) to convert SpeechSignal to PhonemSequence and Audio
 
 ## Synchronization
 
 1. Once `temporizer.temporize()` is called inside the Behavior Realizer, missing timing informations are filled and checked the value appropriateness for the list of signals. 
 2. The signals are converted to keyframes by keyframe generators. 
 3. Those keyframes are re-ordered in the order of time markers. 
-4. TBD
+4. `KeyframePerformer.performKeyframes()` is called for each modality.
+5. while processing the `KeyframePerformer.performKeyframes()`, those keyframe information (id, absolute start time, absolute end time) is also sent to `CallbackSender` which controls callback emission timing (e.g., callback telling agent's speech start and end). 
+6. TBD
 
 # How to capture agent speech audio on time
 
