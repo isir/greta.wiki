@@ -11,13 +11,12 @@ For the process from `SpeechKeyframe` to `PhonemSequence` and `Audio` (Text-to-s
 | 1 | IntentionEmitter | FML | Intention | FML File Reader, Mistral |
 | 2 | BehaviorPlanner | Intention | Signal | Behavior Planner |
 | 3 | BehaviorRealizer | BML, Signal | Keyframe | Behavior Realizer |
-| -------- | -------- | ------- | ------- | ------- |
+| - | (4-1 and 4-2 and 4-3 run in parallel) | - | - | - |
 | 4-1 | AnimationKeyframePerformer | Gesture/Head/Shoulder/TorsoKeyframe | BAPFrame | |
 | 4-2 | LipModel | PhonemSequence (nearly equal to phoneme keyframe) | FAPFrame | |
-| -------- | -------- | ------- | ------- | ------- |
 | 4-3-1 | FaceKeyframePerformer | AUKeyFrame | AUAPFrame | |
 | 4-3-2 | SimpleAUPerformer | AUAPFrame | FAPFrame | |
-| -------- | -------- | ------- | ------- | ------- |
+| - | - | - | - | - |
 | 5 | FAPFrame/BAPFrame/Audio Performer | FAPFrame, BAPFrame, Audio | | MPEG4 Animatable |
 
 ## TTS
