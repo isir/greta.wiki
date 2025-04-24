@@ -2,7 +2,6 @@
 
 - [Processing flow and synchronization in Greta](https://github.com/isir/greta/wiki/Technical-showcase#processing-flow-and-synchronization-in-greta)
 - [How to capture agent speech audio on time](https://github.com/isir/greta/wiki/Technical-showcase#how-to-capture-agent-speech-audio-on-time)
-- [Python integration](https://github.com/isir/greta/wiki/Technical-showcase#python-integration)
 - [How to integrate neural networks working real-time](https://github.com/isir/greta/wiki/Technical-showcase#how-to-integrate-neural-networks-working-real-time)
 
 # Processing flow and synchronization in Greta
