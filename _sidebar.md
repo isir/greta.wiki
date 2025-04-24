@@ -26,6 +26,7 @@
 
 * [[Development guideline]]
 * [[Naming policy]]
+* [[Github repository]]
 * [[Technical showcase]]
 * [[Technical challenges]]
 * [[Technical Specifications]]
