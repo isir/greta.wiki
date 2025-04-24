@@ -79,7 +79,7 @@
    - [[Gesture Editor]]
    - [[Environment Editor]]
 
-## Auxiliary functionalities
+## Auxiliary functionality
 
 * [[Microphone]]
 
