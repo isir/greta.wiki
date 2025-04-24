@@ -1,9 +1,30 @@
 ## List of contents
 
+- [How to call python/batch files](https://github.com/isir/greta/wiki/Python-integration#how-to-launch)
 - [How to install conda environment](https://github.com/isir/greta/wiki/Python-integration#how-to-install-conda-environment)
-- [How to launch](https://github.com/isir/greta/wiki/Python-integration#how-to-launch)
 - [How to get standard output](https://github.com/isir/greta/wiki/Python-integration#how-to-get-standard-output)
 - [How to terminate python program](https://github.com/isir/greta/wiki/Python-integration#how-to-ensure-termination-of-sub-processsub-thread-written-in-python)
+
+## How to launch
+
+To prevent Python environment contamination, most of Greta modules uses independent conda environment for Python integration. To call programs on the conda environment, we recommend to use Windows BATCH file from the Java platform.
+
+When you call commandline programs (e.g., .py files, .bat files), you can call `ProcessBuilder()` in Java8 as follows:
+
+```
+        try{
+            proc = new ProcessBuilder("python", "Common\\Data\\TurnManagement\\check_env.py").redirectErrorStream(true).redirectOutput(ProcessBuilder.Redirect.INHERIT).start();
+            proc.waitFor();
+        } catch (Exception e){
+           e.printStackTrace();
+        }
+```
+
+In this example, `check_env.py` python program is called to check the existence of the conda environment. 
+
+The standard output and error of the program is redirected to the standard output and error of the Java main program (usually, displayed to the netbeans output panel). In this method, you cannot capture the output text of the program to use in the latter part of your program. 
+
+By using `proc.waitFor()`, the main Java process stops until the end of the python program.
 
 ## How to install conda environment
 
@@ -70,27 +91,6 @@ echo ###########################
 ```
 
 This example installs the environment using `conda` commands and `pip` commands. Optionally, in this example, we added error handling for computers without GPUs. 
-
-## How to launch
-
-To prevent Python environment contamination, most of Greta modules uses independent conda environment for Python integration. To call programs on the conda environment, we recommend to use Windows BATCH file from the Java platform.
-
-When you call commandline programs (e.g., .py files, .bat files), you can call `ProcessBuilder()` in Java8 as follows:
-
-```
-        try{
-            proc = new ProcessBuilder("python", "Common\\Data\\TurnManagement\\check_env.py").redirectErrorStream(true).redirectOutput(ProcessBuilder.Redirect.INHERIT).start();
-            proc.waitFor();
-        } catch (Exception e){
-           e.printStackTrace();
-        }
-```
-
-In this example, `check_env.py` python program is called to check the existence of the conda environment. 
-
-The standard output and error of the program is redirected to the standard output and error of the Java main program (usually, displayed to the netbeans output panel). In this method, you cannot capture the output text of the program to use in the latter part of your program. 
-
-By using `proc.waitFor()`, the main Java process stops until the end of the python program.
 
 ## How to get standard output
 
