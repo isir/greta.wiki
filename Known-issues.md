@@ -1,4 +1,4 @@
-List of techinical challenges (limitations) of Greta platform.
+List of known issues of Greta platform.
 
 ## Camera is not sharable
 
