@@ -1,3 +1,4 @@
+- You need to get edit acess to the Greta repositories. For more detail, please refer to [[Github repository]]
 - When you use non-Java programs, such as one in Python, it should be placed in `bin\Common\Data`.
 - Try to separately use both the interface class and the actual implementation class, making it more reusable. Especially in Greta platform, you don't have to define connections in `bin\Modular.xml` when you extend an existing interface class.
 - Try not to add new functionality by directly editing core modules (e.g., Behavior realizer). It makes the structure complicated and makes it difficult to find where the functionality is. So try to copy the Java project and rename it and customize it for the new functionality
