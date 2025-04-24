@@ -1,8 +1,8 @@
 ## List of contents
 
-- [How to launch]()
-- [How to get standard output]()
-- [How to terminate python]()
+- [How to launch](https://github.com/isir/greta/wiki/Python-integration#how-to-launch)
+- [How to get standard output](https://github.com/isir/greta/wiki/Python-integration#how-to-get-standard-output)
+- [How to terminate python program](https://github.com/isir/greta/wiki/Python-integration#how-to-ensure-termination-of-sub-processsub-thread-written-in-python)
 
 ## How to launch
 
