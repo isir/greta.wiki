@@ -27,7 +27,7 @@ By using `proc.waitFor()`, the main Java process stops until the end of the pyth
 
 ## How to get standard output
 
-### At the end of program
+### 1. At the end of program
 
 ```
         try{
@@ -51,7 +51,7 @@ You can get the output only when the program is finished.
 
 For more information, please refer `auxiliary/TurnManagement/src/greta/auxiliary/TurnManagement/TurnManagement.java`.
 
-### On the fly
+### 2. On the fly
 
 You can also capture the output on the fly. 
 
@@ -99,4 +99,146 @@ For more information, please refer `auxiliary/DeepASR/src/greta/auxiliary/deepas
 
 ## How to ensure termination of sub-process/sub-thread written in Python
 
-XXX
+In some cases (e.g., running the python process in infinite loop), you need to terminate the process explicitly. If you face the zonbi process due to this, you need to consider to use the following methods. 
+
+### 1. Shutdown hook
+
+```
+    Thread server_shutdownHook = new Thread() {
+        public void run() {
+            Process process;
+            try {
+                process = new ProcessBuilder("Common\\Data\\TurnManagement\\kill_server.bat", "5961").redirectErrorStream(true).redirectOutput(ProcessBuilder.Redirect.INHERIT).start();
+                process.waitFor();
+            } catch (IOException ex) {
+                Logger.getLogger(TurnManagement.class.getName()).log(Level.SEVERE, null, ex);
+            } catch (InterruptedException ex) {
+                Logger.getLogger(TurnManagement.class.getName()).log(Level.SEVERE, null, ex);
+            }
+        }
+
+    };
+    Runtime.getRuntime().addShutdownHook(server_shutdownHook);
+```
+
+This example tries to send kill signal to the python server located at port 5961 by activating `kill_server.bat`. `Runtime.getRuntime().addShutdownHook(server_shutdownHook)` defines shutdown hook, which will run at the end of the main Java program.
+
+### 2. Timeout sub-process in python
+
+Another possibility is to use timeout sub-process. 
+
+```
+
+def main():
+
+    # Main loop
+    while True:
+
+        if not mainloop_timeout_looper.is_started():
+            mainloop_timeout_looper.start_count()
+        if  not mainloop_timeout_looper.is_alive():
+            # os._exit(0)
+            break
+        mainloop_timeout_looper.reset()
+
+def timer_loop(limit, port):
+    
+    hostname = socket.gethostname()
+    client = socket.socket()
+    client.connect((hostname, port))
+    
+    _ = client.recv(1024)
+    client.settimeout(0.01)
+    
+
+    s_time = time.perf_counter()
+    
+    # print("Waiting connection to socket inspecter...", end = '', flush=True)
+    inspect_socket = socket.socket()
+    inspect_socket.bind((socket.gethostname(), 6543))
+    inspect_socket.listen(1)
+    inspect_socket.settimeout(0.5)
+    try:
+        inspecter, _ = inspect_socket.accept()
+        inspecter.settimeout(0.01)
+    except:
+        pass
+    # print('done')
+        
+    while True:
+        
+        e_time = time.perf_counter()
+        elapsed = e_time - s_time
+        # print(elapsed)
+        
+        try:
+            inspecter.send("elapsed {:.2f}".format(elapsed).encode())
+        except:
+            wait(0.01)
+        
+        try:
+            s_time = float(client.recv(1024).decode())
+            inspecter.send("s_time {:.2f}".format(s_time).encode())
+        except:
+            wait(0.01)
+        
+        if elapsed > limit:
+            print('[TurnManagement] mainloop timeout', elapsed)            
+            break
+        
+        # time.sleep(0.01)
+
+    time.sleep(2)
+    os._exit(0)
+
+class Timeout_looper:
+    
+    def __init__(self, limit = 5, port = 9999):
+        
+        self.looper = Process(target=timer_loop, args=(limit, port))
+        self.looper.start()
+        
+        self.server = socket.socket()
+        self.hostname = socket.gethostname()
+        self.server.bind((self.hostname, port))
+        self.server.listen(1)
+        
+        self.conn, _ = self.server.accept()
+        
+        self.started = False
+        
+    def reset(self):
+        
+        assert self.started, "Timer.start() should be called before Timer.reset()"
+        
+        s_time = time.perf_counter()
+        s_time = str(s_time).encode()
+        self.conn.send(s_time)
+        
+    def start_count(self):
+        
+        self.started = True
+        # self.conn.send('start'.encode())
+    
+    def is_started(self):
+        
+        return self.started
+    
+    def is_alive(self):
+        
+        return self.looper.is_alive()
+    
+    def kill(self):
+        
+        # os.kill(int(self.looper.pid), signal.SIGILL)
+        self.looper.kill()
+
+```
+
+In this example, if the each mainloop exceed the timout limit the entire python programs is forcibly terminated by `os._exit(0)`. 
+
+Please note that you should avoid to create thread for this timeout checker since it can be less accurate due to python's GIL lock.
+
+For more information, please refer the following programs:
+- `auxiliary/TurnManagement/src/greta/auxiliary/TurnManagement/TurnManagement.java`
+- `bin/Common/Data/TurnManagement/func_util.py` and `bin/Common/Data/TurnManagement/turnManager_vap_audio_faceEmbed_refactored.py` (might be in dev branch)
