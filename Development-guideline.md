@@ -21,3 +21,12 @@
   - Update the following files
     - `VERSION` file in the repo root directory
     - repository tag to the release commit
+
+## Others
+- Recommend to read the following coding guidelines
+  - Python
+    - [PEP 8](https://peps.python.org/pep-0008/)
+    - [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+  - Java
+    - [Code conventions for Java programming language](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)
+    - [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
