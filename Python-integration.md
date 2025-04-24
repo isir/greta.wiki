@@ -1,6 +1,10 @@
-Although Greta is Java-based platform, you might want to use Python-based program to integrate machine learning models.
+## List of contents
 
-### How to call them from Greta Java platform
+- [How to launch]()
+- [How to get standard output]()
+- [How to terminate python]()
+
+## How to launch
 
 To prevent Python environment contamination, most of Greta modules uses independent conda environment for Python integration. To call programs on the conda environment, we recommend to use Windows BATCH file from the Java platform.
 
@@ -21,7 +25,9 @@ The standard output and error of the program is redirected to the standard outpu
 
 By using `proc.waitFor()`, the main Java process stops until the end of the python program.
 
-### How to get standard output at the end of program
+## How to get standard output
+
+### At the end of program
 
 ```
         try{
@@ -45,7 +51,7 @@ You can get the output only when the program is finished.
 
 For more information, please refer `auxiliary/TurnManagement/src/greta/auxiliary/TurnManagement/TurnManagement.java`.
 
-### How to get standard output on the fly
+### On the fly
 
 You can also capture the output on the fly. 
 
@@ -91,6 +97,6 @@ Different from the previous examples, `Runtime.exec()` is called to create the p
 
 For more information, please refer `auxiliary/DeepASR/src/greta/auxiliary/deepasr/DeepGramFrame.java`.
 
-### How to ensure termination of sub-process/sub-thread written in Python
+## How to ensure termination of sub-process/sub-thread written in Python
 
 XXX
