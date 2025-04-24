@@ -1,13 +1,75 @@
 ## List of contents
 
-- [How to install conda environment]()
+- [How to install conda environment](https://github.com/isir/greta/wiki/Python-integration#how-to-install-conda-environment)
 - [How to launch](https://github.com/isir/greta/wiki/Python-integration#how-to-launch)
 - [How to get standard output](https://github.com/isir/greta/wiki/Python-integration#how-to-get-standard-output)
 - [How to terminate python program](https://github.com/isir/greta/wiki/Python-integration#how-to-ensure-termination-of-sub-processsub-thread-written-in-python)
 
 ## How to install conda environment
 
-XXX
+Since Greta employs conda-based python environment management, you also need to implement installation script in .bat file format.
+
+```
+
+    System.out.println(".init_TurnManagement_server(): TurnManagement, installing python environment...");
+    try{
+        server_process = new ProcessBuilder("Common\\Data\\TurnManagement\\init_env.bat").redirectErrorStream(true).redirectOutput(ProcessBuilder.Redirect.INHERIT).start();
+        server_process.waitFor();
+    } catch (Exception e){
+        e.printStackTrace();
+    }
+
+```
+
+If the environment exists, conda installation batch file is called from `ProcessBuilder()`.
+
+The content of `init_env.bat` is as follows.
+
+```
+echo ###########################
+echo Start installing py311_vad
+echo ###########################
+
+call conda create -n py311_vad python==3.11 -y
+call conda activate py311_vad
+cd /d %~dp0
+call pip install -r requirements_vad.txt
+
+echo ###########################
+echo End installing py311_vap
+echo ###########################
+
+echo ###########################
+echo Start installing py311_vap
+echo ###########################
+
+call conda create -n py311_vap python==3.11 -y
+call conda activate py311_vap
+call cd /d %~dp0
+
+call conda install cudatoolkit=11.8 dlib ffmpeg numpy=1.26 matplotlib opencv=4.11 -y
+
+if errorlevel 1 goto error
+
+call pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+call pip install -r env/requirements_vap.txt
+
+goto end
+
+:error
+echo installation without cuda
+call pip install torch torchvision torchaudio
+call pip install -r env/requirements_vap.txt
+
+goto end
+
+:end
+echo ###########################
+echo End installing py311_vap
+echo ###########################
+```
+
+This example installs the environment using `conda` commands and `pip` commands. Optionally, in this example, we added error handling for computers without GPUs. 
 
 ## How to launch
 
