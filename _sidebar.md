@@ -28,7 +28,7 @@
 * [[Naming policy]]
 * [[Github repository]]
 * [[Technical showcase]]
-* [[Technical challenges]]
+* [[[Known issues]]
 * [[Technical Specifications]]
 * [[Pitfalls for Greta development]]
 
