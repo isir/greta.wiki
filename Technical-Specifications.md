@@ -38,6 +38,7 @@
 | 8087   | SpeechRecognizerFrame.java - nothing      | GoogleASR receiver                         |
 | 8088   | SpeechRecognizerFrame.java - nothing      | GoogleASR receiver                         |
 | 9000   | mic_server.py - any                       | Microphone                                  |
+| 9999   | func_util.py - func_util.py                       | TurnManagement, communication within timeout process                                  |
 | 50200   | RealTimePipeFinal.py - "MICounselorIncrementalDA - Drinking.py"      | MODIFF, ExternalTensorClient for DA, server1                    |
 | 50201   | RealTimePipeFinal.py - "MICounselorIncrementalDA - Drinking.py"      | MODIFF, ExternalTensorClient for DA, server2                    |
 | 61616  | Broker.java - any                         | ActiveMQ                                  |
