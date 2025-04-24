@@ -59,6 +59,9 @@
 | Body gestuary | e.g. `bin/BehaviorRealizer/BehaviorLexicon/gestuary_camille.xml` | |
 
 ## Name correspondence between Greta modules and Java projects
+
+(Last updated: 24 April, 2025)
+
 | Menu group in Modular | Greta module in Modular | Java project | comment |
 | -------- | -------- | ------- | ------- |
 | Animation Filters - Face | Face Blender | MPEG4 | |
