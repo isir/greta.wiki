@@ -17,6 +17,6 @@ Please create new pull requests
 
 ## How to update
 
-Development of Greta should be done in `dev` brach first, then it should be merged after double-check its quality is good enough.
+**Development of Greta should be done in `dev` brach first, then it should be merged after double-check its quality is good enough.**
 
 When you merged the `dev` to the `master`, you should also move the wiki pages in the previous functionality section in the sidebar to the either the core or auxiliary functionality sections.
