@@ -21,6 +21,7 @@
   - [[Dialogue with LLM and DeepASR]]
   - [[Dialogue with incremental LLM and DeepASR]]
   - [[Dialogue with VAP turn management]]
+  - [[Greta 2.0: LLM, ASR, TurnManager, Facial expression generator]]
 
 ## For developpers
 
