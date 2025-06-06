@@ -1,7 +1,5 @@
 # Greta: Embodied Conversational Agent
 
-[![Img alt text](https://img.youtube.com/vi/YouTube_video_ID/0.jpg)](https://youtu.be/uzi6gprzN3c)
-
 ## Content of this wiki
 
 The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see at the sidebar on the right of this wiki is divided in the following areas:
@@ -14,6 +12,7 @@ _**NOTICE: although we tried to make documentations for some previously developp
 
 1. [Basic demo video](https://user-images.githubusercontent.com/49474878/132516042-2bdfc9a5-8414-4589-88fd-bf3186221f43.mp4)
 2. [Slides on functionalities and video (Jan 2025)](https://drive.google.com/drive/folders/1NP0qg26Ro5nJN6Eft1ZpDutv16-gxils?usp=drive_link)
+3. [demo video](https://youtu.be/uzi6gprzN3c)
 
 ## Optional repository
 - [greta-lgpl](https://github.com/isir/greta-lgpl): the LGPL version, the version before September 2024. Some of the latest functionalities might not be included.
