@@ -1,5 +1,7 @@
 # Greta: Embodied Conversational Agent
 
+[![Img alt text](https://img.youtube.com/vi/YouTube_video_ID/0.jpg)](https://youtu.be/uzi6gprzN3c)
+
 ## Content of this wiki
 
 The wiki is structured in order to give you enough knowledge to use the Greta platform. As you can see at the sidebar on the right of this wiki is divided in the following areas:
