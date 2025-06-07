@@ -65,6 +65,8 @@
     - [[Rest pose setter]]
     - [[Rest pose setter with feedback]]
 
+* [[FAP/BAP blender]]
+
 * [[Expressivity Parameters]]
    - [[Baseline]]
    - [[Dynamicline]]
@@ -96,11 +98,22 @@
 * Large language model (LLM)
   - [[Mistral]]
   - [[Mistral incremental]]
+  - [[MI Counselour]]
+  - [[MI Counselour DA]]
+  - [[MI Counselour RL]]
 
 * Automatic speech recognition (ASR)
   - [[Speech Recognizer]]
   - [[DeepASR module]]
     - [[DeepGram]]
+    - [[DeepGramContinuous]]
+
+* [[Turn Management]]
+  - [[Turn management based on VAP]]
+
+* [[Facial expression generation]]
+  - [[ASAP]]
+  - [[MODIFF]]
 
 * [[Automatic gestures]]
   - [[MeaningMiner]]
@@ -116,19 +129,7 @@
 
 ## Preview functionality (only in dev branch)
 
-* [[FAP/BAP blender]]
-* Automatic speech recognition (ASR)
-  - [[DeepASR module]]
-    - [[DeepGramContinuous]]
-* Large language model (LLM)
-  - [[MI Counselour]]
-  - [[MI Counselour DA]]
-  - [[MI Counselour RL]]
-* [[Turn Management]]
-  - [[Turn management based on VAP]]
-* [[Facial expression generation]]
-  - [[ASAP]]
-  - [[MODIFF]]
+Nothing to show :)
 
 ## Previous functionality (it might work, but not supported anymore)
 
