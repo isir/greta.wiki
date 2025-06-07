@@ -106,6 +106,8 @@ If you cannot find what you want here, you can find it with the following steps:
 | -------- | ------- | ------- |
 | BAP | body animation parameter | from MPEG-4 FBA |
 | FAP | face animation parameter | from MPEG-4 FBA |
+| FML | functional markup language | functional behavior (e.g., beat, smile) |
+| BML | behavior markup language | raw-level behavior (e.g., head, gaze, gesture) and speech content |
 | NVBG | nonverbal behavior generator | module for gesture generation |
 | MI | motivational interview | |
 | MM | meaning miner | module for gesture generation |
