@@ -63,4 +63,4 @@ Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Mana
 # Screenshot
 
 ![スクリーンショット 2025-04-04 180110](https://github.com/user-attachments/assets/d95f90da-323e-4931-be0e-be29c58e0274)
-![スクリーンショット 2025-04-04 180348](https://github.com/user-attachments/assets/5d6c7198-ce27-4864-88fb-fbf3eefe4c89)
+<img width="506" alt="image" src="https://github.com/user-attachments/assets/66129b5f-1e02-487a-bae6-f6ce1170111b" />
