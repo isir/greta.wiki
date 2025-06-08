@@ -8,6 +8,10 @@ The wiki is structured in order to give you enough knowledge to use the Greta pl
 
 _**NOTICE: although we tried to make documentations for some previously developped modules, they might be still difficult to understand.**_
 
+## Recent highlight
+
+- [[Greta 2.0: LLM, ASR, TurnManager, Facial expression generator]]
+
 ## Demonstration
 
 1. [Basic demo video](https://user-images.githubusercontent.com/49474878/132516042-2bdfc9a5-8414-4589-88fd-bf3186221f43.mp4)
