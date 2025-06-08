@@ -1,7 +1,9 @@
 
-# WARNING!!!: THIS PAGE IS UNDER CONSTRUCTION
+# WARNING!!! THIS PAGE IS UNDER CONSTRUCTION
 
-Configuration example with ASR, LLM, VAP-based turn management, MODIFF facial expression generator.
+Configuration example with ASR, LLM, VAP-based turn management, and MODIFF facial expression generator.
+
+If the following images are difficult to view, please try opening them in a new tab from the right-click menu.
 
 <img width="501" alt="image" src="https://github.com/user-attachments/assets/6bc32343-437f-430f-830e-a91367aceb88" />
 <img width="1433" alt="image" src="https://github.com/user-attachments/assets/cd423276-0d7e-482b-a1ed-a297110835fc" />
@@ -25,13 +27,13 @@ Please complete the installation steps for the components.
 
 ## Usage
 
-### Case1: use existing configuration file
+### Case 1: Use the existing configuration file
 
 #### OpenFace 2.0
 
 1. Open OpenFaceOfflineZeroMQ.exe
 2. Go to "Record" tab, enable "Broadcast with ZeroMQ (port 5000)"
-3. Go to "File" tab, open webcam
+3. Go to the "File" tab, open the webcam
 4. Once you see the analyzed facial features on the screen, you are ready to connect to the Greta platform.
 
 #### Grata platform: common
@@ -59,7 +61,7 @@ Please complete the installation steps for the components.
 #### Greta platform: MICounselorIncreametalDA (Motivational Interview Counselor Incremental with Dialog Act)
 
 1. Select one of the themes from the candidates.
-2. In the "Socket Parameters" section, select "Online" for "Model" parameter
+2. In the "Socket Parameters" section, select "Online" for the "Model" parameter
 3. Check the "Enable" checkbox
 
 #### (Optional) Microsaccade, Body Head Noise, and Blink
@@ -75,9 +77,9 @@ For more information, please check [[Idle behavior]]
 
 1. Select one of the models from the candidates at the bottom
 > - In addition to one microphone, you need one webcam if you want to use the "audio/face embed VAP" model
-2. Once you enable the "activate" checkbox, you can now ready to talk with the agent! (you can start first)
+2. Once you enable the "Activate" checkbox, you are now ready to speak with the agent. (You can start first.)
 
-### Case2: create configuration by yourself
+### Case 2: create the configuration by yourself
 
 1. In Modular.jar, add the following modules:
 > - Feedbacks module from [Add -> Feedbacks -> Feedbacks]
