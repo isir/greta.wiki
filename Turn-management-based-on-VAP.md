@@ -56,8 +56,9 @@ Please follow [common installation](https://github.com/isir/greta/wiki/Turn-Mana
 
 # Reference
 
-- Ekstedt, Erik, and Gabriel Skantze. 2022. “Voice Activity Projection: Self-Supervised Learning of Turn-Taking Events.” In Interspeech 2022, 5190–94. ISCA: ISCA.
-- Inoue, Koji, Bing’er Jiang, Erik Ekstedt, Tatsuya Kawahara, and Gabriel Skantze. 2024. “Real-Time and Continuous Turn-Taking Prediction Using Voice Activity Projection.” arXiv [Cs.CL]. arXiv. http://arxiv.org/abs/2401.04868.
+- Erik Ekstedt, Gabriel Skantze. 2022. “Voice Activity Projection: Self-Supervised Learning of Turn-Taking Events.” In Interspeech 2022, 5190–94. ISCA: ISCA.
+- Koji Inoue, Bing’er Jiang, Erik Ekstedt, Tatsuya Kawahara, and Gabriel Skantze. 2024. “Real-Time and Continuous Turn-Taking Prediction Using Voice Activity Projection.” arXiv [Cs.CL]. arXiv. http://arxiv.org/abs/2401.04868.
+- Takeshi Saga, Catherine Pelachaud, "Voice Activity Projection Model with Multimodal Encoders", arXiv [Cs.CL]. arXic. https://arxiv.org/abs/2506.03980.
 
 # Screenshot
 
