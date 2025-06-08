@@ -1,6 +1,6 @@
 Configuration example with ASR, LLM, VAP-based turn management, and MODIFF facial expression generator.
 
-If the following images are difficult to view, please try opening them in a new tab from the right-click menu.
+If the following screenshots are difficult to view, please try opening them in a new tab by right-clicking on them.
 
 <img width="501" alt="image" src="https://github.com/user-attachments/assets/6bc32343-437f-430f-830e-a91367aceb88" />
 <img width="1433" alt="image" src="https://github.com/user-attachments/assets/88d697eb-abf4-4c61-af1c-65a7ae85d914" />
