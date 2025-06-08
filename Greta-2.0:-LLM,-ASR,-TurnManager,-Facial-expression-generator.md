@@ -6,7 +6,7 @@ Configuration example with ASR, LLM, VAP-based turn management, and MODIFF facia
 If the following images are difficult to view, please try opening them in a new tab from the right-click menu.
 
 <img width="501" alt="image" src="https://github.com/user-attachments/assets/6bc32343-437f-430f-830e-a91367aceb88" />
-<img width="1433" alt="image" src="https://github.com/user-attachments/assets/cd423276-0d7e-482b-a1ed-a297110835fc" />
+<img width="1433" alt="image" src="https://github.com/user-attachments/assets/88d697eb-abf4-4c61-af1c-65a7ae85d914" />
 
 ## Installation
 
@@ -29,21 +29,21 @@ Please complete the installation steps for the components.
 
 ### Case 1: Use the existing configuration file
 
-#### OpenFace 2.0
-
-1. Open OpenFaceOfflineZeroMQ.exe
-2. Go to "Record" tab, enable "Broadcast with ZeroMQ (port 5000)"
-3. Go to the "File" tab, open the webcam
-4. Once you see the analyzed facial features on the screen, you are ready to connect to the Greta platform.
-
-#### Grata platform: common
+#### Step 1: Grata platform: common
 
 1. Launch Modular.jar
 2. Go to "File" tab, "Open" and choose "Greta_2_0.xml" configuration file (bin/Configurations/Greta/Advanced/Greta_2_0.xml).
 > - You may need to wait several minutes for the first launch, as Python conda environments are being created.
 3. Once all the system start-up is complete, you'll see the cockpit as shown in the screenshot (recommended to use the largest screen possible).
 
-#### Grata platform: MODIFF
+#### Step 2: OpenFace 2.0
+
+1. Open OpenFaceOfflineZeroMQ.exe
+2. Go to "Record" tab, enable "Broadcast with ZeroMQ (port 5000)"
+3. Go to the "File" tab, open the webcam
+4. Once you see the analyzed facial features on the screen, you are ready to connect to the Greta platform.
+
+#### Step 3: Grata platform: MODIFF
 
 1. In the "OpenFace2 OutputStream Reader" window, in the "Stream to read" section, select the "ZeroMQ" tab and click the "Connect" button (Host: localhost, Port: 5000).
 2. Once you receive the AU features from OpenFace, you can see the received feature list in the bottom section.
@@ -53,18 +53,18 @@ Please complete the installation steps for the components.
 6. Check the "Enable" checkbox in the "Socket parameters" section in the "MODIFF" window.
 7. Enable the "Perform" checkbox at the bottom.
 
-#### Greta platform: DeepGramContinuous
+#### Step 4: Greta platform: DeepGramContinuous
 
 1. Check the "Enable" checkbox
 2. Click the "Listen" button
 
-#### Greta platform: MICounselorIncreametalDA (Motivational Interview Counselor Incremental with Dialog Act)
+#### Step 5: Greta platform: MICounselorIncreametalDA (Motivational Interview Counselor Incremental with Dialog Act)
 
 1. Select one of the themes from the candidates.
 2. In the "Socket Parameters" section, select "Online" for the "Model" parameter
 3. Check the "Enable" checkbox
 
-#### (Optional) Microsaccade, Body Head Noise, and Blink
+#### Step 6: (Optional) Microsaccade / Body Head Noise / and Blink
 
 You can add these modules to realize human-like unconscious behaviors.
 - Microsaccade: check the "enable" checkbox
@@ -73,39 +73,82 @@ You can add these modules to realize human-like unconscious behaviors.
 
 For more information, please check [[Idle behavior]]
 
-#### Greta platform: TurnManagementContnuous
+#### Step 7: Greta platform: TurnManagementContnuous
 
 1. Select one of the models from the candidates at the bottom
+2. If you want to use the "audio/face embed VAP" model, please follow the following steps.
 > - In addition to one microphone, you need one webcam if you want to use the "audio/face embed VAP" model
-2. Once you enable the "Activate" checkbox, you are now ready to speak with the agent. (You can start first.)
-
-### Case 2: create the configuration by yourself
-
-1. In Modular.jar, add the following modules:
-> - Feedbacks module from [Add -> Feedbacks -> Feedbacks]
-> - Capture Controller module from [Add -> Player -> Capture Controller]
-> - DeepGramContinuous module from [Add -> Dialogue -> DeepASR -> DeepGramContinuous]
-> - Variant of incremental LLM module (Mistral Incremental, MI Counselor Incremental) from [Add -> Dialogue -> LLM -> ...]
-> - Microphone module from [Add -> Input -> Microphone]
-> - TurnManagementContinuous module from [Add -> Input -> Dialogue -> TurnManagementContinuous]
-2. Create the following connections in Modular.jar: 
-> - Capture Controller -> Ogre Player
-> - Behavior Realizer -> Feedbacks
-> - Feedbacks -> TurnManagementContinuous
-> - Feedbacks -> DeepGramContinuous
-> - DeepASR -> TurnManagementContinuous
-> - TurnManagementContinuous -> BehaviorPlanner
-> - TurnManagementContinuous -> Incremental LLM
-3. In Incremental LLM module, select "Online" model, click "enable" checkbox
-4. In DeepGramContinuous module, click "enable" checkbox, click "Listen" button
-5. In Capture Controller module, click "fixed index" checkbox, select "real-time" checkboxt, click "Video" button
-6. In TurnManagementContinuous module, select model to run (e.g. audio only, audio/faceEmbed), click "activate" checkbox
-7. Wait for a while, until you observe "[TurnManagement Greta] Generator started" in the output log in the Netbeans.
-> - If you select audio/faceEmbed model, you can also observe clipped faces of the user and the agent for inspection.
-8. Now, you can start the conversation (the initial turn is always from you)
-> - Since the model is VAP based neural network, the prediction is not perfect all the time. You may need to repeat the word sometime.
+> - In the "Capture Controller", enable the "Real Time" checkbox and the "fixed index" checkbox
+> - Click the "Video" button
+2. Enable the "Activate" checkbox in the "TurnManagementContnuous" window.
+3. Wait for a while, until you observe "[TurnManagement Greta] Generator started" in the output log in Netbeans.
+> - If you select the "audio/faceEmbed VAP" model, you can also observe clipped faces of the user and the agent for inspection.
+4. You are now ready to speak with the agent. (You can start first.)
+> - Since the model is a VAP-based neural network, the prediction is not always perfect. You may need to repeat the word sometimes.
 > - The VAP model based on audio and face image embedding requires more time to start up, so wait for a while
 
+### Case 2: Create the configuration by yourself
+
+#### Step 1: Launch Modular.jar
+
+Open Modular.jar from Netbeans.
+
+#### Step 2: Add the following modules to Modular.jar
+
+1. Common
+> - ActiveMQ Broker from [Add -> Network Connections -> ActiveMQ -> Broker]
+> - Feedbacks module from [Add -> Feedbacks -> Feedbacks]
+> - Microphone module from [Add -> Input -> Microphone]
+> - (Optional) Microsaccade module from [Add -> Inputs -> Microsaccade]
+> - (Optional) Body Head Noise module from [Add -> Inputs -> Body Head Noise]
+
+2. DeepGramContinuous ASR
+> - DeepGramContinuous module from [Add -> Dialogue -> DeepASR -> DeepGramContinuous]
+
+3. MICounselorIncrementalDA
+> - MICounselorIncrementalDA module from [Add -> Dialogue -> LLM -> MICounselorIncrementalDA]
+
+4. TurnManagement / TurnManagementContinuous
+> - Capture Controller module from [Add -> Player -> Capture Controller]
+> - TurnManagementContinuous module from [Add -> Dialogue -> TurnManagement -> TurnManagementContinuous]
+> - TurnManagement module (for VAD-based backchannel) from [Add -> Dialogue -> TurnManagement -> TurnManagement]
+
+5. MODIFF
+> - MODIFF module from [Add -> Inputs -> MODIFF]
+> - OpenFace2 Output Stream Reader from [Add -> Inputs -> OpenFace -> (OpenFace v2) Output Stream Reader]
+> - Simple AU Performer from [Add -> AU Performers -> Simple AU Performer]
+> - Face Blender from [Add -> Animation filters -> Face -> Face Blender]
+> - Lip Blender from [Add -> Animation filters -> Face -> Lip Blender]
+
+#### Step 3: Create the following connections in Modular.jar
+
+You may skip some connections if you don't need all the functionalities.
+
+1. Common
+- Behavior Realizer -> Feedbacks
+- (Optional) Microsaccade -> Behavior Realizer
+- (Optional) Body Head Noise -> MPEG4 Animatable
+
+2. TurnManagement / TurnManagementContinuous / DeepGramContinuous / MICounselorIncrementalDA
+- Capture Controller -> Ogre Player
+- Feedbacks -> TurnManagement
+- Feedbacks -> TurnManagementContinuous
+- Feedbacks -> DeepGramContinuous
+- DeepGramContinuous -> TurnManagementContinuous
+- TurnManagement -> BehaviorPlanner
+- TurnManagementContinuous -> MICounselorIncrementalDA
+
+3. MODIFF
+- MODIFF -> Simple AU Performer
+- Simple AU Performer -> Face Blender (FAPFrameEmitterToFAPFramePerformer)
+- AU to FAP (this could be another "Simple AU Performer" module) -> Face Blender (FaceSourceToFaceBlender)
+- Face Blender -> Lip Blender (FAPFrameEmitterToFAPFramePerformer)
+- Lip Model -> Lip Blender (LipSourceForLipBlender)
+- Lip Blender -> MPEG4 Animatable
+
+#### Step 4: Launch the system
+
+Please follow the instructions from Case 1, Steps 2 through 7.
 
 ## License for pretrained models for the turn management module
 
