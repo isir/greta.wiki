@@ -44,7 +44,7 @@ This action would launch the start window
 	<img alt="drawing" width="500" src="https://user-images.githubusercontent.com/39828750/51598717-68c86200-1efe-11e9-82aa-2bd3b30512fd.png">
 </p>
 
-- Then go to **File**, **Open** and choose one of the .xml configuration files (bin/Examples/DemoEN or bin/Examples/DemoFR) to open it;
+- Then go to **File**, **Open** and choose one of the .xml configuration files (bin/Configurations/Greta/Basics or bin/Configurations/Greta/Advanced).
 
 <p align="center">
 	<img alt="drawing" width="1000" src="https://user-images.githubusercontent.com/39828750/51599234-674b6980-1eff-11e9-8f32-7c1906e3c83c.png">
