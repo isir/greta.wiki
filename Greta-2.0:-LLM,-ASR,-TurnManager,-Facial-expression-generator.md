@@ -1,18 +1,45 @@
 
 # WARNING!!!: THIS PAGE IS UNDER CONSTRUCTION
 
-
 Configuration example with ASR, LLM, VAP-based turn management, MODIFF facial expression generator.
 
-[Screen shot of Configuration]
+<img width="501" alt="image" src="https://github.com/user-attachments/assets/6bc32343-437f-430f-830e-a91367aceb88" />
+<img width="1433" alt="image" src="https://github.com/user-attachments/assets/cd423276-0d7e-482b-a1ed-a297110835fc" />
 
 ## Installation
+
+Please complete the installation steps for the components.
 
 - [ASR (DeepGram)](https://github.com/isir/greta/wiki/DeepGram#installation).
 - [LLM (Mistral)](https://github.com/isir/greta/wiki/Mistral-incremental#installation)
 - [Turn management (VAP)](https://github.com/isir/greta/wiki/Turn-Management#common-installation).
+- [[MODIFF]]
+- [[Open Face 2 integration]]
+
+## Prerequisite
+
+- You should complete beforehand: [[Quick start]]
+- Two webcams for the VAP-based turn-taking module and the MODIFF module
 
 ## Usage
+
+### Case1: use existing configuration file
+
+#### OpenFace 2.0
+
+1. Open OpenFaceOfflineZeroMQ.exe
+2. Go to "Record" tab, enable "Broadcast with ZeroMQ (port 5000)"
+3. Go to "File" tab, open webcam
+4. Once you see the analyzed facial features on the screen, you are ready to connect to the Greta platform.
+
+#### Grata platform
+
+1. Launch Modular.jar
+2. Go to "File" tab, "Open" and choose "Greta_2_0.xml" configuration file (bin/Configurations/Greta/Advanced/Greta_2_0.xml).
+> - You may need to wait several minutes for the first launch, as Python conda environments are being created.
+3. Once all the system start-up is complete, you'll see the cockpit as shown in the screenshot (recommended to use the largest screen possible).
+
+### Case2: create configuration by yourself
 
 1. In Modular.jar, add the following modules:
 > - Feedbacks module from [Add -> Feedbacks -> Feedbacks]
