@@ -40,7 +40,7 @@ Configuration example with ASR, LLM, VAP-based turn management, MODIFF facial ex
 > - The VAP model based on audio and face image embedding requires more time to start up, so wait for a while
 
 
-## License for pretrained models
+## License for pretrained models for the turn management module
 
 - A pre-trained CPC model, located at encoders/cpc/60k_epoch4-d0f474de.pt, is from the original CPC project and please follow its specific license. Refer to the original repository at (https://github.com/facebookresearch/CPC_audio) for more details.
 - A pre-trained FormerDFER model, located at encoders/FormerDFER/DFER_encoder_weight_only.pt, is the simplified (from model_set_1.pt, eliminated temporal transformer and linear layer) version of the original pre-trained model from the original Former-DFER project. Please follow its specific license. Refer to the original repository at (https://github.com/zengqunzhao/Former-DFER) for more details.
