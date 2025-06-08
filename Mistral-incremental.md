@@ -39,4 +39,4 @@ The Incremental Mistral module can be used to dialog with Mistral through Greta.
 ### Tips
 You can use a different model by modifying the model name in Mistral.py
 
-An example of demo integration of this module is available at [[Dialogue with LLM and DeepASR incremental]]
+An example of demo integration of this module is available at [[Dialogue with incremental LLM and DeepASR]]
