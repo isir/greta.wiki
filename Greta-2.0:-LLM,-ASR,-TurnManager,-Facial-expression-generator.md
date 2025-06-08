@@ -1,6 +1,3 @@
-
-# WARNING!!! THIS PAGE IS UNDER CONSTRUCTION
-
 Configuration example with ASR, LLM, VAP-based turn management, and MODIFF facial expression generator.
 
 If the following images are difficult to view, please try opening them in a new tab from the right-click menu.
@@ -34,7 +31,8 @@ Please complete the installation steps for the components.
 1. Launch Modular.jar
 2. Go to "File" tab, "Open" and choose "Greta_2_0.xml" configuration file (bin/Configurations/Greta/Advanced/Greta_2_0.xml).
 > - You may need to wait several minutes for the first launch, as Python conda environments are being created.
-3. Once all the system start-up is complete, you'll see the cockpit as shown in the screenshot (recommended to use the largest screen possible).
+3. Once all the system start-up is complete, you'll see the cockpit as shown in the screenshot
+> - Recommended to use the largest screen possible.
 
 #### Step 2: OpenFace 2.0
 
