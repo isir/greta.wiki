@@ -20,6 +20,8 @@ Please complete the installation steps for the components.
 
 - You should complete beforehand: [[Quick start]]
 - Two webcams for the VAP-based turn-taking module and the MODIFF module
+- One shared microphone for the VAP-based turn-management module, DeepGramContinuous ASR module
+- Get and set API keys into each api_key.txt for DeepGram for ASR module, Mistral for LLM module, and Mistral for MODIFF module
 
 ## Usage
 
@@ -32,12 +34,48 @@ Please complete the installation steps for the components.
 3. Go to "File" tab, open webcam
 4. Once you see the analyzed facial features on the screen, you are ready to connect to the Greta platform.
 
-#### Grata platform
+#### Grata platform: common
 
 1. Launch Modular.jar
 2. Go to "File" tab, "Open" and choose "Greta_2_0.xml" configuration file (bin/Configurations/Greta/Advanced/Greta_2_0.xml).
 > - You may need to wait several minutes for the first launch, as Python conda environments are being created.
 3. Once all the system start-up is complete, you'll see the cockpit as shown in the screenshot (recommended to use the largest screen possible).
+
+#### Grata platform: MODIFF
+
+1. In the "OpenFace2 OutputStream Reader" window, in the "Stream to read" section, select the "ZeroMQ" tab and click the "Connect" button (Host: localhost, Port: 5000).
+2. Once you receive the AU features from OpenFace, you can see the received feature list in the bottom section.
+3. Click the "Select all" button, and then "Set".
+4. In the "MODIFF" tab, enable the "Launch" checkbox and wait until the prompt screen displays that the model is waiting for connections.
+5. Enable the "Connect" checkbox.
+6. Check the "Enable" checkbox in the "Socket parameters" section in the "MODIFF" window.
+7. Enable the "Perform" checkbox at the bottom.
+
+#### Greta platform: DeepGramContinuous
+
+1. Check the "Enable" checkbox
+2. Click the "Listen" button
+
+#### Greta platform: MICounselorIncreametalDA (Motivational Interview Counselor Incremental with Dialog Act)
+
+1. Select one of the themes from the candidates.
+2. In the "Socket Parameters" section, select "Online" for "Model" parameter
+3. Check the "Enable" checkbox
+
+#### (Optional) Microsaccade, Body Head Noise, and Blink
+
+You can add these modules to realize human-like unconscious behaviors.
+- Microsaccade: check the "enable" checkbox
+- Body Head Noise: check the "Enable" checkboxes (you can modify the intensity values if you want)
+- Blink: check [here](https://github.com/isir/greta/wiki/Blinking)
+
+For more information, please check [[Idle behavior]]
+
+#### Greta platform: TurnManagementContnuous
+
+1. Select one of the models from the candidates at the bottom
+> - In addition to one microphone, you need one webcam if you want to use the "audio/face embed VAP" model
+2. Once you enable the "activate" checkbox, you can now ready to talk with the agent! (you can start first)
 
 ### Case2: create configuration by yourself
 
