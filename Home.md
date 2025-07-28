@@ -11,6 +11,7 @@ _**NOTICE: although we tried to make documentations for some previously developp
 ## Recent highlight
 
 - [[Greta 2.0: LLM, ASR, TurnManager, Facial expression generator]]
+- T. Saga, L. Galland, N. Younsi, C. Pelachaud, "Greta 2.0: Social Interactive Agent system, optimized for neural network integration", 25th ACM International Conference on Intelligent Virtual Agents, 2025
 
 ## Demonstration
 
