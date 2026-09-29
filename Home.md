@@ -1,7 +1,7 @@
 # Greta: Embodied Conversational Agent
 ## Greta 2.0 demo video
 
-[![Demo Video](https://imgur.com/a/1C0dH5O#HpXXelC)](https://youtu.be/uzi6gprzN3c)
+[![Demo Video](https://i.imgur.com/HpXXelC.png)](https://youtu.be/uzi6gprzN3c)
 
 ## Content of this wiki
 
